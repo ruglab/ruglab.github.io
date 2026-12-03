@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RUG LAB · Prévia PS1 VHS</title>
+<style>
+  :root{color-scheme:dark;background:#141816;color:#efebdd;font:16px system-ui,sans-serif}
+  body{max-width:1200px;margin:auto;padding:clamp(20px,4vw,56px)}
+  header{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+  h1{margin:0;font:700 clamp(24px,4vw,40px) system-ui}
+  p{color:#c9ccc1}
+  nav{display:flex;gap:8px;flex-wrap:wrap}
+  a{color:#d9ffd5;background:#28372c;padding:10px 14px;border-radius:4px;text-decoration:none}
+  a:hover,a:focus-visible{background:#406146}
+  #pieces{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px}
+  figure{margin:0;border:1px solid #40463f;background:#1a201c;overflow:hidden}
+  .frame{aspect-ratio:3/2;display:grid;place-items:center;color:#bfc8ba;background:repeating-linear-gradient(135deg,#252b26 0 12px,#292f2a 12px 24px)}
+  .frame img{width:100%;height:100%;object-fit:contain;grid-area:1/1;min-height:0}
+  figcaption{padding:12px 14px}
+</style>
+<header>
+  <h1>RUG LAB · PS1 VHS</h1>
+  <nav aria-label="Prévia jogável"><a href="../?art=vhs" target="_blank">Abrir jogo</a><a href="../?play&amp;case=ventura_escritorio&amp;art-door=ventura" target="_blank">Ver a porta no jogo</a><a href="../?play&amp;case=ventura_escritorio" target="_blank">Jogar o caso Vance</a></nav>
+</header>
+<p id="status" aria-live="polite">Procurando imagens…</p>
+<main id="pieces"></main>
+<script type="module">
+  const art = [
+    ['cam01-porch','CAM 01 · Porta'],['workshop-materials','Piso da oficina'],['title-workshop','Abertura'],
+    ['victor-vance','Victor Vance'],['harvey-reed','Harvey Reed'],['ellis-rook','Ellis Rook'],['nora-pike','Nora Pike'],
+    ['tools-atlas','Ferramentas e ícones'],['evidence-atlas','Objetos de evidência'],['app-icon','Ícone do jogo'],
+  ];
+  const tiles = art.map(([id, name]) => {
+    const card = document.createElement('figure');
+    const frame = document.createElement('div');
+    frame.className = 'frame';
+    frame.textContent = 'Aguardando imagem';
+    const caption = document.createElement('figcaption');
+    caption.textContent = name;
+    card.append(frame, caption);
+    document.querySelector('#pieces').append(card);
+    return { id, name, frame, ready:false };
+  });
+  async function refresh() {
+    await Promise.all(tiles.filter(tile => !tile.ready).map(tile => new Promise(resolve => {
+      const img = new Image();
+      img.alt = tile.name;
+      img.onload = () => { tile.ready = true; tile.frame.replaceChildren(img); resolve(); };
+      img.onerror = resolve;
+      img.src = './masters/' + tile.id + '.webp?preview=' + Date.now();
+    })));
+    const count = tiles.filter(tile => tile.ready).length;
+    document.querySelector('#status').textContent = count + ' de ' + tiles.length + ' imagens disponíveis';
+    if (count < tiles.length) setTimeout(refresh, 4000);
+  }
+  refresh();
+</script>
+</html>
