@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_bell_sacristia",
+  "from": "Silas Bell",
+  "tone": "súplica",
+  "text": "Abre na página do aterro. Meu nome tá na coluna do turno da noite. A gente assinava presença. Tem uma assinatura de quarta que eu não fiz.",
+  "trigger": {
+    "after": "bell_sacristia"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "collection": "scenarios",
+  "id": "oficina",
+  "name": "Oficina Valente",
+  "cam": "CAM 02 · OFICINA",
+  "floor": "porcelain",
+  "light": "lamp",
+  "mood": "Lâmpada de trabalho amarelada, ralo enferrujado, cheiro de amaciante e mofo. O porão fica atrás da porta de ferro.",
+  "minLevel": 1
+}

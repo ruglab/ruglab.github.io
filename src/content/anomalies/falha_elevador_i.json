@@ -1,0 +1,8 @@
+{
+  "collection": "anomalies",
+  "id": "falha_elevador_i",
+  "cam": "CAM 06 · ANDAR I",
+  "clock": "23:59:59",
+  "text": "TÉRREO AUSENTE",
+  "weight": 0.48
+}

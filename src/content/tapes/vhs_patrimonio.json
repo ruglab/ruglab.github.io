@@ -1,0 +1,28 @@
+{
+  "collection": "tapes",
+  "id": "vhs_patrimonio",
+  "label": "CÂMERA SEM CORPO",
+  "cam": "CAM 04 · PORÃO",
+  "duration": "02:28",
+  "lines": [
+    {
+      "t": "00:08",
+      "text": "(A câmera enquadra uma bancada com um círculo claro na poeira.)"
+    },
+    {
+      "t": "00:26",
+      "text": "TIO: O Ellis vendeu o monitor. A etiqueta da câmera veio junto por engano."
+    },
+    {
+      "t": "00:52",
+      "text": "(A imagem corta para a balança da sucata. O som da lâmpada continua.)"
+    },
+    {
+      "t": "01:21",
+      "text": "TIO: A ficha diz que tiraram o cabo. O cabo tá no meu bolso desde terça."
+    }
+  ],
+  "trigger": {
+    "flag": "feito_rook_balanca"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "msg_motel_silencio",
+  "from": "desconhecido",
+  "tone": "ameaça",
+  "text": "(estática) ...quarto sete... (respiração) ...você limpou errado.",
+  "trigger": {
+    "after": "motel_quarto7"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "collection": "tapes",
+  "id": "vhs_portao",
+  "label": "A FAIXA AMARELA",
+  "cam": "CAM 12 · BALANÇA",
+  "duration": "03:15",
+  "lines": [
+    {
+      "t": "00:08",
+      "text": "(Uma seta pintada aponta para o portão. No monitor ela aponta para dentro.)"
+    },
+    {
+      "t": "00:26",
+      "text": "TIO: Se a imagem passar na frente da hora, carimba só a sua via."
+    },
+    {
+      "t": "00:52",
+      "text": "(Um calcanhar encosta no chão da cabine. O relógio do vídeo já marca o minuto seguinte.)"
+    },
+    {
+      "t": "01:21",
+      "text": "TIO: Tem uma tomada atrás da balança. Eu deixei a outra ponta do fio em cima da mesa."
+    },
+    {
+      "t": "01:46",
+      "text": "(A câmera segue gravando a faixa com o plugue à vista.)"
+    }
+  ],
+  "trigger": {
+    "flag": "feito_rook_portao"
+  }
+}

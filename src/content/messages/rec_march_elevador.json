@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_march_elevador",
+  "from": "Ivy March",
+  "tone": "oficial",
+  "text": "Aviso aos moradores. Elevador em manutenção. Se sua ficha estiver duplicada, deixa uma na portaria. Não grampeia as duas.",
+  "trigger": {
+    "after": "march_elevador"
+  }
+}

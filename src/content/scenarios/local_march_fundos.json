@@ -1,0 +1,10 @@
+{
+  "collection": "scenarios",
+  "id": "local_march_fundos",
+  "name": "March Court · Fundos",
+  "cam": "CAM 10 · FUNDOS",
+  "floor": "tile",
+  "light": "fluorescent",
+  "mood": "Um interfone retirado deixa um retângulo claro na parede. Debaixo da porta, a circular do gás recebe uma segunda via sem que se ouçam passos.",
+  "minLevel": 3
+}

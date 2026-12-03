@@ -1,0 +1,10 @@
+{
+  "collection": "scenarios",
+  "id": "local_wicker_sala",
+  "name": "Wicker House · Sala Alta",
+  "cam": "CAM 14 · SALA ALTA",
+  "floor": "wood",
+  "light": "daylight",
+  "mood": "A persiana recorta uma mesa posta para seis. O sol já mudou de parede e a sombra da cadeira de ponta continua no mesmo lugar.",
+  "minLevel": 4
+}

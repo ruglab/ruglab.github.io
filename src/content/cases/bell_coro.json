@@ -1,0 +1,45 @@
+{
+  "collection": "cases",
+  "id": "bell_coro",
+  "client": "silas_bell",
+  "title": "A esteira do coro",
+  "claim": "O verniz do banco desceu em pingo. O pessoal vai ensaiar cedo, com o banco coberto. A esteira precisa estar no lugar.",
+  "truth": "No ensaio do sino, um badalo solto feriu Silas no ombro. Ele recolheu a esteira do mesmo vão em que o sacristão havia caído.",
+  "night": true,
+  "minLevel": 2,
+  "weight": 1.2,
+  "pay": 2.02,
+  "xp": 172,
+  "soil": {
+    "material": "dust",
+    "stainMaterial": "soot",
+    "layout": "patches",
+    "coverage": 0.56,
+    "dry": 0.54,
+    "embedded": 0.35,
+    "patches": 9,
+    "stainSize": 0.84
+  },
+  "unlocks": [
+    "rec_bell_coro",
+    "rec_tio_bell_coro",
+    "recorte_badalo",
+    "recorte_coro",
+    "vhs_saleta"
+  ],
+  "verdicts": {
+    "clean": "Silas acerta a conta. Deixa a ordem de retirada do badalo no nicho dos recibos.",
+    "traces": "Ele entrega meio envelope e dobra a ordem até esconder o nome do sacristão.",
+    "visible": "Silas retira a esteira com o cesto do coro e tranca a escada antes da missa."
+  },
+  "deadline": 550,
+  "blood": {
+    "amount": 0.42,
+    "age": 0.15,
+    "layout": "spatter",
+    "priorWipe": 0.22
+  },
+  "sets": [
+    "feito_bell_coro"
+  ]
+}

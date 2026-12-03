@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_tio_rook_balanca",
+  "from": "Tio",
+  "tone": "estranho",
+  "text": "A etiqueta da câmera tá na sucata. A câmera devia estar lá junto. Se tiver imagem, anota a hora antes de mexer no botão.",
+  "trigger": {
+    "flag": "feito_rook_balanca"
+  }
+}

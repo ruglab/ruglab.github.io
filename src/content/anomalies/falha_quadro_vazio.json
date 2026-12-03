@@ -1,0 +1,8 @@
+{
+  "collection": "anomalies",
+  "id": "falha_quadro_vazio",
+  "cam": "CAM 03 · RECEPÇÃO",
+  "clock": "04:07:07",
+  "text": "CHAVE EM USO",
+  "weight": 0.53
+}

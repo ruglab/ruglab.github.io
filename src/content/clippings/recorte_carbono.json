@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_carbono",
+  "date": "11/04/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Papelaria vende últimas folhas de carbono azul",
+  "body": "O comprador pediu papel avulso para encerrar um livro de cobrança. Uma folha usada ficou no balcão. A impressão legível do verso é a data do malote seguinte.",
+  "trigger": {
+    "after": "slate_escritorio"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_cleary_corredor",
+  "from": "Ruth Cleary",
+  "tone": "oficial",
+  "text": "Na manutenção, escreve soleira partida. Nem precisa escrever o número do quarto. Quando põe o número saem duas vias.",
+  "trigger": {
+    "after": "cleary_corredor"
+  }
+}

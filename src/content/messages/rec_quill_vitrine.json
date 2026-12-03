@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_quill_vitrine",
+  "from": "Otto Quill",
+  "tone": "normal",
+  "text": "Confere se escrevi ABERTO certo. Tô vendo do lado de dentro, e já virei o espelhinho tanto que perdi a referência.",
+  "trigger": {
+    "after": "quill_vitrine"
+  }
+}

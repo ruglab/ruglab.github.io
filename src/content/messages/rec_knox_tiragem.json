@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_knox_tiragem",
+  "from": "Lester Knox",
+  "tone": "estranho",
+  "text": "O distribuidor recolheu tudo menos um pedaço da página de classificados. Tem um quarto pra alugar e o telefone é o da banca.",
+  "trigger": {
+    "after": "knox_tiragem"
+  }
+}

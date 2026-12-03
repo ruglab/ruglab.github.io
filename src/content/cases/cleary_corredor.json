@@ -1,0 +1,45 @@
+{
+  "collection": "cases",
+  "id": "cleary_corredor",
+  "client": "ruth_cleary",
+  "title": "O corredor do sete",
+  "claim": "A máquina de refrigerante vazou xarope. Puxaram o tapete pra recepção e a rodinha espalhou. Se ligar, pede pela contabilidade.",
+  "truth": "O hóspede do sete cortou o pé numa soleira partida. Caminhou até uma segunda porta com a placa 7. Darcy achou o tapete estendido do lado de fora.",
+  "night": true,
+  "minLevel": 1,
+  "weight": 1.4,
+  "pay": 1.8,
+  "xp": 151,
+  "soil": {
+    "material": "dust",
+    "stainMaterial": "coffee",
+    "layout": "rings",
+    "coverage": 0.36,
+    "dry": 0.31,
+    "embedded": 0.24,
+    "patches": 5,
+    "stainSize": 0.76
+  },
+  "unlocks": [
+    "rec_cleary_corredor",
+    "rec_tio_cleary_corredor",
+    "recorte_soleira",
+    "recorte_planta",
+    "vhs_perfil"
+  ],
+  "verdicts": {
+    "clean": "Ruth paga, tira do bolso a ficha de manutenção da soleira e deixa a cópia.",
+    "traces": "O azul ainda marca um passo. Ruth divide as notas e recolhe a ficha de manutenção.",
+    "visible": "Ela cancela o recibo, pede a Darcy que busque a peça e leva a ficha embora."
+  },
+  "deadline": 600,
+  "blood": {
+    "amount": 0.34,
+    "age": 0.04,
+    "layout": "footprints",
+    "priorWipe": 0.15
+  },
+  "sets": [
+    "feito_cleary_corredor"
+  ]
+}

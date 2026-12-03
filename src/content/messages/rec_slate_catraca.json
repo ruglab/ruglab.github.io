@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_slate_catraca",
+  "from": "Benny Slate",
+  "tone": "estranho",
+  "text": "Vance pediu as três vias. Três, ouviu? Eu só falei de duas no telefone.",
+  "trigger": {
+    "after": "slate_catraca"
+  }
+}

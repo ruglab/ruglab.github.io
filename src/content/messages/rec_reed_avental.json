@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_reed_avental",
+  "from": "Harvey Reed",
+  "tone": "normal",
+  "text": "O entregador perguntou se pode esperar o próximo intervalo no seco. Fala pra ele que eu vendi a caixa em que ele sentava.",
+  "trigger": {
+    "after": "reed_avental"
+  }
+}

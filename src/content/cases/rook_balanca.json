@@ -1,0 +1,45 @@
+{
+  "collection": "cases",
+  "id": "rook_balanca",
+  "client": "ellis_rook",
+  "title": "O piso da cabine",
+  "claim": "Uma lata de graxa rolou pra debaixo da balança. Tem serragem por cima. O cheiro passa até com a cabine fechada.",
+  "truth": "Um monitor estourou durante o teste. Um fragmento feriu Ellis no rosto. Sob a bancada, ele achou uma ficha patrimonial da CAM 04 intacta.",
+  "night": true,
+  "minLevel": 3,
+  "weight": 1.1,
+  "pay": 2.28,
+  "xp": 193,
+  "soil": {
+    "material": "soot",
+    "stainMaterial": "earth",
+    "layout": "patches",
+    "coverage": 0.69,
+    "dry": 0.71,
+    "embedded": 0.47,
+    "patches": 13,
+    "stainSize": 1.14
+  },
+  "unlocks": [
+    "rec_rook_balanca",
+    "rec_tio_rook_balanca",
+    "recorte_patrimonio",
+    "recorte_trena",
+    "vhs_patrimonio"
+  ],
+  "verdicts": {
+    "clean": "Ele paga e deixa a ficha patrimonial presa ao orçamento com um clipe.",
+    "traces": "Ellis divide o dinheiro e dobra a ficha até cobrir o número da câmera.",
+    "visible": "Ele recolhe a peça no saco de lonas e retira a câmera da lista de peças à venda."
+  },
+  "deadline": 520,
+  "blood": {
+    "amount": 0.46,
+    "age": 0.56,
+    "layout": "spatter",
+    "priorWipe": 0.35
+  },
+  "sets": [
+    "feito_rook_balanca"
+  ]
+}

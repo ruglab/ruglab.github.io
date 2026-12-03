@@ -1,0 +1,28 @@
+{
+  "collection": "tapes",
+  "id": "vhs_talonario",
+  "label": "TALÃO FURADO",
+  "cam": "CAM 11 · PLANTÃO",
+  "duration": "02:02",
+  "lines": [
+    {
+      "t": "00:08",
+      "text": "(Uma maca passa da luz branca para o corredor escuro.)"
+    },
+    {
+      "t": "00:26",
+      "text": "TIO: Nora carimbou uma vez. Eu tava no balcão. Pode anotar."
+    },
+    {
+      "t": "00:52",
+      "text": "(A segunda perfuração abre no papel dentro da gaveta.)"
+    },
+    {
+      "t": "01:21",
+      "text": "TIO: Pedi o endereço. O motorista leu a ficha e disse que já tava lá."
+    }
+  ],
+  "trigger": {
+    "flag": "feito_pike_transferencia"
+  }
+}

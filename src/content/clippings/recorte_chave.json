@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_chave",
+  "date": "18/06/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Starlight Motel retira quadro de chaves da recepção",
+  "body": "O inventário aponta uma chave retirada depois do fechamento do caixa. O canhoto foi rubricado por Darcy. A coluna destinada ao nome do hóspede está vazia.",
+  "trigger": {
+    "after": "cleary_recepcao"
+  }
+}

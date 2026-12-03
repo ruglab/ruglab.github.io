@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_baixa",
+  "date": "09/04/1997",
+  "paper": "Northbank Ledger",
+  "headline": "Malote devolvido contém via quitada",
+  "body": "A ficha da oficina voltou ao balcão com uma baixa manuscrita. A data é posterior à do sepultamento do antigo proprietário. O portador da ficha preferiu aguardar a outra via.",
+  "trigger": {
+    "after": "slate_escritorio"
+  }
+}

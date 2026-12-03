@@ -1,0 +1,10 @@
+{
+  "collection": "scenarios",
+  "id": "local_pike_plantao",
+  "name": "Pike Funeral Home",
+  "cam": "CAM 11 · PLANTÃO",
+  "floor": "porcelain",
+  "light": "fluorescent",
+  "mood": "A senha iluminada espera o próximo atendimento. Sob o balcão, o talão tem a espessura de duas folhas e o furo de uma só.",
+  "minLevel": 2
+}

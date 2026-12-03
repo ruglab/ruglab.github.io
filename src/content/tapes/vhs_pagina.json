@@ -1,0 +1,32 @@
+{
+  "collection": "tapes",
+  "id": "vhs_pagina",
+  "label": "PÁGINA DO ATERRO",
+  "cam": "CAM 09 · SACRISTIA",
+  "duration": "03:22",
+  "lines": [
+    {
+      "t": "00:08",
+      "text": "(Travelling curto do armário até a porta de serviço.)"
+    },
+    {
+      "t": "00:26",
+      "text": "TIO: O Amos guardava o livro aqui. Anotava a hora exata porque o relógio dele vivia adiantado."
+    },
+    {
+      "t": "00:52",
+      "text": "(O tio abre o livro na página de 1984. A lâmpada perde força.)"
+    },
+    {
+      "t": "01:21",
+      "text": "TIO: Repara onde o papel tá grosso. Tem uma data impressa por baixo da assinatura."
+    },
+    {
+      "t": "01:46",
+      "text": "(Volta a luz. A data na folha é de amanhã.)"
+    }
+  ],
+  "trigger": {
+    "flag": "feito_bell_sacristia"
+  }
+}

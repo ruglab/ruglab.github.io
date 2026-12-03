@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_lacre",
+  "date": "24/06/1997",
+  "paper": "Northbank Ledger",
+  "headline": "Lacre chega sem endereço à garagem",
+  "body": "A transportadora arquivou um lacre solto com a ficha da Pike. Uma via tem carimbo de entrada, a outra tem dois furos a mais. O papel de destino continua em branco.",
+  "trigger": {
+    "after": "pike_transferencia"
+  }
+}

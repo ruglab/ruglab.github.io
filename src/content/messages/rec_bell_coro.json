@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_bell_coro",
+  "from": "Silas Bell",
+  "tone": "oficial",
+  "text": "Mudou o ensaio. Sem sino. Eu falei que a corda arrebentou. Se te perguntarem, ouviu de mim, no telefone.",
+  "trigger": {
+    "after": "bell_coro"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "RUG LAB",
+  "short_name": "RUG LAB",
+  "description": "Restaure tapetes com água, produto, escova, rodo e aspirador.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#1a120e",
+  "theme_color": "#1a120e",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_portaria",
+  "date": "04/07/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Fiscal pede original do livro da March Court",
+  "body": "O formulário de vistoria chegou à portaria com o campo de calçado preenchido antes da visita. A administração alega que usou uma folha antiga para imprimir o cabeçalho.",
+  "trigger": {
+    "after": "march_fundos"
+  }
+}

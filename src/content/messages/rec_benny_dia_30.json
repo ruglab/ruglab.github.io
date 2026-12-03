@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_benny_dia_30",
+  "from": "Benny Slate",
+  "tone": "ameaça",
+  "text": "Último acerto do mês. Eu levo o livro e você leva o teu carbono. Se sobrar uma cobrança, quero saber de qual lado do balcão ela veio.",
+  "trigger": {
+    "day": 30
+  }
+}

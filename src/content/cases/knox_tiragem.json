@@ -1,0 +1,31 @@
+{
+  "collection": "cases",
+  "id": "knox_tiragem",
+  "client": "lester_knox",
+  "title": "Pilha de encalhe",
+  "claim": "Levaram as edições velhas, deixaram a borra do café e aquele pó da veneziana. Tem três meses de recorte nessa pilha.",
+  "truth": "O café derramou entre a banca e o engradado. Pó da veneziana caiu sobre as folhas molhadas.",
+  "night": false,
+  "minLevel": 5,
+  "weight": 0.85,
+  "pay": 1.62,
+  "xp": 160,
+  "soil": {
+    "material": "soot",
+    "stainMaterial": "coffee",
+    "layout": "rings",
+    "coverage": 0.78,
+    "dry": 0.71,
+    "embedded": 0.55,
+    "patches": 16,
+    "stainSize": 1.16
+  },
+  "unlocks": [
+    "rec_knox_tiragem"
+  ],
+  "verdicts": {
+    "clean": "Lester descola a edição que usava de forro. O tapete volta para a banca.",
+    "traces": "Ele corta um retângulo de jornal para pôr sobre a auréola mais clara.",
+    "visible": "O engradado volta vazio. Lester usa a própria pilha de jornais para recolher a peça."
+  }
+}

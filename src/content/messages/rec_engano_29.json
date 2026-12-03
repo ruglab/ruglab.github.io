@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_engano_29",
+  "from": "Linha sem identificação",
+  "tone": "estranho",
+  "text": "É o teste da linha. Depois do bipe, espera o tom. Se ouvir o sino, aguarda mais um pouco. A ligação ainda não chegou.",
+  "trigger": {
+    "day": 29
+  }
+}

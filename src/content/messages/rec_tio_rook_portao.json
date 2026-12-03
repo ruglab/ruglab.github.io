@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_tio_rook_portao",
+  "from": "Tio",
+  "tone": "estranho",
+  "text": "Tá ouvindo o fim do anúncio? Esse silêncio é meu. Se vier mais alguma coisa depois dele, desliga o aparelho e escreve a hora.",
+  "trigger": {
+    "flag": "feito_rook_portao"
+  }
+}

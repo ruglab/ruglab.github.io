@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_faixa",
+  "date": "29/08/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Rook Salvage fecha portão para vistoria",
+  "body": "A faixa pintada do lado da balança termina na folha direita do portão. Uma cópia da gravação foi recusada porque a faixa continuava no quadro seguinte.",
+  "trigger": {
+    "after": "rook_portao"
+  }
+}

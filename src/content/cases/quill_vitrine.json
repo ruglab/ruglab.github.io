@@ -1,0 +1,31 @@
+{
+  "collection": "cases",
+  "id": "quill_vitrine",
+  "client": "otto_quill",
+  "title": "Passadeira da vitrine",
+  "claim": "Você conhece aquelas pegadas que a vitrine devolve do avesso? São de três montadores. O quarto só veio dar palpite.",
+  "truth": "Os montadores entraram da calçada em obra com argila nos solados. Otto deixou o acabamento secar antes de enrolar o tapete.",
+  "night": false,
+  "minLevel": 3,
+  "weight": 1.1,
+  "pay": 1.25,
+  "xp": 118,
+  "soil": {
+    "material": "clay",
+    "stainMaterial": "earth",
+    "layout": "footprints",
+    "coverage": 0.59,
+    "dry": 0.74,
+    "embedded": 0.4,
+    "patches": 13,
+    "stainSize": 0.88
+  },
+  "unlocks": [
+    "rec_quill_vitrine"
+  ],
+  "verdicts": {
+    "clean": "Otto tira o espelhinho do bolso e confere o friso antes de assinar.",
+    "traces": "Ele muda o cavalete da vitrine de lugar para cobrir as marcas de sola.",
+    "visible": "Otto guarda a peça no estoque e vira a placa de orçamento para a rua."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_tio_slate_escritorio",
+  "from": "Tio",
+  "tone": "estranho",
+  "text": "Separei a via amarela pra você. O Benny vai lembrar que recebeu quando vir a própria letra. Da minha ele já não gosta.",
+  "trigger": {
+    "flag": "feito_slate_escritorio"
+  }
+}

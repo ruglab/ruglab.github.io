@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_wicker_sotao",
+  "from": "Joan Wicker",
+  "tone": "normal",
+  "text": "Reabri o salão. A fechadura de cima enrosca na terceira volta. Se vier entregar catálogo, larga na mesa do térreo.",
+  "trigger": {
+    "after": "wicker_sotao"
+  }
+}

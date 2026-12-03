@@ -1,0 +1,8 @@
+{
+  "collection": "anomalies",
+  "id": "falha_corredor_menos_um",
+  "cam": "CAM -1 · CORREDOR",
+  "clock": "03:31:56",
+  "text": "AGUARDE DO OUTRO LADO",
+  "weight": 0.38
+}

@@ -1,0 +1,28 @@
+{
+  "collection": "cases",
+  "id": "reed_balanca",
+  "client": "harvey_reed",
+  "title": "Balança emprestada",
+  "claim": "O café virou na hora de acertar o peso. Usaram o meu tapete pra apoiar a balança. Pode caprichar que ela já foi devolvida.",
+  "truth": "O bule caiu da mesa durante o inventário. Os pratos sobressalentes deixaram círculos na mancha.",
+  "night": false,
+  "minLevel": 4,
+  "weight": 1,
+  "pay": 1.43,
+  "xp": 139,
+  "soil": {
+    "material": "earth",
+    "stainMaterial": "coffee",
+    "layout": "rings",
+    "coverage": 0.67,
+    "dry": 0.66,
+    "embedded": 0.53,
+    "patches": 10,
+    "stainSize": 1.21
+  },
+  "verdicts": {
+    "clean": "Harvey põe o recibo na balança do balcão e separa o pagamento.",
+    "traces": "Ele transfere o tapete para a dispensa e muda a etiqueta de lugar.",
+    "visible": "Harvey devolve a peça ao carrinho de carga e risca a retirada da sexta."
+  }
+}

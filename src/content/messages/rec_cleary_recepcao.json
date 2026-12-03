@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_cleary_recepcao",
+  "from": "Ruth Cleary",
+  "tone": "estranho",
+  "text": "Desliguei o letreiro. No quadro, a chave sete fez sombra no prego vazio. Darcy levou o quadro pro fundo. A sombra ficou na parede.",
+  "trigger": {
+    "after": "cleary_recepcao"
+  }
+}

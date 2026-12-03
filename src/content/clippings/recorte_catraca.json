@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_catraca",
+  "date": "20/08/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Catraca de serviço trava no fim do expediente",
+  "body": "O zelador interrompeu o funcionamento do elevador após achar uma caixa caída junto à grade. O inventário cita três vias do mesmo pagamento, guardadas em envelopes com números diferentes.",
+  "trigger": {
+    "after": "slate_catraca"
+  }
+}

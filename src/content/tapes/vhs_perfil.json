@@ -1,0 +1,28 @@
+{
+  "collection": "tapes",
+  "id": "vhs_perfil",
+  "label": "PEÇA 7 · NÃO DEVOLVER",
+  "cam": "CAM 07 · CORREDOR",
+  "duration": "02:16",
+  "lines": [
+    {
+      "t": "00:08",
+      "text": "(A soleira aparece no quadro. Atrás dela há outra sombra.)"
+    },
+    {
+      "t": "00:26",
+      "text": "TIO: A chapa veio com um sete de cada lado. Darcy pediu pra eu deixar um deles pra cima."
+    },
+    {
+      "t": "00:52",
+      "text": "(Uma ficha passa debaixo da porta. A mão só aparece no reflexo.)"
+    },
+    {
+      "t": "01:21",
+      "text": "TIO: Se o porteiro te der duas chaves, confere qual delas esfriou na mão dele."
+    }
+  ],
+  "trigger": {
+    "flag": "feito_cleary_corredor"
+  }
+}

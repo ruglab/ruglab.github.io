@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_knox_previsao",
+  "from": "Lester Knox",
+  "tone": "normal",
+  "text": "A previsão saiu atrasada. Hoje anunciaram a chuva de ontem. Vendeu tudo. Amanhã eu peço o dobro.",
+  "trigger": {
+    "after": "knox_previsao"
+  }
+}

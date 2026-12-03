@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_elevador",
+  "date": "17/04/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "March Court recebe chamado de unidade vazia",
+  "body": "A portaria registrou uma ocorrência na porta do elevador. Uma cópia foi recolhida no apartamento de fundos, cujo medidor segue desligado desde a desocupação.",
+  "trigger": {
+    "after": "march_elevador"
+  }
+}

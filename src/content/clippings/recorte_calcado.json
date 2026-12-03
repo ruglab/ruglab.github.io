@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_calcado",
+  "date": "06/07/1997",
+  "paper": "Northbank Ledger",
+  "headline": "Portaria troca formulário após vistoria",
+  "body": "A zeladoria substituiu a ficha de inspeção por uma via sem campo de calçado. O livro antigo foi devolvido sem uma folha, mas com a numeração das páginas intacta.",
+  "trigger": {
+    "after": "march_fundos"
+  }
+}

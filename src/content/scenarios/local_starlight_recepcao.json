@@ -1,0 +1,10 @@
+{
+  "collection": "scenarios",
+  "id": "local_starlight_recepcao",
+  "name": "Starlight Motel · Recepção",
+  "cam": "CAM 03 · RECEPÇÃO",
+  "floor": "carpet",
+  "light": "neon",
+  "mood": "A luz do letreiro alcança um quadro de chaves vazio. A sombra de um chaveiro ainda cai no rodapé, do lado de dentro do balcão.",
+  "minLevel": 2
+}

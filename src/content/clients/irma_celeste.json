@@ -1,0 +1,11 @@
+{
+  "collection": "clients",
+  "id": "irma_celeste",
+  "name": "Celeste Moore",
+  "kind": "night",
+  "bio": "Freira da paróquia do bairro alto. Traz as passadeiras da igreja enroladas em lençol, de madrugada, de carona num Opala que nunca desliga o motor.",
+  "voice": "Doce, cita salmos, desvia de qualquer pergunta.",
+  "tags": [
+    "igreja"
+  ]
+}

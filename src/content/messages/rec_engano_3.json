@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_engano_3",
+  "from": "Linha sem identificação",
+  "tone": "estranho",
+  "text": "Aqui é da Frost? A TV tá fora do ar, mas por um segundo apareceu a minha cozinha. Eu tava na sala.",
+  "trigger": {
+    "day": 3
+  }
+}

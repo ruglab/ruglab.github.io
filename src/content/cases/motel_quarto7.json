@@ -1,0 +1,38 @@
+{
+  "collection": "cases",
+  "id": "motel_quarto7",
+  "client": "motel_estrela",
+  "title": "Quarto 7",
+  "claim": "Hóspede passou mal, vomitou, sei lá. Carpete do quarto 7. Antes do turno da manhã.",
+  "truth": "O hóspede do quarto 7 nunca fez check-out. Darcy também não sabe para onde ele foi.",
+  "night": true,
+  "minLevel": 2,
+  "weight": 1,
+  "pay": 2,
+  "xp": 170,
+  "deadline": 360,
+  "soil": {
+    "material": "earth",
+    "stainMaterial": "coffee",
+    "layout": "rings",
+    "coverage": 0.6,
+    "dry": 0.55,
+    "embedded": 0.5,
+    "patches": 8,
+    "stainSize": 1
+  },
+  "blood": {
+    "amount": 0.6,
+    "age": 0.35,
+    "layout": "spatter",
+    "priorWipe": 0.3
+  },
+  "verdicts": {
+    "clean": "Darcy respirou aliviado e te deu uma chave do quarto 7. \"Caso precise.\"",
+    "traces": "A lanterna do Darcy pegou azul no rodapé. Ele pagou metade, suando.",
+    "visible": "Darcy gritou. Um hóspede abriu a porta do 8. Vocês saíram sem receber."
+  },
+  "unlocks": [
+    "msg_motel_silencio"
+  ]
+}

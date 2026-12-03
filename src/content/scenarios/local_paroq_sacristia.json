@@ -1,0 +1,10 @@
+{
+  "collection": "scenarios",
+  "id": "local_paroq_sacristia",
+  "name": "Paróquia · Sacristia",
+  "cam": "CAM 09 · SACRISTIA",
+  "floor": "tile",
+  "light": "candle",
+  "mood": "A vela ilumina o armário do livro. A fita do relógio de ponto fica presa na dobradiça de uma porta que a planta dá como parede.",
+  "minLevel": 3
+}

@@ -1,0 +1,28 @@
+{
+  "collection": "cases",
+  "id": "glass_corredor",
+  "client": "edith_glass",
+  "title": "O corredor interditado",
+  "claim": "O gesseiro disse que o pó ia ficar na área dele. Abri a porta e ele já tinha passado em todos os cômodos.",
+  "truth": "Botas cobertas de pó e argila cruzaram a passadeira durante a obra na divisória.",
+  "night": false,
+  "minLevel": 5,
+  "weight": 0.85,
+  "pay": 1.54,
+  "xp": 160,
+  "soil": {
+    "material": "dust",
+    "stainMaterial": "clay",
+    "layout": "footprints",
+    "coverage": 0.77,
+    "dry": 0.79,
+    "embedded": 0.61,
+    "patches": 19,
+    "stainSize": 0.99
+  },
+  "verdicts": {
+    "clean": "Edith recolhe o aviso de piso sujo e arquiva a via da oficina.",
+    "traces": "Ela desloca o arquivo de metal por cima das últimas pisadas.",
+    "visible": "Edith pendura o aviso de novo e leva a passadeira ao depósito sobre o carrinho."
+  }
+}

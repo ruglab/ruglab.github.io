@@ -1,0 +1,383 @@
+/* ==========================================================================
+   RUG LAB — RETRO 1997 identity layer (loaded after styles.css)
+   The workshop is a tape from a security camera in a small rug shop, 1997.
+   Every HUD element is a physical object of that era:
+     panels   -> smoked-black VCR plastic with screws and silkscreen labels
+     numbers  -> vacuum-fluorescent display (VFD) glass, cyan glow
+     names    -> red DYMO embossed label tape
+     tools    -> rubber VCR keys with a power LED
+     paper    -> continuous-form printer paper (tractor holes, green bars)
+   Colour is rationed: plastic greys, VFD cyan, REC red, amber; the rug owns the colour.
+   ========================================================================== */
+:root {
+  --ink: #050506;
+  --wood-0: #141517;      /* plastic shadow */
+  --wood-1: #1f2023;      /* plastic */
+  --wood-2: #2e3034;      /* plastic highlight */
+  --cream: #dcd8cb;       /* silkscreen print */
+  --cream-dim: #8f8b80;
+  --gold: #9ff7e4;        /* VFD cyan (was gold) */
+  --teal: #9ff7e4;
+  --teal-dk: #2b8f80;
+  --orange: #ffb02e;      /* amber indicator */
+  --orange-dk: #a86a00;
+  --pink: #ff4d5e;
+  --green: #7dff9b;
+  --green-dk: #1f8a45;
+  --blue: #7cc4ff;
+  --violet: #c49bff;
+  --rec: #ff3b30;
+  --vfd: #9ff7e4;
+  --vfd-glow: 0 0 4px #7ff0d8cc, 0 0 12px #4fe0c455;
+  --paper: #f1eedf;
+  --paper-ink: #24221d;
+  --font-label: "Nunito Variable", "Nunito", system-ui, sans-serif;
+  --outline: 1px solid #000;
+  --r-panel: 7px;
+  --r-btn: 5px;
+  /* Molded plastic: top light, grain, bottom shadow, two screws. */
+  --panel-bg:
+    radial-gradient(circle at 10px 10px, #5a5d63 0 2px, #0b0b0c 2.5px 3.5px, transparent 4px),
+    radial-gradient(circle at calc(100% - 10px) 10px, #5a5d63 0 2px, #0b0b0c 2.5px 3.5px, transparent 4px),
+    repeating-linear-gradient(90deg, #ffffff03 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, #34363b 0, #232428 3px, #1a1b1e 70%, #131416 100%);
+  --panel-shadow: 0 1px 0 #ffffff14 inset, 0 -2px 0 #00000080 inset, 0 3px 0 #000, 0 10px 22px #000a;
+  background: #0c0c0d;
+}
+body { background: radial-gradient(ellipse at 50% 40%, #1d1e20, #070708 75%); }
+
+/* ---------- shared materials ---------- */
+.hud-plate, .dock-tools, .utility-rail, .restoration-ui dialog {
+  border: 1px solid #000 !important; border-radius: var(--r-panel) !important;
+}
+/* Silkscreen labels */
+.restoration-heading > span, .remaining-heading > span, .restoration-metrics, .career-contract,
+.contract-order small, .dock-tool span, .workpiece-name {
+  font-family: var(--font-label) !important; font-weight: 800 !important; text-transform: uppercase;
+  letter-spacing: .16em !important; color: var(--cream-dim) !important; text-shadow: none !important; font-size: 10.5px !important;
+}
+/* VFD windows: dark glass, glowing cyan segments */
+.restoration-value, .career-money, .remaining-note, .scan-summary, .career-rank, .upgrade-slots {
+  font-family: var(--font-vcr) !important; font-weight: 400; color: var(--vfd) !important;
+  -webkit-text-stroke: 0 !important; text-shadow: var(--vfd-glow) !important; letter-spacing: .06em;
+}
+.career-money, .restoration-value {
+  padding: 2px 10px 0; border-radius: 4px; line-height: 1 !important;
+  background: linear-gradient(180deg, #030807, #07120f); box-shadow: inset 0 2px 6px #000, inset 0 0 0 1px #000, 0 1px 0 #ffffff10;
+}
+.career-money { font-size: 30px !important; }
+.career-rank { font-size: 18px !important; }
+
+/* ---------- buttons: rubber VCR keys ---------- */
+.restoration-ui button, .title-play {
+  --btn: #3b3d42; --btn-lo: #24262a; --btn-ink: var(--cream);
+  font-family: var(--font-label); font-weight: 900; font-size: 12px; text-transform: uppercase; letter-spacing: .14em;
+  text-shadow: 0 -1px 0 #000;
+  border: 1px solid #000; border-radius: var(--r-btn);
+  box-shadow: 0 3px 0 #000, inset 0 1px 0 #ffffff26, inset 0 -2px 0 #0000006b;
+}
+.restoration-ui button:active:not(:disabled), .title-play:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 0 0 #000, inset 0 2px 4px #000a; }
+.restoration-ui button:focus-visible, .title-play:focus-visible { outline: 2px solid var(--vfd); outline-offset: 2px; }
+/* Go keys carry an amber stripe, like a VCR's PLAY/REC */
+.restoration-ui .next-rug, .restoration-ui .contract-order button, .restoration-ui .wallpaper-generate,
+.restoration-ui .dev-actions button:first-child, .restoration-ui .upgrade-card button:not(:disabled), .restoration-ui .save-photo {
+  --btn: #3b3d42; --btn-lo: #24262a; --btn-ink: var(--cream); text-shadow: 0 -1px 0 #000;
+  border-top: 3px solid var(--orange) !important;
+}
+.restoration-ui dialog > header > button, .gallery-close { --btn: #3b3d42; --btn-lo: #24262a; --btn-ink: var(--cream); border-top: 3px solid var(--rec) !important; }
+.restoration-ui .header-new-job { --btn: #3b3d42; --btn-lo: #24262a; --btn-ink: var(--cream); text-shadow: 0 -1px 0 #000; font-size: 12px; }
+.restoration-ui .header-new-job[aria-expanded="true"] { --btn: #4a4d53; border-top: 3px solid var(--vfd) !important; }
+kbd {
+  font-family: var(--font-vcr); font-size: 14px; line-height: .9; color: var(--vfd); background: #050a09;
+  border: 1px solid #000; border-radius: 3px; box-shadow: inset 0 1px 3px #000; text-shadow: var(--vfd-glow); padding: 2px 4px 1px;
+}
+
+/* ---------- header ---------- */
+.workshop-brand small {
+  font-family: var(--font-vcr); font-size: 15px; letter-spacing: .1em; color: var(--rec);
+  background: none; border: 0; box-shadow: none; padding: 0; text-shadow: 0 0 6px #ff3b3088;
+}
+.workshop-brand small::before { content: '● '; animation: rec-blink 1.6s steps(1) infinite; }
+/* Client name on red DYMO tape: embossed white capitals, notched ends. */
+.workshop-brand h1 {
+  display: inline-block; max-width: 100%; margin-top: 2px; padding: 3px 12px 2px;
+  font-family: var(--font-label); font-weight: 900; font-size: clamp(15px, 1.35vw, 20px); letter-spacing: .14em; text-transform: uppercase;
+  color: #fbe9e6; background: linear-gradient(180deg, #d81e2c, #a3101c); transform: rotate(-1.2deg);
+  text-shadow: 0 1px 0 #ffffff55, 0 -1px 0 #5c0008;
+  clip-path: polygon(0 0, 100% 0, 98.5% 50%, 100% 100%, 0 100%, 1.5% 50%);
+  box-shadow: inset 0 1px 0 #ffffff44;
+}
+.job-progress progress, .career-xp {
+  height: 10px !important; border: 1px solid #000 !important; border-radius: 2px !important; background: #050a09 !important; box-shadow: inset 0 1px 3px #000 !important;
+}
+.job-progress progress::-webkit-progress-value, .career-xp i {
+  background: repeating-linear-gradient(90deg, var(--vfd) 0 5px, transparent 5px 7px) !important; box-shadow: 0 0 6px #6fe8d0aa !important;
+}
+.remaining-list li { background: #050a09 !important; border: 1px solid #000 !important; border-radius: 3px !important; box-shadow: inset 0 1px 4px #000; }
+.remaining-list b { font-family: var(--font-vcr) !important; font-size: 17px !important; letter-spacing: .05em; color: var(--vfd) !important; text-shadow: var(--vfd-glow) !important; }
+.remaining-check { width: 9px !important; height: 9px !important; border: 1px solid #000 !important; background: #3a0d0d !important; box-shadow: inset 0 1px 1px #000; }
+.remaining-list [data-state="done"] .remaining-check { background: var(--green) !important; box-shadow: 0 0 6px var(--green) !important; }
+.remaining-list [data-state="done"] .remaining-check::after { content: none !important; }
+.remaining-list [data-state="done"] { background: #04110a !important; }
+.remaining-list [data-state="done"] b { color: var(--green) !important; text-shadow: 0 0 6px #4cff8a88 !important; }
+.remaining-list i { height: 3px !important; border-radius: 0 !important; }
+.remaining-list u { border-radius: 0 !important; }
+.remaining-list [data-kind] u { background: var(--vfd) !important; box-shadow: 0 0 4px var(--vfd); }
+
+/* ---------- dock: a row of VCR keys with power LEDs ---------- */
+.dock-context { background: #0b0c0dee !important; border: 1px solid #000 !important; border-radius: 4px !important; box-shadow: 0 3px 0 #000, inset 0 1px 0 #ffffff14 !important; }
+.dock-advice { font-family: var(--font-vcr); font-weight: 400; font-size: 20px; letter-spacing: .03em; color: var(--vfd); text-shadow: var(--vfd-glow); }
+.dock-material { font-family: var(--font-label); font-weight: 900; font-size: 10px; letter-spacing: .16em; border: 1px solid #000 !important; border-radius: 2px !important; }
+.restoration-ui .nozzle-toggle { border-radius: 3px; box-shadow: 0 2px 0 #000; font-size: 11px; }
+.dock-tools { gap: 8px !important; padding: 10px 12px !important; }
+.restoration-ui .dock-tool {
+  --btn: #303237; --btn-lo: #1c1d20; border-radius: 6px; min-height: 86px; padding-top: 14px;
+  background: linear-gradient(180deg, var(--btn), var(--btn-lo)) !important;
+  box-shadow: 0 4px 0 #000, inset 0 1px 0 #ffffff1f, inset 0 -3px 0 #00000080;
+}
+/* Power LED: dark until the key is engaged. */
+.restoration-ui .dock-tool::before {
+  content: ''; position: absolute; top: 7px; right: 9px; width: 7px; height: 7px; border-radius: 50%;
+  background: #2a0a0a; box-shadow: inset 0 1px 1px #000;
+}
+.restoration-ui .dock-tool[aria-pressed="true"] {
+  --btn: #3d4046; --btn-lo: #26282c; color: var(--cream); text-shadow: 0 -1px 0 #000;
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #000, inset 0 2px 5px #000c, 0 0 0 1px color-mix(in srgb, var(--tool-accent) 60%, transparent);
+}
+.restoration-ui .dock-tool[aria-pressed="true"]::before { background: var(--rec); box-shadow: 0 0 6px var(--rec), 0 0 12px #ff3b3088; }
+.restoration-ui .dock-tool[aria-pressed="true"] span { color: var(--cream) !important; }
+.dock-tool[aria-pressed="true"] img { animation: none; filter: drop-shadow(0 0 6px color-mix(in srgb, var(--tool-accent) 50%, transparent)) drop-shadow(0 3px 0 #0008); }
+.dock-tool kbd { left: 6px; top: 5px; }
+
+/* ---------- toasts, menus ---------- */
+.career-toast {
+  font-family: var(--font-vcr) !important; font-size: 24px !important; color: var(--vfd) !important; text-shadow: var(--vfd-glow);
+  background: #050a09 !important; border: 1px solid #000 !important; border-radius: 4px !important; box-shadow: 0 3px 0 #000, 0 10px 24px #000a !important;
+}
+.restoration-ui dialog { background: var(--panel-bg) !important; box-shadow: var(--panel-shadow) !important; }
+.restoration-ui dialog h2 { font-family: var(--font-display) !important; font-weight: 400; text-transform: uppercase; letter-spacing: .05em; }
+.restoration-ui dialog .contract-order h3 { font-family: var(--font-vcr) !important; font-weight: 400 !important; text-transform: uppercase; letter-spacing: .04em; }
+
+/* ---------- paper: continuous-form printer stock ---------- */
+.contract-order, .job-finish {
+  border-radius: 2px !important; border: 0 !important;
+  background:
+    radial-gradient(circle, #00000055 0 3.5px, transparent 4px) 6px 8px / 100% 22px repeat-y,
+    radial-gradient(circle, #00000055 0 3.5px, transparent 4px) calc(100% - 6px) 8px / 100% 22px repeat-y,
+    repeating-linear-gradient(180deg, #d9ecd9 0 22px, var(--paper) 22px 44px) !important;
+  box-shadow: 0 6px 16px #000a, inset 22px 0 0 #ffffff00 !important;
+  padding-left: 30px !important; padding-right: 30px !important;
+}
+/* The tractor-feed strip is drawn by the radial holes above; perforation lines: */
+.contract-order::after, .job-finish::after {
+  content: ''; position: absolute; top: 0; bottom: 0; left: 20px; right: 20px; pointer-events: none;
+  border-left: 1px dashed #0002; border-right: 1px dashed #0002;
+}
+.contract-order::before { display: none !important; }
+.contract-order h3, .contract-order strong, .contract-order blockquote, .finish-receipt, .result-details > strong {
+  font-family: var(--font-vcr) !important; font-weight: 400 !important; color: var(--paper-ink) !important;
+  -webkit-text-stroke: 0 !important; text-shadow: none !important; letter-spacing: .03em;
+}
+.contract-order h3 { font-size: 30px !important; }
+.contract-order strong { font-size: 28px !important; }
+.contract-order blockquote { font-size: 19px !important; font-style: normal !important; line-height: 1.15 !important; }
+.finish-receipt { font-size: 20px !important; line-height: 1.25 !important; background: transparent !important; border: 1px dashed #0003 !important; border-radius: 0 !important; }
+.result-details > strong { font-size: clamp(30px, 3.4vw, 44px) !important; transform: none !important; }
+.contract-order { transform: none !important; }
+
+/* ---------- title: VCR PLAY key ---------- */
+.title-screen .title-play {
+  font-family: var(--font-vcr); font-weight: 400; font-size: clamp(30px, min(3.4vw, 5.6vh), 46px); letter-spacing: .18em;
+  padding: .12em 1.2em .05em; color: var(--vfd); text-shadow: var(--vfd-glow);
+  background: linear-gradient(180deg, #34363b, #1d1e21); border: 1px solid #000; border-radius: 6px;
+  border-top: 3px solid var(--orange);
+  box-shadow: 0 5px 0 #000, 0 14px 26px #000c, inset 0 1px 0 #ffffff22;
+}
+.title-screen .title-play::before { content: '▶ '; }
+.title-screen .title-play:disabled { filter: none; color: #3d5852; text-shadow: none; }
+.title-screen .title-play:disabled::before { content: ''; }
+.title-screen {
+  background:
+    repeating-linear-gradient(90deg, #ffffff03 0 1px, transparent 1px 4px),
+    linear-gradient(180deg, #232427, #141517 70%, #0b0b0c) !important;
+}
+.title-kicker { color: var(--vfd) !important; text-shadow: var(--vfd-glow) !important; }
+
+/* ---------- type: condensed 90s VHS-box display face replaces the cartoon face ---------- */
+:root { --font-display: "Anton", "Impact", "Arial Narrow", sans-serif; }
+.restoration-ui h2, .restoration-ui h3 { letter-spacing: .04em !important; text-transform: uppercase; }
+.restoration-ui dialog h2 {
+  color: var(--cream) !important; -webkit-text-stroke: 0 !important; font-weight: 400 !important;
+  text-shadow: -1px 0 0 #ff2a5f88, 1px 0 0 #22e3ff88, 0 3px 0 #000 !important;
+}
+.restoration-ui dialog header small, .album-number {
+  font-family: var(--font-vcr) !important; font-size: 16px !important; letter-spacing: .08em !important; font-weight: 400 !important;
+  color: var(--rec) !important; background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important;
+  text-shadow: 0 0 6px #ff3b3077 !important;
+}
+.restoration-ui dialog header small::before { content: '■ '; }
+/* Title: VHS cover logo — chrome-to-sunset condensed caps, misregistered print. */
+.title-logo {
+  font-family: var(--font-display) !important; font-size: clamp(52px, min(11vw, 16vh), 160px) !important; letter-spacing: .02em; line-height: .9 !important;
+  -webkit-text-stroke: 0 !important; gap: .22em !important;
+  color: transparent !important;
+  background: linear-gradient(180deg, #f4f1e6 0 46%, #9a958a 50%, #f0b347 54%, #e0562f 78%, #8f1c3a 100%);
+  -webkit-background-clip: text; background-clip: text;
+  filter: drop-shadow(-2px 0 0 #ff2a5f99) drop-shadow(2px 0 0 #22e3ff88) drop-shadow(0 5px 0 #000);
+  text-shadow: none !important;
+}
+.title-logo span { color: transparent !important; transform: none !important; font-style: normal; }
+.title-logo span:last-child { font-style: italic; }
+.title-kicker { font-family: var(--font-vcr) !important; letter-spacing: .3em !important; }
+/* Contract paper: tractor holes in the margins, not the middle */
+.contract-order, .job-finish {
+  background:
+    radial-gradient(circle at 6px 11px, #2a2a2a66 0 3.5px, transparent 4px) left top / 12px 22px repeat-y,
+    radial-gradient(circle at 6px 11px, #2a2a2a66 0 3.5px, transparent 4px) right top / 12px 22px repeat-y,
+    repeating-linear-gradient(180deg, #d9ecd9 0 22px, var(--paper) 22px 44px) !important;
+}
+.contract-order small, .contract-order p, .contract-order span { color: #5a564b !important; }
+.dock-tool { padding-top: 10px !important; }
+.restoration-ui .dock-tool img { margin-bottom: 2px; }
+
+/* ---------- intro: proportions, alignment, tape playback ---------- */
+.title-rug { width: min(62cqw, calc(80cqh * 720 / 460), 760px) !important; filter: drop-shadow(0 18px 22px #000b) saturate(.72) sepia(.18) contrast(1.06) !important; }
+.title-logo span { padding: 0 .1em; }                 /* italic B no longer clipped by background-clip */
+.title-logo span:last-child { padding-right: .16em; }
+.title-screen .title-play {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5em; line-height: 1;
+  padding: .32em 1.1em .26em .95em !important;
+}
+.title-screen .title-play::before {
+  content: '' !important; width: 0; height: 0; flex: none; transform: translateY(-.04em);
+  border-left: .62em solid currentColor; border-top: .36em solid transparent; border-bottom: .36em solid transparent;
+  filter: drop-shadow(0 0 4px #7ff0d8aa);
+}
+.title-screen .title-play:disabled::before { border-left-color: transparent; width: 0; border-left-width: 0; }
+/* Darker, older tape: crushed edges, cold cast, the whole picture breathes and slips. */
+.title-screen::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 5;
+  background: radial-gradient(ellipse 70% 62% at 50% 46%, transparent 40%, #000a 85%, #000 115%);
+  mix-blend-mode: multiply;
+}
+.title-head, .title-stage, .title-foot { animation: tape-slip 9s steps(1) infinite; }
+@keyframes tape-slip {
+  0%, 61%, 63.5%, 88%, 89% { transform: none; filter: none; }
+  61.5% { transform: translateX(4px) skewX(-1.5deg); filter: hue-rotate(-12deg); }
+  62.5% { transform: translateX(-3px); }
+  88.5% { transform: translateY(-2px) translateX(2px); filter: brightness(1.25) blur(.4px); }
+}
+.title-screen.is-leaving .title-head, .title-screen.is-leaving .title-foot, .title-screen.is-leaving .title-stage { animation: fade-out .3s .45s ease both; }
+/* Tape boot: blue VIDEO screen, PLAY, then snow — before the picture locks. */
+.title-tape {
+  position: absolute; inset: 0; z-index: 20; pointer-events: none; display: grid; place-items: center;
+  background: #1323a8; animation: tape-boot 1.9s steps(1) both;
+}
+.title-tape span { font: 400 clamp(28px, 5vh, 54px) var(--font-vcr); color: #e8ecff; letter-spacing: .12em; position: absolute; left: 4vw; top: 4vh; }
+.title-tape i { position: absolute; inset: 0; opacity: 0; background-image: inherit; animation: snow-on 1.9s steps(1) both; }
+@keyframes tape-boot { 0% { opacity: 1; } 99% { opacity: 1; } 100% { opacity: 0; visibility: hidden; } }
+@keyframes snow-on { 0%, 54% { opacity: 0; } 55% { opacity: 1; } 100% { opacity: 1; } }
+.title-screen.is-quick .title-tape { display: none; }
+.title-tagline .ghost { color: #c9302c; text-shadow: 0 0 6px #ff3b3077, 2px 0 0 #22e3ff55; }
+@media (prefers-reduced-motion: reduce) { .title-head, .title-stage, .title-foot { animation: none; } .title-tape { display: none; } }
+
+/* ---------- 16% darker picture (whole game: canvas + HUD) ---------- */
+.footage-dim { position: absolute; inset: 0; background: #000; opacity: .16; }
+
+/* ---------- logo: one block, bone-white, ghosted like a 3rd-generation dub ---------- */
+.title-logo {
+  gap: 0 !important; color: #d8d2c2 !important; background: none !important;
+  -webkit-background-clip: border-box; background-clip: border-box;
+  font-size: clamp(56px, min(12vw, 17vh), 176px) !important; letter-spacing: -.01em; line-height: .86 !important;
+  filter: blur(.35px) contrast(1.05) !important;
+  text-shadow:
+    -3px 0 0 #b3121f99, 3px 0 0 #1fa6a855,
+    14px 0 1px #d8d2c214,              /* tape ghost: a faint echo to the right */
+    0 0 18px #00000099, 0 6px 0 #000 !important;
+}
+.title-logo span { color: inherit !important; padding: 0 !important; font-style: normal !important; }
+.title-logo span:last-child { color: #8f1620 !important; text-shadow: -2px 0 0 #ff2a3f66, 2px 0 0 #1fa6a844, 14px 0 1px #8f162022, 0 6px 0 #000 !important; }
+.title-kicker { color: #8fa9a2 !important; text-shadow: 0 0 6px #4fe0c433 !important; opacity: .85; }
+
+/* ---------- dock status display: fixed cells, nothing moves ---------- */
+.restoration-ui .dock-context {
+  display: grid !important; grid-template-columns: 1.15fr .9fr 2.2fr; align-items: stretch; gap: 0 !important;
+  width: 100%; min-height: 44px; padding: 0 !important; border-radius: 5px !important; overflow: hidden;
+  background: #050a09 !important; box-shadow: 0 3px 0 #000, inset 0 2px 8px #000, inset 0 0 0 1px #000 !important;
+}
+.dock-cell { position: relative; display: flex; align-items: center; gap: 8px; min-width: 0; padding: 14px 12px 5px; }
+.dock-cell + .dock-cell { border-left: 1px solid #1a2a27; }
+.dock-cell small {
+  position: absolute; left: 12px; top: 3px; font: 800 8.5px var(--font-label); letter-spacing: .2em; text-transform: uppercase; color: #4f6d67;
+}
+.dock-tool-name, .dock-material, .dock-advice {
+  font-family: var(--font-vcr) !important; font-weight: 400 !important; font-size: 19px !important; line-height: 1;
+  color: var(--vfd) !important; text-shadow: var(--vfd-glow) !important; letter-spacing: .04em;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;
+}
+.dock-tool-name { text-transform: uppercase; flex: 1; }
+.restoration-ui .dock-material {
+  display: block !important; padding: 0 !important; border: 0 !important; background: none !important; text-transform: uppercase; width: 8.5em;
+}
+.dock-material[data-state="INSPEÇÃO"] { color: #3c5a54 !important; text-shadow: none !important; }
+.dock-material[data-state="SECO"] { color: var(--orange) !important; text-shadow: 0 0 6px #ffb02e66 !important; }
+.dock-material[data-state="ENCHARCADO"] { color: #7cc4ff !important; text-shadow: 0 0 6px #7cc4ff88 !important; }
+.dock-gauge { display: flex; gap: 2px; flex: none; }
+.dock-gauge i { width: 6px; height: 16px; background: #0e1b19; box-shadow: inset 0 0 0 1px #000; }
+.dock-gauge[data-level="SECO"] i:nth-child(1) { background: var(--orange); box-shadow: 0 0 5px #ffb02e88; }
+.dock-gauge[data-level="ÚMIDO"] i:nth-child(-n+2) { background: var(--vfd); box-shadow: 0 0 5px #7ff0d888; }
+.dock-gauge[data-level="ENCHARCADO"] i { background: #7cc4ff; box-shadow: 0 0 5px #7cc4ff88; }
+.dock-advice { font-size: 18px !important; flex: 1; }
+.restoration-ui .nozzle-toggle {
+  flex: none; padding: 2px 7px !important; font: 400 15px var(--font-vcr) !important; letter-spacing: .04em;
+  --btn: #1c2422; --btn-lo: #121816; color: var(--cream) !important; border-top-width: 1px !important; box-shadow: 0 2px 0 #000 !important;
+}
+.restoration-ui .nozzle-toggle[aria-pressed="true"] { --btn: #3a2a08; --btn-lo: #241a05; color: var(--orange) !important; }
+.restoration-ui .nozzle-toggle.is-off { visibility: hidden; }
+.nozzle-toggle kbd { font-size: 12px; margin-left: 4px; }
+@media (max-width: 720px) { .restoration-ui .dock-context { grid-template-columns: 1fr 1fr; } .dock-cell-hint { display: none; } }
+
+/* ---------- intro: centred composition ---------- */
+.title-screen {
+  grid-template-rows: auto auto auto !important; align-content: center !important; row-gap: clamp(10px, 2.6vh, 28px);
+  padding: 6vh 16px !important;
+}
+.title-stage { height: min(44vh, 420px) !important; width: 100%; }
+.title-rug { width: min(70cqw, calc(92cqh * 720 / 460), 700px) !important; }
+.title-head p, .title-foot p { margin-block: 0 .4em; }
+.title-tagline { margin-bottom: clamp(8px, 1.6vh, 14px) !important; }
+
+/* ---------- intro gate: insert the tape (audio needs a gesture) ---------- */
+.title-insert {
+  position: absolute; inset: 0; z-index: 40; display: grid; place-content: center; justify-items: center; gap: 14px;
+  background: #000; border: 0; cursor: pointer; color: #d8d2c2; font: inherit;
+}
+.title-insert b { font: 400 clamp(26px, 4.4vh, 44px) var(--font-vcr); letter-spacing: .3em; text-shadow: -2px 0 0 #b3121f88, 2px 0 0 #1fa6a866; animation: rec-blink 1.4s steps(1) infinite; }
+.title-insert small { font: 400 clamp(14px, 2vh, 18px) var(--font-vcr); letter-spacing: .18em; color: #6d6a62; }
+.title-insert-slot {
+  width: clamp(180px, 26vw, 320px); height: clamp(14px, 2.2vh, 22px); border-radius: 3px; margin-bottom: 18px;
+  background: linear-gradient(180deg, #000, #121212 40%, #050505); box-shadow: 0 0 0 3px #1d1d1f, 0 0 0 4px #000, 0 1px 0 5px #2c2c30;
+}
+.title-insert:focus-visible { outline: none; } .title-insert:focus-visible b { color: var(--vfd); }
+.title-screen:not(.is-idle) .title-insert { display: none; }
+.title-screen.is-idle { animation: none !important; }
+.title-screen.is-idle * { animation-play-state: paused !important; }
+.title-screen.is-idle .title-insert b { animation-play-state: running !important; }
+
+/* ---------- night work: water temperature, deadline OSD, luminol ---------- */
+.restoration-ui .temp-toggle {
+  flex: none; padding: 2px 7px !important; font: 400 15px var(--font-vcr) !important; letter-spacing: .04em;
+  --btn: #0d1d2a; --btn-lo: #08131c; color: #7cc4ff !important; border-top-width: 1px !important; box-shadow: 0 2px 0 #000 !important;
+}
+.restoration-ui .temp-toggle[aria-pressed="true"] { --btn: #3a0c08; --btn-lo: #240704; color: #ff6a3d !important; text-shadow: 0 0 6px #ff3b1f88; }
+.restoration-ui .temp-toggle.is-off { visibility: hidden; }
+.temp-toggle kbd { font-size: 12px; margin-left: 4px; }
+.footage-osd-tr { top: 18px; right: 22px; color: #ff4b4b; text-shadow: 0 0 6px #ff3b3088, -1px 0 0 #22e3ff55; }
+.footage.is-late .osd-deadline { animation: rec-blink 1s steps(1) infinite; }
+.workshop-dock.is-luminol .dock-context { box-shadow: 0 3px 0 #000, inset 0 0 0 1px #2a5cff, 0 0 18px #2a5cff55 !important; }
+.remaining-list li[data-kind="blood"] b { color: #ff4b4b !important; text-shadow: 0 0 6px #ff3b3088 !important; }
+.remaining-list li[data-kind="blood"][data-state="done"] b { color: var(--green) !important; }
+.remaining-list li[hidden] { display: none !important; }
+.footage-osd-tr { top: auto !important; right: 18px !important; bottom: 36px !important; }
+.title-hint { margin-top: clamp(14px, 2.6vh, 26px) !important; }

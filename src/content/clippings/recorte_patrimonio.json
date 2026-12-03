@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_patrimonio",
+  "date": "24/04/1997",
+  "paper": "Northbank Ledger",
+  "headline": "Ferro-velho retira monitor do balcão",
+  "body": "O lote da Rook Salvage inclui uma ficha patrimonial sem equipamento correspondente. Um aparelho foi recolhido depois de falhar durante a demonstração ao comprador.",
+  "trigger": {
+    "after": "rook_balanca"
+  }
+}

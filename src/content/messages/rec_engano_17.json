@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_engano_17",
+  "from": "Linha sem identificação",
+  "tone": "estranho",
+  "text": "Moço, segura o orelhão da esquina. Minha moeda ficou pendurada. Toda vez que alguém atende ela cai de volta pro mesmo lugar.",
+  "trigger": {
+    "day": 17
+  }
+}

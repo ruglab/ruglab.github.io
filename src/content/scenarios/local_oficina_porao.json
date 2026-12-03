@@ -1,0 +1,10 @@
+{
+  "collection": "scenarios",
+  "id": "local_oficina_porao",
+  "name": "Oficina · Porão",
+  "cam": "CAM 04 · PORÃO",
+  "floor": "concrete",
+  "light": "lamp",
+  "mood": "A lâmpada balança sobre um volume enrolado. Ao pé da escada, o ruído do carretel vem do lado de dentro da porta de ferro.",
+  "minLevel": 5
+}

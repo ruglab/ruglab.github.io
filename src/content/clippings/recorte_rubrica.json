@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_rubrica",
+  "date": "28/06/1997",
+  "paper": "Northbank Ledger",
+  "headline": "Arquivo da paróquia recebe livro devolvido",
+  "body": "As páginas do aterramento apresentam duas rubricas no mesmo campo. A secretaria afirma que a tinta de uma delas atravessou o papel durante a guarda.",
+  "trigger": {
+    "after": "bell_sacristia"
+  }
+}

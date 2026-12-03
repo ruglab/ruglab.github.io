@@ -1,0 +1,20 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>RUG LAB / QA de carreira</title><div id="game"></div>
+<script type="module">
+// Development-only fixture. Not imported by index.html or included in dist.
+import Phaser from 'phaser';
+import '../src/styles.css';
+import { WorkshopScene } from '../src/scenes/WorkshopScene.js';
+class CareerFixture extends WorkshopScene {
+  create(){
+    super.create();
+    const records=new Map();this.career.storage={getItem:k=>records.get(k),setItem:(k,v)=>records.set(k,v)};
+    Object.assign(this.career.state,{money:600,xp:280,jobs:3,upgrades:{scanner:2}});
+    for(const name of ['drySoil','embeddedSoil','protectedSoil','suspendedSoil','foamDirt','soap','foam','water'])this.simulation[name].fill(0);
+    this.simulation.wetness.fill(.22);this.applyEquipment();
+    const finish=document.createElement('button');finish.textContent='QA: concluir secagem';
+    finish.style.cssText='position:fixed;left:45%;top:0;z-index:30;font:10px monospace';
+    finish.onclick=()=>{this.workshopAudio.start();this.simulation.wetness.fill(0);finish.remove();};document.body.append(finish);
+  }
+}
+new Phaser.Game({type:Phaser.AUTO,parent:'game',scale:{mode:Phaser.Scale.RESIZE,width:innerWidth,height:innerHeight},render:{antialias:true},scene:[CareerFixture]});
+</script></html>

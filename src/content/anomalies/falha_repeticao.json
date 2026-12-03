@@ -1,0 +1,8 @@
+{
+  "collection": "anomalies",
+  "id": "falha_repeticao",
+  "cam": "CAM 02 · OFICINA",
+  "clock": "06:00:00",
+  "text": "O DIA AINDA NÃO VIROU",
+  "weight": 0.7
+}

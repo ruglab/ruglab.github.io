@@ -1,0 +1,31 @@
+{
+  "collection": "cases",
+  "id": "wicker_cha",
+  "client": "joan_wicker",
+  "title": "Mesa de visitas",
+  "claim": "O café era pra seis. Vieram cinco e alguém serviu a cadeira vazia. Salva o tom da borda, que eu tenho a amostra.",
+  "truth": "O bule rachou na mesa de canto. Joan só levantou a toalha no fim da visita.",
+  "night": false,
+  "minLevel": 3,
+  "weight": 1.1,
+  "pay": 1.19,
+  "xp": 118,
+  "soil": {
+    "material": "dust",
+    "stainMaterial": "coffee",
+    "layout": "rings",
+    "coverage": 0.47,
+    "dry": 0.59,
+    "embedded": 0.46,
+    "patches": 9,
+    "stainSize": 0.9
+  },
+  "unlocks": [
+    "rec_wicker_cha"
+  ],
+  "verdicts": {
+    "clean": "Joan compara a borda com a amostra e deixa a ficha do salão assinada.",
+    "traces": "Ela esconde a auréola sob a mesa de canto e marca o lado no avesso.",
+    "visible": "Joan cobre a cadeira com a toalha e enrola o tapete para guardar."
+  }
+}

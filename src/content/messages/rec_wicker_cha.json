@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_wicker_cha",
+  "from": "Joan Wicker",
+  "tone": "estranho",
+  "text": "Voltei o bule pro armário. Na lista de visitas, a cadeira vazia consta como quem serviu.",
+  "trigger": {
+    "after": "wicker_cha"
+  }
+}

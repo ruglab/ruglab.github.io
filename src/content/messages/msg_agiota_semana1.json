@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "msg_agiota_semana1",
+  "from": "Benny (agiota)",
+  "tone": "ameaça",
+  "text": "Fala, sobrinho. Primeira parcela vence sexta. Seu tio sempre pagou em dia. Sempre. Não me faz ir aí.",
+  "trigger": {
+    "day": 1
+  }
+}

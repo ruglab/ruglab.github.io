@@ -1,0 +1,32 @@
+{
+  "collection": "tapes",
+  "id": "vhs_baixa",
+  "label": "TERCEIRA BAIXA",
+  "cam": "CAM 06 · ELEVADOR",
+  "duration": "03:10",
+  "lines": [
+    {
+      "t": "00:08",
+      "text": "(O elevador mostra T no visor. A porta abre num piso de ladrilho.)"
+    },
+    {
+      "t": "00:26",
+      "text": "TIO: Vance comprou os recibos. A parte que ele quer é a linha da data."
+    },
+    {
+      "t": "00:52",
+      "text": "(A caixa passa de mão em mão. O visor continua no T.)"
+    },
+    {
+      "t": "01:21",
+      "text": "TIO: Se o Benny cobrar a quarta vez, pede pra ele botar o que recebeu em cima da mesa."
+    },
+    {
+      "t": "01:46",
+      "text": "(Uma folha cai na catraca. A sombra no piso demora a cair.)"
+    }
+  ],
+  "trigger": {
+    "flag": "feito_slate_catraca"
+  }
+}

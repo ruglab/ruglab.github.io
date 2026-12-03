@@ -1,0 +1,8 @@
+{
+  "collection": "anomalies",
+  "id": "falha_retorno_sete",
+  "cam": "CAM 07 · QUARTO 07B",
+  "clock": "04:06:59",
+  "text": "SEM CHECK-OUT",
+  "weight": 0.43
+}

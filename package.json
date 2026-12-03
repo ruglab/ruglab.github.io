@@ -1,0 +1,30 @@
+{
+  "name": "rug-lab",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "dev": "vite",
+    "app": "node scripts/app.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/nunito": "^5.3.0",
+    "@fontsource/anton": "^5.3.0",
+    "@fontsource/lilita-one": "^5.3.0",
+    "@fontsource/vt323": "^5.3.0",
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.57",
+    "vite": "7.1.5"
+  },
+  "license": "MIT",
+  "description": "RUG LAB — simulador retrô de limpeza de tapetes com horror investigativo (Phaser 3).",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ruglab/ruglab.github.io"
+  },
+  "homepage": "https://ruglab.github.io"
+}

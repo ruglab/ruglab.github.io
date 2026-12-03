@@ -1,0 +1,10 @@
+{
+  "collection": "scenarios",
+  "id": "local_rook_cabine",
+  "name": "Rook Salvage · Balança",
+  "cam": "CAM 12 · BALANÇA",
+  "floor": "concrete",
+  "light": "daylight",
+  "mood": "O vidro da cabine devolve o portão já fechado. Pela janela aberta, a folha da direita ainda está vindo devagar.",
+  "minLevel": 3
+}

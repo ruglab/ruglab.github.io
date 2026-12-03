@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_march_fundos",
+  "from": "Ivy March",
+  "tone": "súplica",
+  "text": "No livro tá o número do meu sapato. Hoje, no mesmo espaço, apareceu o teu número de telefone. Eu tapei a folha com a circular do gás.",
+  "trigger": {
+    "after": "march_fundos"
+  }
+}

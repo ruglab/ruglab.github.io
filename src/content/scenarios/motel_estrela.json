@@ -1,0 +1,10 @@
+{
+  "collection": "scenarios",
+  "id": "motel_estrela",
+  "name": "Starlight Motel · Quarto 7",
+  "cam": "CAM 07 · QUARTO",
+  "floor": "carpet",
+  "light": "neon",
+  "mood": "Neon rosa pela persiana, espelho no teto, ar-condicionado pingando. A TV liga sozinha no canal fora do ar.",
+  "minLevel": 2
+}

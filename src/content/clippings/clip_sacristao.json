@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "clip_sacristao",
+  "date": "02/04/1997",
+  "paper": "Folha do Bairro Alto",
+  "headline": "Sacristão da Paróquia São Judas viaja sem avisar",
+  "body": "Fiéis estranharam a ausência de Amos nas missas da semana. A paróquia informou que ele \"foi visitar parentes no interior\". O sino da torre não toca desde domingo.",
+  "trigger": {
+    "after": "celeste_passadeira"
+  }
+}

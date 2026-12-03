@@ -1,0 +1,43 @@
+{
+  "collection": "cases",
+  "id": "pike_espera",
+  "client": "nora_pike",
+  "title": "O veludo da espera",
+  "claim": "Foi ferrugem do suporte de coroa. Molhou onde o vaso encostava. Amanhã tem visita e esse banco pega logo na vista.",
+  "truth": "A maca de um adulto sem identificação ficou parada na sala de espera durante a queda de luz. O sangue que vazou da roda ficou sob o suporte das coroas.",
+  "night": true,
+  "minLevel": 2,
+  "weight": 1.2,
+  "pay": 2.05,
+  "xp": 172,
+  "soil": {
+    "material": "dust",
+    "stainMaterial": "earth",
+    "layout": "rings",
+    "coverage": 0.43,
+    "dry": 0.51,
+    "embedded": 0.31,
+    "patches": 7,
+    "stainSize": 0.92
+  },
+  "unlocks": [
+    "rec_pike_espera",
+    "recorte_plantao",
+    "recorte_gerador"
+  ],
+  "verdicts": {
+    "clean": "Nora quita o serviço e entrega a senha de entrada que sobrou no talão.",
+    "traces": "Ela conta metade e rasga a senha pela linha do número.",
+    "visible": "Nora leva a peça para a sala de espera, cobre o banco com um lençol e recolhe o pagamento."
+  },
+  "deadline": 575,
+  "blood": {
+    "amount": 0.49,
+    "age": 0.45,
+    "layout": "pool",
+    "priorWipe": 0.22
+  },
+  "sets": [
+    "feito_pike_espera"
+  ]
+}

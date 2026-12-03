@@ -1,0 +1,45 @@
+{
+  "collection": "cases",
+  "id": "slate_escritorio",
+  "client": "benny_slate",
+  "title": "A pasta estourada",
+  "claim": "Um carimbo caiu da mesa. Tinta vermelha. A pasta bateu na quina e abriu junto. A gente chama isso de despesa de escritório.",
+  "truth": "Uma gaveta de metal fechou na mão de Benny quando ele puxou a ficha da oficina. A mancha registra onde apoiou a mão. A ficha traz um abatimento datado após o enterro.",
+  "night": true,
+  "minLevel": 1,
+  "weight": 1.4,
+  "pay": 2.16,
+  "xp": 151,
+  "soil": {
+    "material": "dust",
+    "stainMaterial": "wine",
+    "layout": "patches",
+    "coverage": 0.42,
+    "dry": 0.44,
+    "embedded": 0.29,
+    "patches": 6,
+    "stainSize": 0.82
+  },
+  "unlocks": [
+    "rec_slate_escritorio",
+    "rec_tio_slate_escritorio",
+    "recorte_baixa",
+    "recorte_carbono",
+    "vhs_carbono"
+  ],
+  "verdicts": {
+    "clean": "Benny conta o dinheiro e deixa o carbono da parcela anotada pelo tio.",
+    "traces": "Ele passa meia quantia e enfia o carbono no bolso junto com a lanterna.",
+    "visible": "Benny sai com a pasta fechada e a entrega fica sem pagamento. Deixa um cartão com a data da próxima cobrança."
+  },
+  "deadline": 495,
+  "blood": {
+    "amount": 0.38,
+    "age": 0.12,
+    "layout": "handprint",
+    "priorWipe": 0.25
+  },
+  "sets": [
+    "feito_slate_escritorio"
+  ]
+}

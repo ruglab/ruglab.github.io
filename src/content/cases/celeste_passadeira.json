@@ -1,0 +1,38 @@
+{
+  "collection": "cases",
+  "id": "celeste_passadeira",
+  "client": "irma_celeste",
+  "title": "A passadeira do altar",
+  "claim": "Derramaram vinho de missa no corredor central. O bispo chega amanhã cedo.",
+  "truth": "O sacristão não derramou nada. Ele caiu da torre do sino e ninguém chamou a polícia.",
+  "night": true,
+  "minLevel": 1,
+  "weight": 1,
+  "pay": 2.2,
+  "xp": 150,
+  "deadline": 480,
+  "soil": {
+    "material": "soot",
+    "stainMaterial": "wine",
+    "layout": "footprints",
+    "coverage": 0.55,
+    "dry": 0.6,
+    "embedded": 0.45,
+    "patches": 6,
+    "stainSize": 0.9
+  },
+  "blood": {
+    "amount": 0.7,
+    "age": 0.55,
+    "layout": "pool",
+    "priorWipe": 0.7
+  },
+  "verdicts": {
+    "clean": "Ela fez o sinal da cruz sobre o tapete e deixou um envelope e um santinho.",
+    "traces": "Ela passou a lanterna e rezou baixinho. Pagou menos. \"Deus vê o que fica.\"",
+    "visible": "Ela chorou em silêncio e levou o tapete sujo de volta. Sem pagamento."
+  },
+  "unlocks": [
+    "clip_sacristao"
+  ]
+}

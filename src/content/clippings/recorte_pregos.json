@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_pregos",
+  "date": "19/06/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Coluna de balcão registra prego sem chave",
+  "body": "Funcionários do turno da manhã receberam as chaves em bandeja. No local do quadro retirado ficaram quatro furos na parede e uma etiqueta virada de costas.",
+  "trigger": {
+    "after": "cleary_recepcao"
+  }
+}

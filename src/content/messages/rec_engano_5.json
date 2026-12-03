@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_engano_5",
+  "from": "Linha sem identificação",
+  "tone": "estranho",
+  "text": "Com licença, é do ponto final? Deixaram um bipe tocando no último banco. O ônibus ainda tá estacionado e já tá fazendo a curva no espelho.",
+  "trigger": {
+    "day": 5
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_malote",
+  "date": "22/08/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Importadora reclama malote sem rubrica",
+  "body": "Victor Vance confirmou que aguardava uma caixa de recibos. A via apresentada ao porteiro contém uma baixa, mas não traz o nome do responsável pela retirada.",
+  "trigger": {
+    "after": "slate_catraca"
+  }
+}

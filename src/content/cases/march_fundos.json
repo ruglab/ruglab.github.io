@@ -1,0 +1,48 @@
+{
+  "collection": "cases",
+  "id": "march_fundos",
+  "client": "ivy_march",
+  "title": "Passadeira do apartamento vazio",
+  "claim": "O pintor trouxe barro na sola e foi embora sem terminar. Tem vistoria de manhã. Pode enrolar com a etiqueta pro lado de fora.",
+  "truth": "Ivy cortou a planta do pé num caco na unidade desocupada. O livro de portaria já trazia, no dia anterior, o registro das mesmas pegadas e o número do sapato dela.",
+  "night": true,
+  "minLevel": 5,
+  "weight": 0.85,
+  "pay": 2.95,
+  "xp": 235,
+  "soil": {
+    "material": "clay",
+    "stainMaterial": "dust",
+    "layout": "footprints",
+    "coverage": 0.73,
+    "dry": 0.69,
+    "embedded": 0.55,
+    "patches": 15,
+    "stainSize": 0.96
+  },
+  "unlocks": [
+    "rec_march_fundos",
+    "rec_tio_march_fundos",
+    "recorte_portaria",
+    "recorte_calcado",
+    "vhs_andar"
+  ],
+  "verdicts": {
+    "clean": "Ivy paga e deixa a folha do livro aberta na data anterior.",
+    "traces": "Ela dá só metade, fecha o livro e passa uma fita na página marcada.",
+    "visible": "Ivy recolhe a passadeira, cancela o cheque e troca a fechadura da unidade antes da vistoria."
+  },
+  "deadline": 390,
+  "blood": {
+    "amount": 0.63,
+    "age": 0.73,
+    "layout": "footprints",
+    "priorWipe": 0.38
+  },
+  "sets": [
+    "feito_march_fundos"
+  ],
+  "requires": [
+    "feito_march_elevador"
+  ]
+}

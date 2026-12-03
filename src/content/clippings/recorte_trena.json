@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_trena",
+  "date": "28/04/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Seguradora pede medidas da cabine da sucata",
+  "body": "Uma etiqueta de câmera foi entregue com a documentação do acidente. Na foto de vistoria, a fita métrica indica uma bancada mais curta que a registrada no vídeo.",
+  "trigger": {
+    "after": "rook_balanca"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_engano_21",
+  "from": "Linha sem identificação",
+  "tone": "estranho",
+  "text": "Perdeu-se uma gata rajada. Desculpa. Toda vez que eu leio esse anúncio em voz alta alguém gira a chave aqui dentro.",
+  "trigger": {
+    "day": 21
+  }
+}

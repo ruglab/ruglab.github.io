@@ -1,0 +1,28 @@
+{
+  "collection": "tapes",
+  "id": "tape_tio_porao_01",
+  "label": "NÃO GRAVAR POR CIMA",
+  "cam": "CAM 04 · PORÃO",
+  "duration": "03:33",
+  "lines": [
+    {
+      "t": "00:04",
+      "text": "(chiado. uma lâmpada balança sobre um tapete enrolado)"
+    },
+    {
+      "t": "00:41",
+      "text": "TIO: Se você está vendo isso, a oficina é sua. E a dívida também."
+    },
+    {
+      "t": "01:58",
+      "text": "TIO: Água fria, sempre. Quente fixa. Eles conferem com a lanterna."
+    },
+    {
+      "t": "03:12",
+      "text": "(algo se mexe dentro do tapete enrolado. a fita corta.)"
+    }
+  ],
+  "trigger": {
+    "flag": "conheceu_ventura"
+  }
+}

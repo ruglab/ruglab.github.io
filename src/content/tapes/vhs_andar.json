@@ -1,0 +1,32 @@
+{
+  "collection": "tapes",
+  "id": "vhs_andar",
+  "label": "UM ANDAR A MAIS",
+  "cam": "CAM 10 · FUNDOS",
+  "duration": "02:55",
+  "lines": [
+    {
+      "t": "00:08",
+      "text": "(A porta corta a imagem em duas. Do lado de cá o capacho está seco.)"
+    },
+    {
+      "t": "00:26",
+      "text": "TIO: O apartamento tá vazio faz meses. Tem uma via da vistoria embaixo da porta desde ontem."
+    },
+    {
+      "t": "00:52",
+      "text": "(O tio vira o livro de cabeça pra baixo. A data fica na posição certa.)"
+    },
+    {
+      "t": "01:21",
+      "text": "TIO: Se vir o teu número na ficha, marca o dia no calendário de papel."
+    },
+    {
+      "t": "01:46",
+      "text": "(Pela janela dá para ler ABERTO na oficina, com as luzes apagadas.)"
+    }
+  ],
+  "trigger": {
+    "flag": "feito_march_fundos"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_pike_transferencia",
+  "from": "Nora Pike",
+  "tone": "súplica",
+  "text": "Tem dois furos no talão e um nome começou a passar pelo papel. Meu carimbo tá fechado na gaveta. Se aparecer outra via, me avisa.",
+  "trigger": {
+    "after": "pike_transferencia"
+  }
+}

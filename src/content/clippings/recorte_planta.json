@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_planta",
+  "date": "12/04/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Bombeiros pedem correção de planta do Starlight",
+  "body": "O desenho na parede tem dois acessos com a mesma numeração. O exemplar entregue à vistoria traz só um. A segunda placa não aparece na foto da inauguração.",
+  "trigger": {
+    "after": "cleary_corredor"
+  }
+}

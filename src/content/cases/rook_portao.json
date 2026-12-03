@@ -1,0 +1,48 @@
+{
+  "collection": "cases",
+  "id": "rook_portao",
+  "client": "ellis_rook",
+  "title": "Passo de óleo no portão",
+  "claim": "O óleo do portão escorreu na hora de tirar o tapete. Quem varreu já tinha fechado a caixa das ferramentas. É o que sobrou.",
+  "truth": "Ellis feriu o calcanhar na grade da prensa. A imagem do monitor registrava pegadas iguais minutos antes, em outro piso. Ele tentou enxugar a marca visível e chamou a oficina.",
+  "night": true,
+  "minLevel": 6,
+  "weight": 0.7,
+  "pay": 3.05,
+  "xp": 256,
+  "soil": {
+    "material": "clay",
+    "stainMaterial": "soot",
+    "layout": "footprints",
+    "coverage": 0.87,
+    "dry": 0.74,
+    "embedded": 0.66,
+    "patches": 18,
+    "stainSize": 1.28
+  },
+  "unlocks": [
+    "rec_rook_portao",
+    "rec_tio_rook_portao",
+    "recorte_portao",
+    "recorte_faixa",
+    "vhs_portao"
+  ],
+  "verdicts": {
+    "clean": "Ellis paga e deixa a fita da cabine no estojo de uma aula gravada.",
+    "traces": "Ele dá meia quantia, ejeta a fita e leva o carretel dentro do casaco.",
+    "visible": "Ellis recolhe a peça, fecha as duas folhas do portão e cancela a venda do monitor."
+  },
+  "deadline": 330,
+  "blood": {
+    "amount": 0.55,
+    "age": 0.82,
+    "layout": "wiped",
+    "priorWipe": 0.88
+  },
+  "sets": [
+    "feito_rook_portao"
+  ],
+  "requires": [
+    "feito_rook_balanca"
+  ]
+}

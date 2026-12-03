@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_engano_12",
+  "from": "Linha sem identificação",
+  "tone": "estranho",
+  "text": "Recebeu o fax da mudança? Aqui saiu uma folha preta com dois furos. O formulário nem era contínuo.",
+  "trigger": {
+    "day": 12
+  }
+}

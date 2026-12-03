@@ -1,0 +1,47 @@
+{
+  "collection": "cases",
+  "id": "bell_sacristia",
+  "client": "silas_bell",
+  "title": "Vinho na sacristia",
+  "claim": "Esse jarro veio rachado da quermesse. O que sobrou vazou debaixo do armário. Antes da primeira missa, se der.",
+  "truth": "Silas abriu a antiga saleta do sino em 1997. A peça guardava sangue seco da queda de Amos. O livro paroquial indicava que a saleta fora aterrada em 1984.",
+  "night": true,
+  "minLevel": 5,
+  "weight": 0.85,
+  "pay": 2.84,
+  "xp": 235,
+  "soil": {
+    "material": "soot",
+    "stainMaterial": "wine",
+    "layout": "rings",
+    "coverage": 0.68,
+    "dry": 0.83,
+    "embedded": 0.63,
+    "patches": 12,
+    "stainSize": 1.13
+  },
+  "unlocks": [
+    "rec_bell_sacristia",
+    "recorte_aterro",
+    "recorte_rubrica",
+    "vhs_pagina"
+  ],
+  "verdicts": {
+    "clean": "Silas paga e deixa uma chave que abre o armário do livro paroquial.",
+    "traces": "Ele separa metade do dinheiro e troca de bolso a chave diante da lanterna.",
+    "visible": "Silas volta com a peça sem pagar e manda descer o sino da escala de domingo."
+  },
+  "deadline": 370,
+  "blood": {
+    "amount": 0.67,
+    "age": 0.98,
+    "layout": "pool",
+    "priorWipe": 0.05
+  },
+  "sets": [
+    "feito_bell_sacristia"
+  ],
+  "requires": [
+    "feito_bell_coro"
+  ]
+}

@@ -1,0 +1,159 @@
+/* ==========================================================================
+   Diegetic HUD (loaded last). Nothing floats: the top edge of the screen is a wall shelf,
+   the bottom edge is the workbench. Their textures are baked at runtime by HudMaterials.js
+   with the same lamp as the props; these rules lay the objects out and print on them.
+   ========================================================================== */
+
+/* ---------------- wall shelf (top) ---------------- */
+.restoration-ui .game-header {
+  top: 0 !important; left: 0 !important; right: 0 !important; transform: none !important;
+  width: 100% !important; height: 100px; box-sizing: border-box;
+  padding: 8px max(16px, calc((100% - 1300px) / 2)) 14px;
+  grid-template-columns: minmax(230px, 1fr) minmax(320px, 1.35fr) minmax(270px, 1fr);
+  gap: 22px; align-items: center; pointer-events: auto;
+  background-color: #4a3420;
+  box-shadow: 0 2px 0 #00000080, 0 12px 22px #000000b0;
+}
+.restoration-ui .game-header .hud-plate {
+  height: 76px; box-sizing: border-box;
+  background-color: transparent !important; border: 0 !important; border-radius: 0 !important;
+  box-shadow: none !important; filter: drop-shadow(4px 7px 4px #000000b8);
+}
+.restoration-ui .game-header .hud-plate::before, .restoration-ui .game-header .hud-plate::after { display: none !important; }
+
+/* Clipboard: the work order. Text is printed/typed on the sheet. */
+.restoration-ui .workshop-brand { padding: 18px 16px 8px 18px; align-items: end; }
+.restoration-ui .workshop-brand small {
+  font: 400 13px var(--font-vcr) !important; color: #8f1620 !important; text-shadow: none !important; letter-spacing: .12em;
+}
+.restoration-ui .workshop-brand small::before { color: #c4161f; }
+.restoration-ui .workshop-brand h1 { font-size: clamp(13px, 1.15vw, 17px) !important; margin-top: 1px; box-shadow: 1px 2px 2px #0005, inset 0 1px 0 #ffffff44; }
+.restoration-ui .workpiece-name {
+  font: 400 15px var(--font-vcr) !important; letter-spacing: .04em !important; text-transform: uppercase;
+  color: #2b2a24 !important; margin-top: 3px;
+}
+.restoration-ui .workshop-brand .header-new-job {
+  --btn: #2c2e30; --btn-lo: #1a1b1d; align-self: center; padding: 6px 10px; font-size: 11px;
+  border-top: 2px solid #8f1620 !important; transform: rotate(2deg);
+}
+
+/* Control box: pilot lamps with engraved labels. */
+.restoration-ui .remaining-plate { padding: 9px 18px 9px 18px; gap: 4px !important; }
+.restoration-ui .remaining-heading > span { color: #141716 !important; text-shadow: 0 1px 0 #ffffff2e !important; font-size: 9px !important; }
+.restoration-ui .remaining-note { font: 400 15px var(--font-vcr) !important; color: #ffd27a !important; text-shadow: 0 0 6px #ffb02e88 !important; }
+.restoration-ui .remaining-list { display: flex !important; gap: 4px !important; }
+.restoration-ui .remaining-list li {
+  flex: 1 1 0; display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: 5px !important;
+  padding: 3px 2px 0 !important; background: none !important; border: 0 !important; box-shadow: none !important; opacity: 1 !important;
+}
+.restoration-ui .remaining-list li b {
+  font: 900 9.5px var(--font-label) !important; letter-spacing: .12em; text-transform: uppercase;
+  color: #121514 !important; text-shadow: 0 1px 0 #ffffff30 !important;
+}
+.restoration-ui .remaining-list li[data-kind="blood"] b { color: #3b0a0c !important; text-shadow: 0 1px 0 #ffffff30 !important; }
+.restoration-ui .remaining-list i, .restoration-ui .remaining-list kbd { display: none !important; }
+/* Pilot lamp: chrome bezel, coloured glass. Off = dark glass, active = amber, done = green. */
+.restoration-ui .remaining-check {
+  width: 15px !important; height: 15px !important; border-radius: 50% !important; border: 0 !important;
+  background: radial-gradient(circle at 35% 30%, #6b2a22, #2a0d0b 70%) !important;
+  box-shadow: 0 0 0 2px #8b8f8c, 0 0 0 3px #1b1d1c, 0 2px 2px 3px #0007 !important;
+}
+.restoration-ui .remaining-list [data-state="active"] .remaining-check {
+  background: radial-gradient(circle at 35% 30%, #fff1b0, #ffae1f 45%, #b35b00) !important;
+  box-shadow: 0 0 0 2px #8b8f8c, 0 0 0 3px #1b1d1c, 0 0 10px 3px #ffae1f88 !important;
+}
+.restoration-ui .remaining-list li[data-kind="blood"][data-state="active"] .remaining-check {
+  background: radial-gradient(circle at 35% 30%, #ffb3a8, #e01a12 45%, #6e0400) !important;
+  box-shadow: 0 0 0 2px #8b8f8c, 0 0 0 3px #1b1d1c, 0 0 12px 4px #ff221188 !important;
+  animation: rec-blink 1.2s steps(1) infinite;
+}
+.restoration-ui .remaining-list [data-state="done"] .remaining-check {
+  background: radial-gradient(circle at 35% 30%, #d9ffd0, #3ee06a 45%, #0d6b2a) !important;
+  box-shadow: 0 0 0 2px #8b8f8c, 0 0 0 3px #1b1d1c, 0 0 10px 3px #3ee06a77 !important;
+}
+.restoration-ui .remaining-list [data-state="done"] b { color: #121514 !important; text-shadow: 0 1px 0 #ffffff30 !important; }
+
+/* Cash register: VFD money in the display well, printing on the shell. */
+.restoration-ui .career-hud {
+  grid-template-columns: 36% 1fr 74px !important; padding: 10px 12px 10px 10px !important; column-gap: 12px !important;
+}
+.restoration-ui .career-money {
+  grid-column: 1 !important; grid-row: 1 / 4 !important; justify-content: center; height: 100%; box-sizing: border-box;
+  background: none !important; box-shadow: none !important; font-size: clamp(22px, 2vw, 30px) !important;
+}
+.restoration-ui .career-money::before { display: none !important; }
+.restoration-ui .career-rank, .restoration-ui .career-contract { grid-column: 2 !important; color: #2d2a22 !important; text-shadow: 0 1px 0 #ffffff55 !important; }
+.restoration-ui .career-rank { font: 400 14px var(--font-vcr) !important; letter-spacing: 0 !important; }
+.restoration-ui .career-contract { font: 800 9px var(--font-label) !important; letter-spacing: .1em !important; }
+.restoration-ui .career-xp { grid-column: 2 !important; height: 6px !important; background: #3b372c !important; border: 0 !important; box-shadow: inset 0 1px 2px #000 !important; }
+.restoration-ui .career-xp i { background: #8f1620 !important; box-shadow: none !important; }
+
+/* ---------------- workbench (bottom) ---------------- */
+.restoration-ui .workshop-dock {
+  left: 0 !important; right: 0 !important; bottom: 0 !important; transform: none !important; width: 100% !important;
+  box-sizing: border-box; padding: 16px max(12px, calc((100% - 880px) / 2)) 12px; gap: 9px;
+  background-color: #3a2716;
+  box-shadow: 0 -2px 0 #00000080, 0 -14px 24px #000000b0;
+}
+/* LCD module set into the bench: backlit green, dark segments. */
+.restoration-ui .dock-context {
+  background: linear-gradient(180deg, #a7b68c, #8d9d72) !important;
+  box-shadow: inset 0 2px 7px #0009, 0 0 0 3px #1c1d1e, 0 0 0 4px #5d5f60, 0 3px 0 4px #000 !important;
+  border-radius: 3px !important;
+}
+.restoration-ui .dock-cell + .dock-cell { border-left: 1px solid #6f7d5a; }
+.restoration-ui .dock-cell small { color: #4c5838 !important; }
+.restoration-ui .dock-tool-name, .restoration-ui .dock-material, .restoration-ui .dock-advice {
+  color: #1a2312 !important; text-shadow: 1px 1px 0 #00000014 !important;
+}
+.restoration-ui .dock-material[data-state="INSPEÇÃO"] { color: #6f7d5a !important; }
+.restoration-ui .dock-material[data-state="SECO"], .restoration-ui .dock-material[data-state="ENCHARCADO"] { color: #1a2312 !important; text-shadow: none !important; }
+.restoration-ui .dock-gauge i { background: #95a47b !important; box-shadow: inset 0 0 0 1px #7b8a62 !important; }
+.restoration-ui .dock-gauge[data-level="SECO"] i:nth-child(1),
+.restoration-ui .dock-gauge[data-level="ÚMIDO"] i:nth-child(-n+2),
+.restoration-ui .dock-gauge[data-level="ENCHARCADO"] i { background: #1a2312 !important; box-shadow: none !important; }
+.restoration-ui .nozzle-toggle, .restoration-ui .temp-toggle {
+  --btn: #2b2d2f; --btn-lo: #1b1c1e; color: #c9cfbd !important; text-shadow: none !important;
+}
+.restoration-ui .nozzle-toggle[aria-pressed="true"] { color: #ffb02e !important; }
+.restoration-ui .temp-toggle[aria-pressed="true"] { --btn: #5a140c; --btn-lo: #380a05; color: #ffd0c0 !important; }
+.restoration-ui .nozzle-toggle kbd, .restoration-ui .temp-toggle kbd { color: inherit; background: none; box-shadow: none; text-shadow: none; }
+
+/* Foam tray: tools rest in cut-outs. Picking a tool up leaves its empty silhouette. */
+.restoration-ui .dock-tools {
+  background:
+    radial-gradient(circle at 30% 40%, #ffffff06 0 1px, transparent 1.5px) 0 0 / 5px 5px,
+    radial-gradient(circle at 70% 70%, #00000040 0 1px, transparent 1.5px) 0 0 / 7px 7px,
+    linear-gradient(180deg, #232526, #1b1d1e) !important;
+  border: 0 !important; border-radius: 4px !important; padding: 8px 10px 6px !important; gap: 10px !important;
+  box-shadow: inset 0 4px 10px #000c, 0 0 0 2px #121212, 0 2px 0 2px #5a4128 !important;
+}
+.restoration-ui .dock-tool {
+  background: radial-gradient(ellipse at 50% 45%, #121314, #0c0d0e 70%) !important;
+  border: 0 !important; border-radius: 10px !important; min-height: 84px !important;
+  box-shadow: inset 0 5px 10px #000, inset 0 -1px 0 #ffffff0d !important; transform: none !important;
+}
+.restoration-ui .dock-tool::before { display: none !important; }
+.restoration-ui .dock-tool img { filter: drop-shadow(0 4px 2px #000c) brightness(.95) !important; transition: filter .15s, opacity .15s; }
+.restoration-ui .dock-tool:hover img { filter: drop-shadow(0 6px 3px #000c) brightness(1.08) !important; }
+.restoration-ui .dock-tool[aria-pressed="true"] { box-shadow: inset 0 5px 12px #000, inset 0 0 0 1px #ffb02e55 !important; }
+.restoration-ui .dock-tool[aria-pressed="true"] img { filter: brightness(0) drop-shadow(0 0 0 #000) !important; opacity: .55; }
+.restoration-ui .dock-tool span {
+  color: #7f817b !important; font-size: 9.5px !important; letter-spacing: .18em !important; text-shadow: 0 -1px 0 #000 !important;
+}
+.restoration-ui .dock-tool[aria-pressed="true"] span { color: #ffb02e !important; }
+.restoration-ui .dock-tool[aria-pressed="true"] span::after { content: ' · NA MÃO'; }
+.restoration-ui .dock-tool kbd {
+  background: none !important; box-shadow: none !important; border: 0 !important;
+  color: #e3ddcb !important; text-shadow: none !important; font-size: 16px !important; opacity: .7; transform: rotate(-4deg);
+}
+/* Fallback colours when a texture failed to bake. */
+.restoration-ui .game-header:not([data-dressed]) { background-image: linear-gradient(180deg, #5b4128, #3e2b19); }
+.restoration-ui .workshop-dock:not([data-dressed]) { background-image: linear-gradient(180deg, #5b4128, #3e2b19); }
+
+/* LCD: the tool name gets room; the nozzle/temperature switches are compact. */
+.restoration-ui .dock-context { grid-template-columns: 1.75fr .8fr 2fr !important; }
+.restoration-ui .nozzle-toggle, .restoration-ui .temp-toggle { padding: 3px 6px !important; font-size: 10px !important; letter-spacing: .04em !important; flex: none; }
+.restoration-ui .dock-cell-tool { gap: 6px; }
+.restoration-ui .dock-tool-name { font-size: 17px !important; min-width: 5.5em; }
+.restoration-ui .career-contract { font-size: 8.5px !important; letter-spacing: .06em !important; }

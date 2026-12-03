@@ -1,0 +1,43 @@
+{
+  "collection": "cases",
+  "id": "march_elevador",
+  "client": "ivy_march",
+  "title": "Tapete do elevador parado",
+  "claim": "O jardineiro trouxe dois vasos pingando. O elevador enguiçou no térreo e a água ficou parada embaixo do tapete.",
+  "truth": "Um morador feriu a mão na porta do elevador. O sangue aparece no tapete da cabine desligada. Ivy encontrou a ficha do chamado também sob a porta de uma unidade vazia.",
+  "night": true,
+  "minLevel": 3,
+  "weight": 1.1,
+  "pay": 2.35,
+  "xp": 193,
+  "soil": {
+    "material": "earth",
+    "stainMaterial": "coffee",
+    "layout": "rings",
+    "coverage": 0.54,
+    "dry": 0.48,
+    "embedded": 0.38,
+    "patches": 9,
+    "stainSize": 1.12
+  },
+  "unlocks": [
+    "rec_march_elevador",
+    "recorte_elevador",
+    "recorte_ramal"
+  ],
+  "verdicts": {
+    "clean": "Ivy paga e deixa a segunda ficha presa à sua via de entrega.",
+    "traces": "Ela entrega metade, desprende a segunda ficha e guarda no livro de ocorrências.",
+    "visible": "Ivy recusa a entrega, fecha a cabine com fita de interdição e volta com o carrinho."
+  },
+  "deadline": 460,
+  "blood": {
+    "amount": 0.58,
+    "age": 0.36,
+    "layout": "wiped",
+    "priorWipe": 0.71
+  },
+  "sets": [
+    "feito_march_elevador"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "collection": "tapes",
+  "id": "vhs_quadro",
+  "label": "QUADRO DE CHAVES",
+  "cam": "CAM 03 · RECEPÇÃO",
+  "duration": "03:04",
+  "lines": [
+    {
+      "t": "00:08",
+      "text": "(Darcy conta os pregos em voz baixa. A gaveta do caixa fecha.)"
+    },
+    {
+      "t": "00:26",
+      "text": "TIO: Eu pedi pra Ruth trazer a via do hóspede. Ela acha que quer dizer a via azul."
+    },
+    {
+      "t": "00:52",
+      "text": "(A chave gira sem sair do prego. Darcy recua para fora do quadro.)"
+    },
+    {
+      "t": "01:21",
+      "text": "TIO: Na cópia do jornal dá pra ver a hora. Já no relógio da parede, ficou faltando um ponteiro."
+    },
+    {
+      "t": "01:46",
+      "text": "(O prego vazio projeta uma sombra em forma de chave.)"
+    }
+  ],
+  "trigger": {
+    "flag": "feito_cleary_recepcao"
+  }
+}

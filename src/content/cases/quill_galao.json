@@ -1,0 +1,28 @@
+{
+  "collection": "cases",
+  "id": "quill_galao",
+  "client": "otto_quill",
+  "title": "O letreiro da garagem",
+  "claim": "Apoiei a placa no tapete e medi duas vezes. Na terceira tinha barro embaixo de cada pé. Ô serviço bem medido.",
+  "truth": "Otto montou a placa depois que as caixas de letras chegaram molhadas de argila. A montagem prensou o barro na trama.",
+  "night": false,
+  "minLevel": 6,
+  "weight": 0.7,
+  "pay": 1.9,
+  "xp": 181,
+  "soil": {
+    "material": "clay",
+    "stainMaterial": "soot",
+    "layout": "footprints",
+    "coverage": 0.94,
+    "dry": 0.84,
+    "embedded": 0.72,
+    "patches": 26,
+    "stainSize": 1.43
+  },
+  "verdicts": {
+    "clean": "Otto dobra o recibo em quatro e recoloca a passadeira sob a placa nova.",
+    "traces": "Ele carimba a ficha com RETOQUE e vira o lado marcado para o fundo.",
+    "visible": "Otto pede o carrinho de chapa e carrega a peça de volta sem estender."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_engano_26",
+  "from": "Linha sem identificação",
+  "tone": "estranho",
+  "text": "É do achados e perdidos? Eu vim devolver uma sombra. Peguei por engano quando o letreiro apagou.",
+  "trigger": {
+    "day": 26
+  }
+}

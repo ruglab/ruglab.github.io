@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_hospede",
+  "date": "02/05/1997",
+  "paper": "Northbank Ledger",
+  "headline": "Bagagem continua guardada no Starlight Motel",
+  "body": "O comprovante da entrada está no livro. A baixa da hospedagem não consta no caixa. O gerente mantém a mala no armário à espera de contato.",
+  "trigger": {
+    "after": "motel_quarto7"
+  }
+}

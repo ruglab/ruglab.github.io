@@ -1,0 +1,10 @@
+{
+  "collection": "scenarios",
+  "id": "local_reed_balcao",
+  "name": "Reed Butchers",
+  "cam": "CAM 05 · BALCÃO",
+  "floor": "porcelain",
+  "light": "fluorescent",
+  "mood": "O relógio de xadrez marca o intervalo. Quando um lado para, o outro começa a correr mesmo com a mão de Harvey longe da tecla.",
+  "minLevel": 1
+}

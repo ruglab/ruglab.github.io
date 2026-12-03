@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_gerador",
+  "date": "16/04/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Concessionária revê relatório do plantão",
+  "body": "O gerador da funerária funcionou durante a madrugada. Ao religar as luzes, a recepção registrou que a senha em atendimento era a mesma de antes da pane.",
+  "trigger": {
+    "after": "pike_espera"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "collection": "cases",
+  "id": "cleary_recepcao",
+  "client": "ruth_cleary",
+  "title": "Tapete da troca de turno",
+  "claim": "O toner vazou em cima do carrinho das chaves. Dá pra devolver antes de o rapaz do primeiro turno bater o cartão?",
+  "truth": "Darcy tentou arrancar a segunda placa 7 e cortou a palma. Ficou na recepção até ver o hóspede ausente pegar a chave pelo lado de dentro do quadro.",
+  "night": true,
+  "minLevel": 4,
+  "weight": 1,
+  "pay": 2.58,
+  "xp": 214,
+  "soil": {
+    "material": "soot",
+    "stainMaterial": "coffee",
+    "layout": "patches",
+    "coverage": 0.59,
+    "dry": 0.53,
+    "embedded": 0.41,
+    "patches": 9,
+    "stainSize": 1.02
+  },
+  "unlocks": [
+    "rec_cleary_recepcao",
+    "recorte_chave",
+    "recorte_pregos",
+    "vhs_quadro"
+  ],
+  "verdicts": {
+    "clean": "Ruth libera o caixa e deixa no balcão o canhoto da chave que Darcy viu sair.",
+    "traces": "Ela conta meia diária, arranca o canhoto e devolve só a capa do livro.",
+    "visible": "Ruth fecha o caixa sem pagar. O quadro de chaves sai da recepção naquela manhã."
+  },
+  "deadline": 415,
+  "blood": {
+    "amount": 0.52,
+    "age": 0.26,
+    "layout": "handprint",
+    "priorWipe": 0.32
+  },
+  "sets": [
+    "feito_cleary_recepcao"
+  ],
+  "requires": [
+    "feito_cleary_corredor"
+  ]
+}

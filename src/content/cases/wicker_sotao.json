@@ -1,0 +1,31 @@
+{
+  "collection": "cases",
+  "id": "wicker_sotao",
+  "client": "joan_wicker",
+  "title": "Baile da sala de cima",
+  "claim": "O vinho escorreu pelas tábuas. A tia dizia que a casa respirava. Quando chove respira pra dentro, pelo jeito.",
+  "truth": "A bacia que aparava o gotejamento transbordou sobre o tapete guardado sob o assoalho. Uma garrafa vazia tingiu parte da água.",
+  "night": false,
+  "minLevel": 6,
+  "weight": 0.7,
+  "pay": 1.8,
+  "xp": 181,
+  "soil": {
+    "material": "earth",
+    "stainMaterial": "wine",
+    "layout": "patches",
+    "coverage": 0.89,
+    "dry": 0.76,
+    "embedded": 0.65,
+    "patches": 22,
+    "stainSize": 1.32
+  },
+  "unlocks": [
+    "rec_wicker_sotao"
+  ],
+  "verdicts": {
+    "clean": "Joan leva o tapete para a sala de cima e guarda a amostra no caderno.",
+    "traces": "Ela muda a posição do aparador para proteger a parte que ainda ficou tingida.",
+    "visible": "Joan recolhe a peça no lençol de guarda e cancela a abertura do salão."
+  }
+}

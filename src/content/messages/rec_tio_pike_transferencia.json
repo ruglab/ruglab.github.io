@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_tio_pike_transferencia",
+  "from": "Tio",
+  "tone": "estranho",
+  "text": "A Nora tem um talão furado no meio errado. Um furo é dela. O outro eu vi aparecer na fita, com a sala vazia.",
+  "trigger": {
+    "flag": "feito_pike_transferencia"
+  }
+}

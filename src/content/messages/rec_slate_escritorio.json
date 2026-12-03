@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_slate_escritorio",
+  "from": "Benny Slate",
+  "tone": "ameaça",
+  "text": "Fecha a conta do teu lado. No carbono, olha só a data. A assinatura a gente discute com o livro aberto.",
+  "trigger": {
+    "after": "slate_escritorio"
+  }
+}

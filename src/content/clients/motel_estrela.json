@@ -1,0 +1,11 @@
+{
+  "collection": "clients",
+  "id": "motel_estrela",
+  "name": "Starlight Motel",
+  "kind": "night",
+  "bio": "O gerente, Darcy, liga às 4h. \"Hóspede passou mal.\" É sempre o quarto 7.",
+  "voice": "Nervoso, fala rápido, ri fora de hora.",
+  "tags": [
+    "motel"
+  ]
+}

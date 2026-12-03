@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_frost_demonstracao",
+  "from": "Mabel Frost",
+  "tone": "normal",
+  "text": "Tem promoção de controle sem pilha. Um cliente pediu pra testar. Eu disse que sem pilha custa mais barato justamente por causa disso.",
+  "trigger": {
+    "after": "frost_demonstracao"
+  }
+}

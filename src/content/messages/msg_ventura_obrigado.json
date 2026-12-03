@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "msg_ventura_obrigado",
+  "from": "ventura",
+  "tone": "estranho",
+  "text": "Aqui é o Vance. Serviço impecável. Seu tio também era assim, discreto. Vou indicar o senhor para uns amigos. Ah: o porão da oficina ainda tem a fechadura antiga? Pergunto por curiosidade.",
+  "trigger": {
+    "after": "ventura_escritorio"
+  }
+}

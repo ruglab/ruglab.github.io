@@ -1,0 +1,13 @@
+{
+  "collection": "mysteries",
+  "id": "mist_porao",
+  "title": "O porão da oficina",
+  "summary": "O tio limpava tapetes para gente que não podia chamar a polícia. Alguma coisa ficou no porão quando ele morreu, e os clientes da madrugada sabem disso.",
+  "steps": [
+    "ventura_escritorio",
+    "msg_ventura_obrigado",
+    "clip_socio_desaparecido",
+    "tape_tio_porao_01"
+  ],
+  "ending": "Abrir o porão. O que o tio guardava enrolado não é um tapete."
+}

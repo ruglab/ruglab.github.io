@@ -1,0 +1,12 @@
+{
+  "collection": "clients",
+  "id": "ventura",
+  "name": "Victor Vance",
+  "kind": "night",
+  "bio": "Terno bom, unhas limpas demais. Chega sempre depois das duas, paga em dinheiro e nunca deixa telefone. Diz que trabalha com \"importação\".",
+  "voice": "Educado, calmo, frases curtas. Nunca diz a palavra sangue.",
+  "tags": [
+    "arco_porao",
+    "recorrente"
+  ]
+}

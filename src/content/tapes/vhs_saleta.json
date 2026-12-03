@@ -1,0 +1,28 @@
+{
+  "collection": "tapes",
+  "id": "vhs_saleta",
+  "label": "O VÃO DA TORRE",
+  "cam": "CAM 08 · TORRE",
+  "duration": "01:52",
+  "lines": [
+    {
+      "t": "00:08",
+      "text": "(O som do sino chega antes do movimento do badalo.)"
+    },
+    {
+      "t": "00:26",
+      "text": "TIO: Em oitenta e quatro eu trouxe seis sacos pro aterro. Assinaram sete entregas."
+    },
+    {
+      "t": "00:52",
+      "text": "(Silas põe a esteira sobre o patamar e desce com a corda.)"
+    },
+    {
+      "t": "01:21",
+      "text": "TIO: O degrau de cima dá pro mesmo corredor que o de baixo quando o sino atrasa."
+    }
+  ],
+  "trigger": {
+    "flag": "feito_bell_coro"
+  }
+}

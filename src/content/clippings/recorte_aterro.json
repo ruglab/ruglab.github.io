@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_aterro",
+  "date": "27/06/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Levantamento aponta saleta sob torre do sino",
+  "body": "O livro de obras dá a saleta como aterrada em 1984. No desenho entregue nesta semana, uma porta aparece atrás do armário da sacristia no mesmo ponto.",
+  "trigger": {
+    "after": "bell_sacristia"
+  }
+}

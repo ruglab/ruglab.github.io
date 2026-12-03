@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_tio_bell_coro",
+  "from": "Tio",
+  "tone": "estranho",
+  "text": "O Silas escuta o badalo pelo corrimão. Você, quando era pequeno, só encostava pra tirar a poeira do dedo. Era mais sensato.",
+  "trigger": {
+    "flag": "feito_bell_coro"
+  }
+}

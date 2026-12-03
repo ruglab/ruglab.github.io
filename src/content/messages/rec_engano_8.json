@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_engano_8",
+  "from": "Linha sem identificação",
+  "tone": "estranho",
+  "text": "Queria cancelar um despertador pro sete. O aparelho tocou aqui no corredor. Devolve a ficha pro balcão, por favor.",
+  "trigger": {
+    "day": 8
+  }
+}

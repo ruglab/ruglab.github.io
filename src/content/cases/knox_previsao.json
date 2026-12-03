@@ -1,0 +1,31 @@
+{
+  "collection": "cases",
+  "id": "knox_previsao",
+  "client": "lester_knox",
+  "title": "Chuva de domingo",
+  "claim": "O toldo envergou de uma vez. Despejou a rua toda na porta. Na página seis dizia sol firme.",
+  "truth": "Água acumulada no toldo derrubou terra dos vasos e molhou o capacho dobrado.",
+  "night": false,
+  "minLevel": 2,
+  "weight": 1.2,
+  "pay": 1.14,
+  "xp": 97,
+  "soil": {
+    "material": "earth",
+    "stainMaterial": "clay",
+    "layout": "patches",
+    "coverage": 0.63,
+    "dry": 0.25,
+    "embedded": 0.31,
+    "patches": 11,
+    "stainSize": 1.08
+  },
+  "unlocks": [
+    "rec_knox_previsao"
+  ],
+  "verdicts": {
+    "clean": "Lester volta a pôr a edição de domingo na banca e deixa a coluna da previsão sobre o balcão.",
+    "traces": "Ele põe o lado marcado sob a pilha de encalhe e pede a hora da próxima retirada.",
+    "visible": "Lester libera o caminho da banca com papelão e volta com um carrinho para buscar o tapete."
+  }
+}

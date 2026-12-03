@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "recorte_portao",
+  "date": "27/08/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Cabine da balança guarda imagens de outro piso",
+  "body": "A Rook Salvage informou que uma gravação do portão mostra ladrilho em área de concreto. A empresa cancelou a venda do aparelho até localizar o manual.",
+  "trigger": {
+    "after": "rook_portao"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_rook_portao",
+  "from": "Ellis Rook",
+  "tone": "estranho",
+  "text": "Na aula do estojo falaram pra ficar atrás da faixa amarela. No vídeo da cabine, a faixa atravessa o portão pelo lado de fora.",
+  "trigger": {
+    "after": "rook_portao"
+  }
+}

@@ -1,0 +1,12 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>RUG LAB — QA dos padrões</title>
+<style>body{background:#152019;color:#dfdac4;font:14px system-ui;margin:24px}main{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}figure{margin:0;background:#0e1510;padding:10px}canvas{width:100%;aspect-ratio:16/9}figcaption{margin:8px}button{padding:8px;background:#344a3c;color:#fff;border:0;cursor:pointer}header{display:flex;justify-content:space-between;align-items:center} @media(max-width:700px){main{grid-template-columns:repeat(2,1fr)}}</style>
+<header><h1>Gramáticas procedurais / teste visual</h1><button id="variants">Outras variações</button></header><p>Mesmos renderizadores usados pelo jogo e pelo PNG. Não altera partidas ou galeria.</p><main></main>
+<script type="module">
+import {createRugDefinition,PATTERNS,PATTERN_NAMES} from '../src/rug/RugDefinition.js';
+import {renderWallpaper} from '../src/rug/WallpaperExport.js';
+let batch=0;const render=()=>{document.querySelector('main').replaceChildren();PATTERNS.forEach((patternType,i)=>{
+  const job={...createRugDefinition(123+i*915+batch*1701),patternType};
+  const canvas=renderWallpaper(job,{width:640,height:360,mode:'pattern'}),figure=document.createElement('figure'),caption=document.createElement('figcaption');
+  caption.textContent=PATTERN_NAMES[patternType]+' · '+job.seed;figure.append(canvas,caption);document.querySelector('main').append(figure);
+});};document.querySelector('#variants').onclick=()=>{batch++;render();};render();
+</script></html>

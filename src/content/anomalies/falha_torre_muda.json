@@ -1,0 +1,8 @@
+{
+  "collection": "anomalies",
+  "id": "falha_torre_muda",
+  "cam": "CAM 08 · TORRE",
+  "clock": "05:59:58",
+  "text": "TESTE DE SOM",
+  "weight": 0.63
+}

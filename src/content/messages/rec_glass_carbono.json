@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "rec_glass_carbono",
+  "from": "Edith Glass",
+  "tone": "normal",
+  "text": "Retificação. O recibo saiu com meu endereço duas vezes. Corta o segundo. Fim da retificação, ponto.",
+  "trigger": {
+    "after": "glass_carbono"
+  }
+}

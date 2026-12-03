@@ -1,0 +1,42 @@
+{
+  "collection": "cases",
+  "id": "ventura_escritorio",
+  "client": "ventura",
+  "title": "Vinho tinto no escritório",
+  "claim": "Uma garrafa de vinho caiu durante uma reunião. Preciso do tapete limpo antes das seis. Pago o triplo.",
+  "truth": "A reunião terminou mal para o sócio dele. O tapete foi arrastado com o corpo até o elevador de serviço.",
+  "night": true,
+  "minLevel": 1,
+  "weight": 1.2,
+  "pay": 2.6,
+  "xp": 160,
+  "deadline": 420,
+  "soil": {
+    "material": "dust",
+    "stainMaterial": "wine",
+    "layout": "patches",
+    "coverage": 0.45,
+    "dry": 0.5,
+    "embedded": 0.4,
+    "patches": 4,
+    "stainSize": 0.8
+  },
+  "blood": {
+    "amount": 0.85,
+    "age": 0.2,
+    "layout": "drag",
+    "priorWipe": 0.5
+  },
+  "verdicts": {
+    "clean": "Ele apagou a lanterna, sorriu e pagou sem contar as notas. \"O senhor tem futuro.\"",
+    "traces": "A lanterna acendeu azul na borda. Ele pagou metade e anotou o endereço da oficina.",
+    "visible": "Ele olhou a mancha por muito tempo. Não pagou. Disse que volta para conversar."
+  },
+  "unlocks": [
+    "msg_ventura_obrigado",
+    "clip_socio_desaparecido"
+  ],
+  "sets": [
+    "conheceu_ventura"
+  ]
+}

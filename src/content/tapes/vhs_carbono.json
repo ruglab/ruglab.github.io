@@ -1,0 +1,28 @@
+{
+  "collection": "tapes",
+  "id": "vhs_carbono",
+  "label": "SEGUNDA VIA · BENNY",
+  "cam": "CAM 02 · OFICINA",
+  "duration": "02:40",
+  "lines": [
+    {
+      "t": "00:08",
+      "text": "(No vidro do balcão, duas fichas brancas cobrem uma amarela.)"
+    },
+    {
+      "t": "00:26",
+      "text": "TIO: Fiz uma conta com o Benny. Veio um malote com duas contas minhas."
+    },
+    {
+      "t": "00:52",
+      "text": "(Ele ergue a folha amarela. O nome no verso aparece pelo lado certo.)"
+    },
+    {
+      "t": "01:21",
+      "text": "TIO: Se achar uma data com a minha baixa depois do enterro, fica com o carbono. Quero ver quando a outra via chega."
+    }
+  ],
+  "trigger": {
+    "flag": "feito_slate_escritorio"
+  }
+}
