@@ -1,0 +1,56 @@
+{
+  "id": "grant_thorne",
+  "collection": "visitors",
+  "client": "benny_slate",
+  "name": "Grant Thorne",
+  "role": "psychopath",
+  "look": {
+    "build": "largo",
+    "skin": "castanha",
+    "hair": "castanho curto",
+    "clothes": "jaqueta bege",
+    "accessories": [
+      "pasta com elástico",
+      "pasta azul"
+    ]
+  },
+  "tells": [
+    "carbono_selo",
+    "estacao_oculta",
+    "conta_dobro"
+  ],
+  "alibi": "Uma garrafa pingou no piso do depósito.",
+  "returns": [],
+  "returnOf": "benny_slate",
+  "trigger": {
+    "flag": "liberou_benny_slate"
+  },
+  "outcomeCase": "slate_escritorio",
+  "returnRug": {
+    "title": "Tapete da sala de malote",
+    "blood": {
+      "layout": "drag",
+      "amount": 0.68,
+      "age": 0.83
+    },
+    "soil": "soot",
+    "link": "O selo real da estação de carga reaparece no carbono da nova ordem."
+  },
+  "evidence": [
+    {
+      "tell": "carbono_selo",
+      "source": "porta_indice_nash",
+      "observe": "A guia de retirada da caixa de Gordon Nash tem assinatura de Benny e o selo da estação de carga."
+    },
+    {
+      "tell": "estacao_oculta",
+      "source": "benny_slate",
+      "observe": "Na conversa da ficha, Benny pede para omitir a estação de carga antes que alguém leia a guia."
+    },
+    {
+      "tell": "conta_dobro",
+      "source": "slate_escritorio",
+      "observe": "As duas quantias têm vias diferentes. A de Gordon tem hora posterior à sua última entrada na portaria."
+    }
+  ]
+}

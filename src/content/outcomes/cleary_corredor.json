@@ -1,0 +1,12 @@
+{
+  "id": "cleary_corredor",
+  "collection": "outcomes",
+  "case": "cleary_corredor",
+  "client": "ruth_cleary",
+  "shot_guilty": "A fita corta no estampido. Fica a ficha da soleira no balcão. A ficha teria ido para o arquivo morto. O extrato do turno aparece na capa dela.",
+  "shot_innocent": "Um estampido. A via cai da mão de Ruth. Horas depois, a polícia recolhe o papel e a fita.",
+  "refused": "A ficha volta pelo vão. A encomenda segue para contabilidade do Starlight. A ficha da soleira sai junto com a peça.",
+  "police": "A viatura pede a ficha da soleira. Na fita, um agente dita o endereço de contabilidade do Starlight ao rádio.",
+  "released": "Ruth fecha a conta sob o número antigo. A família do hóspede recebe a resposta de sempre.",
+  "accomplice": "A entrega é paga. A ficha da soleira fica com o cliente. No livro da oficina consta uma encomenda concluída."
+}

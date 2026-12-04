@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_liberou_silas_bell",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Cartaz pede notícias de voluntário adulto",
+  "body": "O responsável pela segunda leitura não assinou a saída. O relógio de ponto marca a entrada no patamar.",
+  "trigger": {
+    "flag": "liberou_silas_bell"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_liberou_irma_celeste",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Sacristia mantém passadeira guardada",
+  "body": "A peça voltou enrolada. A mesma circular de domingo voltou a mencionar a viagem de Amos.",
+  "trigger": {
+    "flag": "liberou_irma_celeste"
+  }
+}

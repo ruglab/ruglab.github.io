@@ -1,0 +1,9 @@
+{
+  "id": "fibra_endurecida",
+  "collection": "tells",
+  "category": "rug",
+  "inspect": "Esse canto ficou rígido. O teste da oficina aponta vestígio fixado pela temperatura.",
+  "innocentExplanation": "A lavanderia anterior usou o programa errado. A ordem de devolução indica o ciclo.",
+  "spriteHint": "Três fios retos mais claros na borda.",
+  "minLab": 2
+}

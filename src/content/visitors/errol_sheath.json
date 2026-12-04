@@ -1,0 +1,20 @@
+{
+  "id": "errol_sheath",
+  "collection": "visitors",
+  "client": "errol_sheath",
+  "name": "Errol Sheath",
+  "role": "innocent",
+  "look": {
+    "build": "largo",
+    "skin": "parda",
+    "hair": "grisalho liso",
+    "clothes": "camisa xadrez",
+    "accessories": [
+      "caixa de amostra"
+    ]
+  },
+  "tells": [],
+  "alibi": "A amostra da manta conserva o mesmo pigmento.",
+  "returns": [],
+  "queue": "passage"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "pinpoint_bottle",
+  "collection": "tools",
+  "name": "Pinpoint Bottle",
+  "family": "produto",
+  "level": 0,
+  "price": 0,
+  "description": "Frasco manual com gatilho de curso curto.",
+  "effect": "Dispensa pouco produto por área.",
+  "risk": "Aplicação pouco uniforme em peças grandes."
+}

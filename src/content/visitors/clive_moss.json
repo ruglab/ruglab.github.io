@@ -1,0 +1,20 @@
+{
+  "id": "clive_moss",
+  "collection": "visitors",
+  "client": "clive_moss",
+  "name": "Clive Moss",
+  "role": "innocent",
+  "look": {
+    "build": "alto",
+    "skin": "clara",
+    "hair": "ruivo curto",
+    "clothes": "camisa azul",
+    "accessories": [
+      "chave chata"
+    ]
+  },
+  "tells": [],
+  "alibi": "A assistência tem a ordem do relógio e foto da bancada.",
+  "returns": [],
+  "queue": "passage"
+}

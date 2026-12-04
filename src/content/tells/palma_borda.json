@@ -1,0 +1,9 @@
+{
+  "id": "palma_borda",
+  "collection": "tells",
+  "category": "rug",
+  "inspect": "A borda mostra dedos abertos voltados para o lado de fora.",
+  "innocentExplanation": "A pessoa se apoiou para levantar. A posição bate com o relato e o atendimento no local.",
+  "spriteHint": "Palma compacta e quatro raios curtos.",
+  "minLab": 0
+}

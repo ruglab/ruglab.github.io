@@ -1,0 +1,22 @@
+{
+  "id": "irma_celeste",
+  "collection": "visitors",
+  "client": "irma_celeste",
+  "name": "Celeste Moore",
+  "role": "accomplice",
+  "look": {
+    "build": "média",
+    "skin": "morena clara",
+    "hair": "preso sob pano cinza",
+    "clothes": "sobretudo escuro",
+    "accessories": [
+      "chave curta"
+    ]
+  },
+  "tells": [
+    "poca_fixa"
+  ],
+  "alibi": "Celeste sustentou a versão da viagem para manter a paróquia aberta.",
+  "case": "celeste_passadeira",
+  "returns": []
+}

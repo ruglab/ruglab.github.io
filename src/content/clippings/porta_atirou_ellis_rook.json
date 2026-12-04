@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_atirou_ellis_rook",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Cabine da Rook amanhece fechada",
+  "body": "Ellis Rook morreu. A seguradora cancelou a primeira visita e a polícia recolheu o livro de carga.",
+  "trigger": {
+    "flag": "atirou_ellis_rook"
+  }
+}

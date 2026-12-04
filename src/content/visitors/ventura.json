@@ -1,0 +1,44 @@
+{
+  "id": "ventura",
+  "collection": "visitors",
+  "client": "ventura",
+  "name": "Victor Vance",
+  "role": "psychopath",
+  "look": {
+    "build": "alto",
+    "skin": "oliva",
+    "hair": "preto com risca",
+    "clothes": "terno cinza",
+    "accessories": [
+      "pasta marrom"
+    ]
+  },
+  "tells": [
+    "arraste_peso",
+    "numero_pratt",
+    "troca_liquido"
+  ],
+  "alibi": "Oscar Pratt foi visto naquele escritório; a etiqueta de registro 41 liga a ele a peça trazida por Victor. A faixa de arraste desmente uma poça de vinho. Na entrega, Victor situa o início no elevador.",
+  "case": "ventura_escritorio",
+  "returns": [
+    "hugh_fen",
+    "walter_kern"
+  ],
+  "evidence": [
+    {
+      "tell": "arraste_peso",
+      "source": "ventura_escritorio",
+      "observe": "O luminol mostra a linha de arraste até a borda que ficava no elevador."
+    },
+    {
+      "tell": "numero_pratt",
+      "source": "porta_indice_pratt",
+      "observe": "A foto pública da ficha 41 bate com a etiqueta bordada no avesso."
+    },
+    {
+      "tell": "troca_liquido",
+      "source": "ventura",
+      "observe": "Na recepção, a garrafa caiu na reunião. Na entrega, a marca começou no elevador."
+    }
+  ]
+}

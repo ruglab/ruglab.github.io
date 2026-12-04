@@ -1,0 +1,11 @@
+{
+  "id": "l2",
+  "collection": "labs",
+  "level": 2,
+  "name": "Lavanderia de tapetes",
+  "price": 2600,
+  "description": "Dois postos de lavagem, tanque largo e piso de cerâmica. Deixe uma peça secando enquanto recebe a outra.",
+  "effect": "Cerâmica; 2 bancadas; secagem mais rápida.",
+  "camera": "Quadro mais estável congela barro, fitas de manutenção e texturas.",
+  "risk": "Dois prazos podem correr juntos."
+}

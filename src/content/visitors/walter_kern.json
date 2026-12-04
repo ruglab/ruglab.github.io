@@ -1,0 +1,56 @@
+{
+  "id": "walter_kern",
+  "collection": "visitors",
+  "client": "ventura",
+  "name": "Walter Kern",
+  "role": "psychopath",
+  "look": {
+    "build": "alto",
+    "skin": "oliva",
+    "hair": "preto com risca",
+    "clothes": "terno cinza",
+    "accessories": [
+      "pasta marrom",
+      "óculos cinza"
+    ]
+  },
+  "tells": [
+    "arraste_peso",
+    "numero_pratt",
+    "troca_liquido"
+  ],
+  "alibi": "Um barril de mostruário manchou a entrada.",
+  "returns": [],
+  "returnOf": "ventura",
+  "trigger": {
+    "flag": "liberou_ventura"
+  },
+  "outcomeCase": "ventura_escritorio",
+  "returnRug": {
+    "title": "Forro do mostruário",
+    "blood": {
+      "layout": "drag",
+      "amount": 0.43,
+      "age": 0.71
+    },
+    "soil": "earth",
+    "link": "A etiqueta de conferência liga a peça ao mesmo lote registrado junto da mala de Pratt."
+  },
+  "evidence": [
+    {
+      "tell": "arraste_peso",
+      "source": "ventura_escritorio",
+      "observe": "O luminol mostra a linha de arraste até a borda que ficava no elevador."
+    },
+    {
+      "tell": "numero_pratt",
+      "source": "porta_indice_pratt",
+      "observe": "A foto pública da ficha 41 bate com a etiqueta bordada no avesso."
+    },
+    {
+      "tell": "troca_liquido",
+      "source": "ventura",
+      "observe": "Na recepção, a garrafa caiu na reunião. Na entrega, a marca começou no elevador."
+    }
+  ]
+}

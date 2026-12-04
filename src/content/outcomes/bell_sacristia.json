@@ -1,0 +1,12 @@
+{
+  "id": "bell_sacristia",
+  "collection": "outcomes",
+  "case": "bell_sacristia",
+  "client": "silas_bell",
+  "shot_guilty": "A imagem para antes do som. Na manhã seguinte, o livro de obras aparece na CAM 04. A zeladora que ia devolver o livro deixa a chave na secretaria. A torre fica fechada no domingo.",
+  "shot_innocent": "A fita perde um quadro. O livro de obras fica na soleira. A polícia fecha a oficina para preservar a gravação.",
+  "refused": "Você cancela a ordem. Pela câmera, a pessoa espera o portão fechar e sai levando o livro de obras.",
+  "police": "O agente anota a saleta do sino e recolhe o livro de obras. A segunda viatura passa sem parar.",
+  "released": "A zeladora vai devolver o livro. No fim do dia só acham a fita em que veio embrulhado.",
+  "accomplice": "A encomenda sai limpa. O cliente paga por fora. No bloco de carbono, a segunda via prende o livro de obras ao nome da oficina."
+}

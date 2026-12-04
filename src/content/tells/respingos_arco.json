@@ -1,0 +1,9 @@
+{
+  "id": "respingos_arco",
+  "collection": "tells",
+  "category": "rug",
+  "inspect": "Os pingos formam um arco acima da linha mais escura.",
+  "innocentExplanation": "Uma quebra de vidro feriu a pessoa que estava ao lado. A ficha de plantão registra o horário.",
+  "spriteHint": "Pontos em arco, com tamanhos diferentes.",
+  "minLab": 1
+}

@@ -1,0 +1,11 @@
+{
+  "id": "l3",
+  "collection": "labs",
+  "level": 3,
+  "name": "Ateliê de restauro",
+  "price": 5700,
+  "description": "Mesa de luz, piso de madeira e luz difusa. Vista o avesso sem procurar outra tomada.",
+  "effect": "Madeira; mesa de luz; iluminação difusa.",
+  "camera": "Câmera colorida separa tons próximos de etiquetas, fios e peças de forro.",
+  "risk": "O arquivo de fotos ocupa tempo entre entregas."
+}

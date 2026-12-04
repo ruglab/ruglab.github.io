@@ -1,0 +1,9 @@
+{
+  "id": "sola_triangular",
+  "collection": "tells",
+  "category": "body",
+  "inspect": "Falta um triângulo no calcanhar da bota direita.",
+  "innocentExplanation": "A bota abriu num degrau quebrado. A outra do par tem o mesmo desgaste antigo.",
+  "spriteHint": "Recorte triangular na silhueta do salto.",
+  "minLab": 1
+}

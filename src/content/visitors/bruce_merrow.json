@@ -1,0 +1,56 @@
+{
+  "id": "bruce_merrow",
+  "collection": "visitors",
+  "client": "benny_slate",
+  "name": "Bruce Merrow",
+  "role": "psychopath",
+  "look": {
+    "build": "largo",
+    "skin": "castanha",
+    "hair": "castanho curto",
+    "clothes": "jaqueta bege",
+    "accessories": [
+      "pasta com elástico",
+      "boné verde"
+    ]
+  },
+  "tells": [
+    "carbono_selo",
+    "estacao_oculta",
+    "conta_dobro"
+  ],
+  "alibi": "O entregador derrubou tinta de carimbo no carro.",
+  "returns": [],
+  "returnOf": "benny_slate",
+  "trigger": {
+    "flag": "liberou_benny_slate"
+  },
+  "outcomeCase": "slate_escritorio",
+  "returnRug": {
+    "title": "Capacho da guarita",
+    "blood": {
+      "layout": "handprint",
+      "amount": 0.27,
+      "age": 0.19
+    },
+    "soil": "clay",
+    "link": "Duas vias de cobrança vieram juntas no envelope do porteiro desaparecido."
+  },
+  "evidence": [
+    {
+      "tell": "carbono_selo",
+      "source": "porta_indice_nash",
+      "observe": "A guia de retirada da caixa de Gordon Nash tem assinatura de Benny e o selo da estação de carga."
+    },
+    {
+      "tell": "estacao_oculta",
+      "source": "benny_slate",
+      "observe": "Na conversa da ficha, Benny pede para omitir a estação de carga antes que alguém leia a guia."
+    },
+    {
+      "tell": "conta_dobro",
+      "source": "slate_escritorio",
+      "observe": "As duas quantias têm vias diferentes. A de Gordon tem hora posterior à sua última entrada na portaria."
+    }
+  ]
+}

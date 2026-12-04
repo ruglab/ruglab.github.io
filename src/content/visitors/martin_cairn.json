@@ -1,0 +1,56 @@
+{
+  "id": "martin_cairn",
+  "collection": "visitors",
+  "client": "silas_bell",
+  "name": "Martin Cairn",
+  "role": "psychopath",
+  "look": {
+    "build": "estreito",
+    "skin": "parda",
+    "hair": "grisalho rente",
+    "clothes": "casaco azul",
+    "accessories": [
+      "chave de latão",
+      "cachecol bordô"
+    ]
+  },
+  "tells": [
+    "risco_botoeira",
+    "hora_do_sino",
+    "planta_torre"
+  ],
+  "alibi": "O banco de madeira marcou a passadeira.",
+  "returns": [],
+  "returnOf": "silas_bell",
+  "trigger": {
+    "flag": "liberou_silas_bell"
+  },
+  "outcomeCase": "bell_coro",
+  "returnRug": {
+    "title": "Passadeira do armário do coro",
+    "blood": {
+      "layout": "pool",
+      "amount": 0.52,
+      "age": 0.77
+    },
+    "soil": "dust",
+    "link": "A fita de inspeção do fecho em V aparece na capa da planta usada na nova ficha."
+  },
+  "evidence": [
+    {
+      "tell": "risco_botoeira",
+      "source": "porta_indice_amos",
+      "observe": "O fecho no quadro da porta repete o V captado no painel acionado no patamar."
+    },
+    {
+      "tell": "planta_torre",
+      "source": "porta_indice_amos",
+      "observe": "A planta independente do livro insiste em localizar a botoeira junto ao patamar onde Silas estava."
+    },
+    {
+      "tell": "hora_do_sino",
+      "source": "silas_bell",
+      "observe": "Ao cotejar a fala de Silas com o áudio da fita, a sirene da rua antecede o sino."
+    }
+  ]
+}

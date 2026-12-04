@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_atirou_irma_celeste",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Paróquia suspende a primeira missa",
+  "body": "Celeste Moore morreu. A secretaria recolheu os avisos já afixados. A ocorrência da oficina ficou a cargo do plantão.",
+  "trigger": {
+    "flag": "atirou_irma_celeste"
+  }
+}

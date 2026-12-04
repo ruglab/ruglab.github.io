@@ -1,0 +1,11 @@
+{
+  "id": "lowspin_175",
+  "collection": "tools",
+  "name": "Lowspin 175",
+  "family": "rotativa",
+  "level": 1,
+  "price": 560,
+  "description": "O disco de oficina. O ruído cabe atrás da porta.",
+  "effect": "Produz espuma mais uniforme em área maior.",
+  "risk": "A operação demora a mudar de direção."
+}

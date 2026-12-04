@@ -1,0 +1,10 @@
+{
+  "id": "ironpost_rust",
+  "collection": "products",
+  "name": "Ironpost Rust",
+  "level": 2,
+  "price": 73,
+  "description": "IRONPOST. A borda do móvel fica do lado de fora da garantia.",
+  "effect": "Trata manchas minerais e ferrugem simulada.",
+  "risk": "Deixa um halo temporário na leitura visual."
+}

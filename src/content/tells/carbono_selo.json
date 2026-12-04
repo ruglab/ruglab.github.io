@@ -1,0 +1,9 @@
+{
+  "id": "carbono_selo",
+  "collection": "tells",
+  "category": "document",
+  "inspect": "O carbono tem o selo do elevador de carga, ausente da via branca.",
+  "innocentExplanation": "A via passou pelo livro da portaria, que usa selo próprio. O recibo de entrega tem a mesma marca.",
+  "spriteHint": "Losango preto no rodapé amarelo.",
+  "minLab": 0
+}

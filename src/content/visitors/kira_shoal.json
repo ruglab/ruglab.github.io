@@ -1,0 +1,20 @@
+{
+  "id": "kira_shoal",
+  "collection": "visitors",
+  "client": "kira_shoal",
+  "name": "Kira Shoal",
+  "role": "innocent",
+  "look": {
+    "build": "média",
+    "skin": "retinta",
+    "hair": "trança longa",
+    "clothes": "jaqueta gelo",
+    "accessories": [
+      "caixa de copos"
+    ]
+  },
+  "tells": [],
+  "alibi": "O inventário do salão registra uma taça quebrada na mesma data.",
+  "returns": [],
+  "queue": "passage"
+}

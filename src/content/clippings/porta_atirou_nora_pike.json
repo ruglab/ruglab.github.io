@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_atirou_nora_pike",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Plantão suspende transferências por uma noite",
+  "body": "A Pike Funeral Home manteve a próxima ficha no balcão. Uma família foi chamada antes de o carro partir.",
+  "trigger": {
+    "flag": "atirou_nora_pike"
+  }
+}

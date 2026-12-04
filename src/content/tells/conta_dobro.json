@@ -1,0 +1,9 @@
+{
+  "id": "conta_dobro",
+  "collection": "tells",
+  "category": "behavior",
+  "inspect": "Ele já separou duas quantias para uma encomenda só.",
+  "innocentExplanation": "Trouxe o saldo de uma encomenda anterior. As duas ordens aparecem no livro-caixa.",
+  "spriteHint": "Duas pilhas finas junto ao vidro.",
+  "minLab": 0
+}

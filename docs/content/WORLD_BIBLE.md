@@ -60,12 +60,35 @@ O orelhão fica ao lado da banca de Lester. O escritório de Vance ocupa a sobre
 - **O bairro fabrica explicações plausíveis.** O ensaio cancelado, a falta de luz e a impressora com defeito têm versões verificáveis. O jornal registra o que o repórter conseguiu apurar. Quem lê só recortes pode atribuir quase tudo a manutenção, erro de formulário ou mentira.
 - **O gravador está dentro do volume enrolado.** Na imagem algo se mexe sob o tecido. O gravador e a bobina são o que se encontra ao abrir o volume. O ângulo impossível da última imagem continua sem dono.
 
-## Três finais possíveis
+## A porta e os julgamentos do tio
 
-Estes desfechos descrevem a campanha proposta. Os campos `ending` dos mistérios fecham arcos locais e servem de preparação para a última entrega.
+Em 1997 a espingarda continua na gaveta sob o balcão, atrás do carbono. A CAM 01 mostra o corpo inteiro, a calçada e o que chega ao vidro. O olho mágico permite comparar rostos. Na noite 2, o sobrinho abre a gaveta e encontra o pano de balcão com uma etiqueta na letra do tio.
+
+Em 1992, o tio cruzou uma ficha de frete, a etiqueta de uma peça e duas assinaturas incompatíveis. Atirou em Owen Marsh, que usava ordens duplicadas para marcar retiradas com adultos que depois desapareciam. A próxima pessoa na lista voltou para casa. O tio arquivou a ficha com o recorte que anunciava a mudança da transportadora.
+
+Em 1995, o tio atirou em Arthur Fenn. Havia um casaco parecido, uma ficha em duplicata e uma autorização de retirada que ele só leu depois. Arthur vinha buscar o tapete da vizinha. A autorização tinha assinatura válida e estava na outra via do carbono.
+
+A CAM 04 conserva as duas noites. A porta de ferro guarda o gravador embrulhado e as pastas com fichas de quem o tio julgou. Depois de um disparo, o jornal muda, e a fita ganha um registro com a data do balcão. O registro mostra o gesto e o que ficou para trás. O jogador cruza as fontes e decide o que a fita permite concluir.
+
+### Quem é psicopata e por quê
+
+| Identidade | Fato de autoria | Três sinais independentes |
+| --- | --- | --- |
+| Victor Vance | Atacou Oscar Pratt após a reunião e retirou o sócio pelo elevador de serviço. | `arraste_peso` no tapete, `numero_pratt` da etiqueta 41 em fotografia pública, `troca_liquido` entre o escritório e o elevador. |
+| Benny Slate | Levou Gordon Nash à estação de carga para cobrança forçada. Os ferimentos de Benny nos tapetes continuam sendo acidentes próprios. | `carbono_selo` na guia assinada de Gordon, `estacao_oculta` no pedido de omitir o ponto de retirada, `conta_dobro` na segunda quantia e em sua via. |
+| Silas Bell | Provocou a queda de Amos. O badalo feriu Silas em um acidente posterior. | `risco_botoeira` do fecho visto no vídeo, `planta_torre` do reparo e `hora_do_sino` comparada ao áudio da rua. |
+| Nora Pike | Selecionou Elaine Mercer e outros adultos isolados em transferências. A duplicação do talão ampliou a quantidade de vias que precisa explicar. | `poca_fixa` junto da roda da maca, `guia_sem_destino` assinada antes da entrada, `conhece_rubrica` pelo detalhe da folha recolhida do motorista. |
+
+Hugh Fen e Walter Kern são Victor. Bruce Merrow e Grant Thorne são Benny. Martin Cairn é Silas. Clara Voss é Nora. Cada retorno preserva o rosto, troca um acessório e traz outra encomenda. A identidade original conserva as consequências da visita anterior.
+
+Ellis tem respingos do acidente com o monitor, explicados pela ficha clínica e pela seguradora. Mabel tem giz na haste dos óculos, conferível no estojo de trabalho. Harvey tem um punho molhado que bate com o avental da descarga. Ruth, Darcy e Celeste sustentam versões falsas por seus locais de trabalho. Ivy procura a irmã Elaine. Lester procura o cunhado Gordon.
+
+### Finais da campanha da porta
 
 | Final | O que leva até lá | Última imagem |
 | --- | --- | --- |
-| **Via quitada** | O sobrinho reúne as vias divergentes, demonstra a baixa a Benny e encerra o turno sem abrir a porta de ferro. A oficina volta a aceitar serviços no expediente. | Benny escreve QUITADO na via amarela. No carimbo da imagem, a palavra aparece antes de a tinta tocar o papel. |
-| **Última cópia** | O sobrinho cruza o inventário da sucata, a fita do porão e o livro da March Court. Abre a porta, recolhe a fita e deixa as cópias independentes com Lester e Edith. | Lester põe a edição na banca. Na pequena foto do balcão vazio, o reflexo da gaveta mostra os dois conferindo a edição. |
-| **Turno da madrugada** | A cobrança continua aberta. Com a suspeita acumulada, o sobrinho aceita assumir as encomendas do tio e põe uma fita virgem no gravador. | Na CAM 02, outro telefone começa a tocar. O sobrinho atende na CAM 04 antes de a mão aparecer na CAM 02. |
+| **Justiceiro · A lista termina** | O sobrinho interrompe a onda de vítimas. Abre o porão com os documentos dos julgamentos e vê as fichas de Owen e Arthur lado a lado. | Alguém bate no horário da próxima vítima prevista. Veio devolver uma via. |
+| **Cúmplice · Turno da madrugada** | Os pagamentos das encomendas violentas sustentam a oficina, e o sobrinho assume o turno do tio. | Outra linha toca no reflexo da gaveta. O nome da oficina já veio datilografado na ficha. |
+| **Preso · Fita apreendida** | A polícia fecha a oficina após uma morte sem ligação com os crimes investigados ou após confirmar a participação do sobrinho. | O lacre atravessa a capa da VHS. A CAM 01 continua mostrando a prancheta na soleira. |
+| **Via quitada** | As vias da dívida bastam para encerrar a cobrança. O sobrinho retoma o turno diurno. | Benny, ou o escrivão que conferiu o livro apreendido, carimba QUITADO um quadro depois da palavra aparecer no vídeo. |
+| **Última cópia** | O sobrinho abre o porão, entrega as pistas e deixa cópias com Lester e Edith. | Uma foto do jornal mostra o balcão vazio. No vidro da gaveta, os dois viram a página juntos. |

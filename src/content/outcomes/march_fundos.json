@@ -1,0 +1,12 @@
+{
+  "id": "march_fundos",
+  "collection": "outcomes",
+  "case": "march_fundos",
+  "client": "ivy_march",
+  "shot_guilty": "A fita corta no estampido. Fica a folha de portaria no balcão. A vistoria seria cancelada. A página recebe um número de telefone após o fechamento do livro.",
+  "shot_innocent": "O áudio corta. A campainha toca de novo com a porta aberta. A polícia leva a folha de portaria e lacra o balcão.",
+  "refused": "A via de serviço fica em branco. De manhã, alguém telefona de unidade desocupada para perguntar se a ordem ainda vale.",
+  "police": "A porta fica aberta para o agente fotografar a folha de portaria. O relatório cita a porta dos fundos.",
+  "released": "Ivy muda a fechadura e liga da portaria. Uma linha começa a tocar no apartamento vazio.",
+  "accomplice": "A entrega é paga. A folha de portaria fica com o cliente. No livro da oficina consta uma encomenda concluída."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "brightloop_oxygen",
+  "collection": "products",
+  "name": "Brightloop Oxygen",
+  "level": 2,
+  "price": 80,
+  "description": "BRIGHTLOOP. Caixa econômica. Mancha antiga pede segunda via.",
+  "effect": "Aumenta a remoção de manchas orgânicas no simulador.",
+  "risk": "Excesso reduz a definição temporária da cor."
+}

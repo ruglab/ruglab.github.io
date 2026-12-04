@@ -1,0 +1,22 @@
+{
+  "id": "ivy_march",
+  "collection": "visitors",
+  "client": "ivy_march",
+  "name": "Ivy March",
+  "role": "victim_family",
+  "look": {
+    "build": "média",
+    "skin": "oliva",
+    "hair": "castanho preso",
+    "clothes": "cardigã marrom",
+    "accessories": [
+      "chave mestra"
+    ]
+  },
+  "tells": [
+    "ficha_desligada"
+  ],
+  "alibi": "Ivy procura a irmã Elaine Mercer e reconhece o ramal do apartamento que ela desocupou.",
+  "case": "march_elevador",
+  "returns": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "lester_knox",
+  "collection": "visitors",
+  "client": "lester_knox",
+  "name": "Lester Knox",
+  "role": "victim_family",
+  "look": {
+    "build": "magro",
+    "skin": "clara",
+    "hair": "grisalho farto",
+    "clothes": "suéter grená",
+    "accessories": [
+      "jornal dobrado"
+    ]
+  },
+  "tells": [],
+  "alibi": "O desaparecido Gordon Nash era seu cunhado. Lester tem a guia anotada pelo último porteiro que o viu.",
+  "case": "knox_previsao",
+  "returns": []
+}

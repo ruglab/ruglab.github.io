@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_atirou_motel_estrela",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Starlight muda o quadro de turno",
+  "body": "Darcy Webb morreu. O balcão manteve as chaves em bandeja. Uma mala segue sem baixa no armário.",
+  "trigger": {
+    "flag": "atirou_motel_estrela"
+  }
+}

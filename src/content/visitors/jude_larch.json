@@ -1,0 +1,20 @@
+{
+  "id": "jude_larch",
+  "collection": "visitors",
+  "client": "jude_larch",
+  "name": "Jude Larch",
+  "role": "innocent",
+  "look": {
+    "build": "alto",
+    "skin": "parda",
+    "hair": "crespo rente",
+    "clothes": "macacão marrom",
+    "accessories": [
+      "lanterna de bolso"
+    ]
+  },
+  "tells": [],
+  "alibi": "O mapa de circulação registra a equipe e as botas da firma.",
+  "returns": [],
+  "queue": "passage"
+}

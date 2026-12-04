@@ -1,0 +1,12 @@
+{
+  "id": "ventura_escritorio",
+  "collection": "outcomes",
+  "case": "ventura_escritorio",
+  "client": "ventura",
+  "shot_guilty": "O estampido corta a fita. O jornal publica outra data sobre o elevador de serviço. O próximo nome na lista de reuniões era o do contador. Ele comparece ao trabalho na segunda.",
+  "shot_innocent": "Um estampido. A via cai da mão de Victor. Horas depois, a polícia recolhe o papel e a fita.",
+  "refused": "A ficha volta pelo vão. A encomenda segue para portaria do escritório. O recibo de Pratt sai junto com a peça.",
+  "police": "A viatura pede o recibo de Pratt. Na fita, um agente dita o endereço de portaria do escritório ao rádio.",
+  "released": "O contador falta à segunda reunião. A portaria recebe uma ficha de visita assinada com outro nome.",
+  "accomplice": "A encomenda sai limpa. O cliente paga por fora. No bloco de carbono, a segunda via prende o recibo de Pratt ao nome da oficina."
+}

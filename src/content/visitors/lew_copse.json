@@ -1,0 +1,20 @@
+{
+  "id": "lew_copse",
+  "collection": "visitors",
+  "client": "lew_copse",
+  "name": "Lew Copse",
+  "role": "innocent",
+  "look": {
+    "build": "médio",
+    "skin": "clara",
+    "hair": "grisalho rente",
+    "clothes": "colete marrom",
+    "accessories": [
+      "régua de madeira"
+    ]
+  },
+  "tells": [],
+  "alibi": "O orçamento do telhado delimita o trecho da calha.",
+  "returns": [],
+  "queue": "passage"
+}

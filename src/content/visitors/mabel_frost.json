@@ -1,0 +1,29 @@
+{
+  "id": "mabel_frost",
+  "collection": "visitors",
+  "client": "mabel_frost",
+  "name": "Mabel Frost",
+  "role": "innocent",
+  "look": {
+    "build": "baixa",
+    "skin": "parda",
+    "hair": "preto curto",
+    "clothes": "colete azul",
+    "accessories": [
+      "controle sem pilha"
+    ]
+  },
+  "tells": [
+    "giz_orelha"
+  ],
+  "alibi": "O estojo e a bancada da vitrine têm o mesmo giz de montagem.",
+  "case": "frost_demonstracao",
+  "returns": [],
+  "evidence": [
+    {
+      "tell": "giz_orelha",
+      "source": "frost_demonstracao",
+      "observe": "O narrador compara o giz da haste com o pó acumulado no estojo e no filtro desmontado."
+    }
+  ]
+}

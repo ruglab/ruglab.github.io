@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_denunciou_ivy_march",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Síndico entrega folha original à polícia",
+  "body": "O agente copiou o ramal antigo e pediu a primeira via da chamada. O interfone segue fora da parede.",
+  "trigger": {
+    "flag": "denunciou_ivy_march"
+  }
+}

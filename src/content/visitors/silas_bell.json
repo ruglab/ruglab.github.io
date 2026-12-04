@@ -1,0 +1,43 @@
+{
+  "id": "silas_bell",
+  "collection": "visitors",
+  "client": "silas_bell",
+  "name": "Silas Bell",
+  "role": "psychopath",
+  "look": {
+    "build": "estreito",
+    "skin": "parda",
+    "hair": "grisalho rente",
+    "clothes": "casaco azul",
+    "accessories": [
+      "chave de latão"
+    ]
+  },
+  "tells": [
+    "risco_botoeira",
+    "hora_do_sino",
+    "planta_torre"
+  ],
+  "alibi": "Silas provocou a queda de Amos antes do ensaio; seu ferimento posterior no ombro vem do badalo. O fecho riscado encaixa no comando que o laudo marca como acionado; a planta desmente a posição que ele alega; o horário da sirene na gravação contradiz a ordem dos fatos.",
+  "case": "bell_coro",
+  "returns": [
+    "martin_cairn"
+  ],
+  "evidence": [
+    {
+      "tell": "risco_botoeira",
+      "source": "porta_indice_amos",
+      "observe": "O fecho no quadro da porta repete o V captado no painel acionado no patamar."
+    },
+    {
+      "tell": "planta_torre",
+      "source": "porta_indice_amos",
+      "observe": "A planta independente do livro insiste em localizar a botoeira junto ao patamar onde Silas estava."
+    },
+    {
+      "tell": "hora_do_sino",
+      "source": "silas_bell",
+      "observe": "Ao cotejar a fala de Silas com o áudio da fita, a sirene da rua antecede o sino."
+    }
+  ]
+}

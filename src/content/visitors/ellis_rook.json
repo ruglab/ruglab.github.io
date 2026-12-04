@@ -1,0 +1,29 @@
+{
+  "id": "ellis_rook",
+  "collection": "visitors",
+  "client": "ellis_rook",
+  "name": "Ellis Rook",
+  "role": "innocent",
+  "look": {
+    "build": "médio",
+    "skin": "retinta",
+    "hair": "crespo rente",
+    "clothes": "macacão verde",
+    "accessories": [
+      "proteção pendurada"
+    ]
+  },
+  "tells": [
+    "respingos_arco"
+  ],
+  "alibi": "Um monitor quebrou e feriu Ellis. O plantão da clínica e a seguradora confirmam hora e lado do ferimento.",
+  "case": "rook_balanca",
+  "returns": [],
+  "evidence": [
+    {
+      "tell": "respingos_arco",
+      "source": "recorte_patrimonio",
+      "observe": "A ordem da seguradora localiza a falha no monitor. A ficha da clínica dá o mesmo lado do ferimento."
+    }
+  ]
+}

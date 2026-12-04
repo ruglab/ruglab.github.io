@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_denunciou_ventura",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Ligação sobre o livro da sobreloja",
+  "body": "O porteiro registrou a entrega de uma via e entregou o livro ao plantão. A coluna das visitas permanece aberta.",
+  "trigger": {
+    "flag": "denunciou_ventura"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "troca_liquido",
+  "collection": "tells",
+  "category": "behavior",
+  "inspect": "Na ida era vinho. Agora ele descreve uma falha no elevador.",
+  "innocentExplanation": "Foram dois serviços anotados na mesma ficha. As ordens separadas mostram datas distintas.",
+  "spriteHint": "Boca entreaberta e ficha na altura do rosto.",
+  "minLab": 0
+}

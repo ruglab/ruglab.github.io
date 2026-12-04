@@ -1,0 +1,9 @@
+{
+  "id": "curativo_palma",
+  "collection": "tells",
+  "category": "body",
+  "inspect": "O curativo cobre a palma. Os dedos ficaram livres.",
+  "innocentExplanation": "O suporte da placa quebrou. A ficha do plantão confirma o corte na palma.",
+  "spriteHint": "Faixa creme diagonal na palma.",
+  "minLab": 0
+}

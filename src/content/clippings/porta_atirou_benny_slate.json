@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_atirou_benny_slate",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Carnês chegam ao balcão sem cobrador",
+  "body": "O próximo porteiro escalado devolveu o molho da catraca. Na pasta recolhida, a família de Gordon Nash identificou uma via de parcela.",
+  "trigger": {
+    "flag": "atirou_benny_slate"
+  }
+}

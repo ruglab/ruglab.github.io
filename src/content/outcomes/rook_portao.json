@@ -1,0 +1,12 @@
+{
+  "id": "rook_portao",
+  "collection": "outcomes",
+  "case": "rook_portao",
+  "client": "ellis_rook",
+  "shot_guilty": "A fita corta no estampido. Fica a fita da cabine no balcão. A fita seria arrolada. O monitor refletiria a faixa com o portão já trancado.",
+  "shot_innocent": "Um estampido. A via cai da mão de Ellis. Horas depois, a polícia recolhe o papel e a fita.",
+  "refused": "A ficha volta pelo vão. A encomenda segue para balança da sucata. A fita da cabine sai junto com a peça.",
+  "police": "A viatura pede a fita da cabine. Na fita, um agente dita o endereço de balança da sucata ao rádio.",
+  "released": "Ellis deixa o monitor coberto por um pano. No vídeo, o portão continua fechando.",
+  "accomplice": "A entrega é paga. A fita da cabine fica com o cliente. No livro da oficina consta uma encomenda concluída."
+}

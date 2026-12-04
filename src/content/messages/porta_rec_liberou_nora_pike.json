@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_liberou_nora_pike",
+  "from": "Pike Funeral Home",
+  "text": "Ligaram pelo segundo nome na mesma matrícula. A próxima ficha veio assinada Clara.",
+  "tone": "estranho",
+  "trigger": {
+    "flag": "liberou_nora_pike"
+  }
+}

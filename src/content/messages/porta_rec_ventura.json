@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_ventura",
+  "from": "Portaria do escritório",
+  "tone": "oficial",
+  "text": "Aqui é da portaria. Tem uma folha com o número do Pratt. Anota o horário antes que venham buscar o livro.",
+  "trigger": {
+    "flag": "denunciou_ventura"
+  }
+}

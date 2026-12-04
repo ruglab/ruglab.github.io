@@ -1,0 +1,9 @@
+{
+  "id": "anel_vazio",
+  "collection": "tells",
+  "category": "body",
+  "inspect": "Ficou uma faixa clara no dedo que costuma levar aliança.",
+  "innocentExplanation": "O anel foi para ajuste. A joalheria anexou à ficha o aro de medida.",
+  "spriteHint": "Anel de um pixel em tom claro.",
+  "minLab": 3
+}

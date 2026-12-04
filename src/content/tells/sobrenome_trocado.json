@@ -1,0 +1,9 @@
+{
+  "id": "sobrenome_trocado",
+  "collection": "tells",
+  "category": "behavior",
+  "inspect": "O sobrenome que ele dita difere do que repetiu na cobrança.",
+  "innocentExplanation": "Ele retira a peça em nome de outra pessoa. O bilhete de autorização explica os dois nomes.",
+  "spriteHint": "Letreiro da ficha troca a última linha.",
+  "minLab": 0
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pike_transferencia",
+  "collection": "outcomes",
+  "case": "pike_transferencia",
+  "client": "nora_pike",
+  "shot_guilty": "O estampido corta a fita. O jornal publica outra data sobre o corredor de serviço. A maca seguinte fica no plantão. A família reconhece a ficha antes de qualquer transferência.",
+  "shot_innocent": "Um estampido. A via cai da mão de Nora. Horas depois, a polícia recolhe o papel e a fita.",
+  "refused": "A ficha volta pelo vão. A encomenda segue para garagem da Pike. O talão de duas perfurações sai junto com a peça.",
+  "police": "A viatura pede o talão de duas perfurações. Na fita, um agente dita o endereço de garagem da Pike ao rádio.",
+  "released": "Outra maca sai com a mesma matrícula. Uma mulher passa o dia tentando localizar o irmão entre os dois canhotos.",
+  "accomplice": "A encomenda sai limpa. O cliente paga por fora. No bloco de carbono, a segunda via prende o talão de duas perfurações ao nome da oficina."
+}

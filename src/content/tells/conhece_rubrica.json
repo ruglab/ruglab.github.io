@@ -1,0 +1,9 @@
+{
+  "id": "conhece_rubrica",
+  "collection": "tells",
+  "category": "behavior",
+  "inspect": "Ela prevê onde a rubrica vai aparecer na segunda via, com a ficha ainda fechada.",
+  "innocentExplanation": "Ela treinou o plantão com um bloco igual. A rubrica tem sempre a mesma posição no modelo.",
+  "spriteHint": "Mão paira sobre o canto do talão.",
+  "minLab": 0
+}

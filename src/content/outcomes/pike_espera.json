@@ -1,0 +1,12 @@
+{
+  "id": "pike_espera",
+  "collection": "outcomes",
+  "case": "pike_espera",
+  "client": "nora_pike",
+  "shot_guilty": "A faixa de tracking cobre a porta. Fica a senha de Elaine Mercer no balcão. A transferência marcada depois da de Elaine é suspensa. A família consegue falar com o motorista.",
+  "shot_innocent": "O áudio corta. A campainha toca de novo com a porta aberta. A polícia leva a senha de Elaine Mercer e lacra o balcão.",
+  "refused": "A via de serviço fica em branco. De manhã, alguém telefona de plantão da funerária para perguntar se a ordem ainda vale.",
+  "police": "A porta fica aberta para o agente fotografar a senha de Elaine Mercer. O relatório cita a sala de espera.",
+  "released": "Uma segunda família procura um parente adulto no plantão. O talão já trouxe a baixa antes da ligação.",
+  "accomplice": "O dinheiro vem inteiro e em dinheiro vivo. A próxima ficha chega de plantão da funerária já com o nome da oficina."
+}

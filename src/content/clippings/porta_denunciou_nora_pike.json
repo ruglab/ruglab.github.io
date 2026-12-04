@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_denunciou_nora_pike",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Motoristas ouvidos na garagem da Pike",
+  "body": "Duas fichas de transferência foram entregues ao plantão. O campo de destino permaneceu sem endereço.",
+  "trigger": {
+    "flag": "denunciou_nora_pike"
+  }
+}

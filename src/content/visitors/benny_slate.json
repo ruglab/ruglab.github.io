@@ -1,0 +1,44 @@
+{
+  "id": "benny_slate",
+  "collection": "visitors",
+  "client": "benny_slate",
+  "name": "Benny Slate",
+  "role": "psychopath",
+  "look": {
+    "build": "largo",
+    "skin": "castanha",
+    "hair": "castanho curto",
+    "clothes": "jaqueta bege",
+    "accessories": [
+      "pasta com elástico"
+    ]
+  },
+  "tells": [
+    "carbono_selo",
+    "estacao_oculta",
+    "conta_dobro"
+  ],
+  "alibi": "O sangue da mão em slate_escritorio é de Benny. A via de carga liga a retirada forçada de Gordon Nash a Benny por assinatura; o porteiro confirma que Benny pediu a supressão do local; a segunda quantia na pasta corresponde ao recibo de Gordon, recolhido naquela noite.",
+  "case": "slate_escritorio",
+  "returns": [
+    "bruce_merrow",
+    "grant_thorne"
+  ],
+  "evidence": [
+    {
+      "tell": "carbono_selo",
+      "source": "porta_indice_nash",
+      "observe": "A guia de retirada da caixa de Gordon Nash tem assinatura de Benny e o selo da estação de carga."
+    },
+    {
+      "tell": "estacao_oculta",
+      "source": "benny_slate",
+      "observe": "Na conversa da ficha, Benny pede para omitir a estação de carga antes que alguém leia a guia."
+    },
+    {
+      "tell": "conta_dobro",
+      "source": "slate_escritorio",
+      "observe": "As duas quantias têm vias diferentes. A de Gordon tem hora posterior à sua última entrada na portaria."
+    }
+  ]
+}

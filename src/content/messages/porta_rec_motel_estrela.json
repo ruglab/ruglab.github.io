@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_motel_estrela",
+  "from": "Starlight Motel",
+  "tone": "oficial",
+  "text": "Recepção. Se pedirem a via do sete, confere no livro azul. Tem um campo sem data.",
+  "trigger": {
+    "flag": "denunciou_motel_estrela"
+  }
+}

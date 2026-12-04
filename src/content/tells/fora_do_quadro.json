@@ -1,0 +1,9 @@
+{
+  "id": "fora_do_quadro",
+  "collection": "tells",
+  "category": "behavior",
+  "inspect": "Quando a luz da câmera acende, ela se aproxima até ficar sem rosto no quadro.",
+  "innocentExplanation": "O alto-falante fica no batente. Ela repete o pedido sem sair do mesmo lugar quando a luz apaga.",
+  "spriteHint": "Cortar o topo da silhueta no quadro.",
+  "minLab": 0
+}

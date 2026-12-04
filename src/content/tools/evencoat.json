@@ -1,0 +1,11 @@
+{
+  "id": "evencoat",
+  "collection": "tools",
+  "name": "Evencoat",
+  "family": "produto",
+  "level": 1,
+  "price": 410,
+  "description": "Aplicador de bancada com leque regular.",
+  "effect": "Distribui a camada em faixa uniforme.",
+  "risk": "Pode cobrir uma pista visual até enxaguar."
+}

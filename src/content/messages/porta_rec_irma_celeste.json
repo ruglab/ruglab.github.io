@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_irma_celeste",
+  "from": "Secretaria da paróquia",
+  "tone": "oficial",
+  "text": "É da secretaria. A folha da missa continua com a data anterior. A via nova segue presa na prancheta.",
+  "trigger": {
+    "flag": "denunciou_irma_celeste"
+  }
+}

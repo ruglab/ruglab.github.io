@@ -1,0 +1,10 @@
+{
+  "id": "threadrest_enzyme",
+  "collection": "products",
+  "name": "Threadrest Enzyme",
+  "level": 1,
+  "price": 64,
+  "description": "THREADREST. O avesso também tem história. Linha de restauro.",
+  "effect": "Recupera desempenho contra sangue fixado na regra ficcional da oficina.",
+  "risk": "Atua devagar no prazo curto."
+}

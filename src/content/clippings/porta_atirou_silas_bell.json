@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_atirou_silas_bell",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Torre permanece fechada ao público",
+  "body": "O substituto do sacristão foi dispensado do ensaio. O livro de manutenção seguiu em envelope lacrado.",
+  "trigger": {
+    "flag": "atirou_silas_bell"
+  }
+}

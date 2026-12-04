@@ -1,0 +1,9 @@
+{
+  "id": "poco_argila",
+  "collection": "tells",
+  "category": "body",
+  "inspect": "Na borda do sapato, o barro claro tem pontinhos pretos.",
+  "innocentExplanation": "O caminho do depósito tem argila e brita. A guia da entrega registra essa entrada.",
+  "spriteHint": "Dois tons de ocre, pontilhado escuro.",
+  "minLab": 2
+}

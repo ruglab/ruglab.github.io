@@ -1,0 +1,9 @@
+{
+  "id": "numero_pratt",
+  "collection": "tells",
+  "category": "document",
+  "inspect": "A ficha de Oscar Pratt tem o mesmo número bordado que aparece no avesso.",
+  "innocentExplanation": "A empresa comprou duas peças no mesmo pedido. As notas de entrega distinguem os avessos.",
+  "spriteHint": "Duas etiquetas com o número em alto contraste.",
+  "minLab": 0
+}

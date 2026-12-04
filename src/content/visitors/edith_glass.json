@@ -1,0 +1,20 @@
+{
+  "id": "edith_glass",
+  "collection": "visitors",
+  "client": "edith_glass",
+  "name": "Edith Glass",
+  "role": "innocent",
+  "look": {
+    "build": "alta",
+    "skin": "retinta",
+    "hair": "crespo preso",
+    "clothes": "blusa mostarda",
+    "accessories": [
+      "pasta branca"
+    ]
+  },
+  "tells": [],
+  "alibi": "A cópia manchada e a via da encomenda conservam a mesma data.",
+  "case": "glass_carbono",
+  "returns": []
+}

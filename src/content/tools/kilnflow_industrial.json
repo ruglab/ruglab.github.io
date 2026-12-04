@@ -1,0 +1,11 @@
+{
+  "id": "kilnflow_industrial",
+  "collection": "tools",
+  "name": "Kilnflow Industrial",
+  "family": "pressao",
+  "level": 3,
+  "price": 1900,
+  "description": "Reserve a tomada do fundo. Controle de temperatura no painel.",
+  "effect": "Pressão mais forte e temperatura variável no jogo.",
+  "risk": "O modo quente pode fixar sangue no simulador."
+}

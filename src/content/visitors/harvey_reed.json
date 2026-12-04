@@ -1,0 +1,29 @@
+{
+  "id": "harvey_reed",
+  "collection": "visitors",
+  "client": "harvey_reed",
+  "name": "Harvey Reed",
+  "role": "innocent",
+  "look": {
+    "build": "largo",
+    "skin": "rosada",
+    "hair": "loiro curto",
+    "clothes": "avental branco",
+    "accessories": [
+      "relógio quadrado"
+    ]
+  },
+  "tells": [
+    "punho_molhado"
+  ],
+  "alibi": "O avental de reserva e o registro da descarga explicam a água.",
+  "case": "reed_avental",
+  "returns": [],
+  "evidence": [
+    {
+      "tell": "punho_molhado",
+      "source": "reed_avental",
+      "observe": "O avental na bolsa e a ficha de descarga registram o mesmo respingo no lado da torneira."
+    }
+  ]
+}

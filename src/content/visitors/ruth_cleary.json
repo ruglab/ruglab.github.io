@@ -1,0 +1,23 @@
+{
+  "id": "ruth_cleary",
+  "collection": "visitors",
+  "client": "ruth_cleary",
+  "name": "Ruth Cleary",
+  "role": "accomplice",
+  "look": {
+    "build": "média",
+    "skin": "clara",
+    "hair": "ruivo curto",
+    "clothes": "colete vinho",
+    "accessories": [
+      "lápis amarelo"
+    ]
+  },
+  "tells": [
+    "pedido_cinza",
+    "via_checkout"
+  ],
+  "alibi": "Ruth lançou a baixa em via separada para evitar fechar o motel.",
+  "case": "cleary_corredor",
+  "returns": []
+}

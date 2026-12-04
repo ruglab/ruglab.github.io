@@ -1,0 +1,20 @@
+{
+  "id": "alan_brick",
+  "collection": "visitors",
+  "client": "alan_brick",
+  "name": "Alan Brick",
+  "role": "innocent",
+  "look": {
+    "build": "médio",
+    "skin": "morena",
+    "hair": "preto curto",
+    "clothes": "jaqueta azul",
+    "accessories": [
+      "ficha cinza"
+    ]
+  },
+  "tells": [],
+  "alibi": "A guia do depósito registra o vazamento.",
+  "returns": [],
+  "queue": "passage"
+}

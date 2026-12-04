@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_silas_bell",
+  "from": "Secretaria da paróquia",
+  "tone": "oficial",
+  "text": "Aqui é da secretaria. Precisam da sua via sem dobrar. A planta da parede é a de oitenta e quatro.",
+  "trigger": {
+    "flag": "denunciou_silas_bell"
+  }
+}

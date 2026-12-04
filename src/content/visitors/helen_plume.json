@@ -1,0 +1,20 @@
+{
+  "id": "helen_plume",
+  "collection": "visitors",
+  "client": "helen_plume",
+  "name": "Helen Plume",
+  "role": "innocent",
+  "look": {
+    "build": "alta",
+    "skin": "rosada",
+    "hair": "castanho curto",
+    "clothes": "sobretudo cinza",
+    "accessories": [
+      "cesto de pano"
+    ]
+  },
+  "tells": [],
+  "alibi": "A corrente do balcão quebrou e o pedido da manutenção registra a queda.",
+  "returns": [],
+  "queue": "passage"
+}

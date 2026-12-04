@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_atirou_silas_bell",
+  "from": "Secretaria da paróquia",
+  "text": "A chave da torre voltou no envelope. O substituto ficou no salão baixo a manhã inteira.",
+  "tone": "estranho",
+  "trigger": {
+    "flag": "atirou_silas_bell"
+  }
+}

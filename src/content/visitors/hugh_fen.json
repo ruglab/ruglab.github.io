@@ -1,0 +1,56 @@
+{
+  "id": "hugh_fen",
+  "collection": "visitors",
+  "client": "ventura",
+  "name": "Hugh Fen",
+  "role": "psychopath",
+  "look": {
+    "build": "alto",
+    "skin": "oliva",
+    "hair": "preto com risca",
+    "clothes": "terno cinza",
+    "accessories": [
+      "pasta marrom",
+      "gravata verde"
+    ]
+  },
+  "tells": [
+    "arraste_peso",
+    "numero_pratt",
+    "troca_liquido"
+  ],
+  "alibi": "Uma prateleira pingou verniz durante a mudança.",
+  "returns": [],
+  "returnOf": "ventura",
+  "trigger": {
+    "flag": "liberou_ventura"
+  },
+  "outcomeCase": "ventura_escritorio",
+  "returnRug": {
+    "title": "Passadeira da conferência",
+    "blood": {
+      "layout": "drag",
+      "amount": 0.59,
+      "age": 0.58
+    },
+    "soil": "dust",
+    "link": "O fio do forro pertence ao lote que o contador recebeu antes da segunda reunião."
+  },
+  "evidence": [
+    {
+      "tell": "arraste_peso",
+      "source": "ventura_escritorio",
+      "observe": "O luminol mostra a linha de arraste até a borda que ficava no elevador."
+    },
+    {
+      "tell": "numero_pratt",
+      "source": "porta_indice_pratt",
+      "observe": "A foto pública da ficha 41 bate com a etiqueta bordada no avesso."
+    },
+    {
+      "tell": "troca_liquido",
+      "source": "ventura",
+      "observe": "Na recepção, a garrafa caiu na reunião. Na entrega, a marca começou no elevador."
+    }
+  ]
+}

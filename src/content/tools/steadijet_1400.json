@@ -1,0 +1,11 @@
+{
+  "id": "steadijet_1400",
+  "collection": "tools",
+  "name": "Steadijet 1400",
+  "family": "pressao",
+  "level": 1,
+  "price": 440,
+  "description": "Jato compacto para a oficina do bairro.",
+  "effect": "Aumenta a pressão e a precisão do feixe.",
+  "risk": "A área molhada é menor."
+}

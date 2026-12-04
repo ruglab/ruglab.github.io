@@ -1,0 +1,11 @@
+{
+  "id": "gate_rubber",
+  "collection": "tools",
+  "name": "Gate Rubber",
+  "family": "rodo",
+  "level": 0,
+  "price": 0,
+  "description": "A borracha de sempre. Uma peça de reposição no envelope.",
+  "effect": "Move água livre em faixa curta.",
+  "risk": "Deixa umidade na trama."
+}

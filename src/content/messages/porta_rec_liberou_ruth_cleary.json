@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_liberou_ruth_cleary",
+  "from": "Starlight Motel",
+  "text": "A ficha da soleira já tá no arquivo da manutenção. Na pasta do caixa ficou só a capa.",
+  "tone": "estranho",
+  "trigger": {
+    "flag": "liberou_ruth_cleary"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "glen_shale",
+  "collection": "visitors",
+  "client": "glen_shale",
+  "name": "Glen Shale",
+  "role": "innocent",
+  "look": {
+    "build": "magro",
+    "skin": "retinta",
+    "hair": "preto curto",
+    "clothes": "jaqueta terracota",
+    "accessories": [
+      "rola de fita"
+    ]
+  },
+  "tells": [],
+  "alibi": "A guia de material confirma a devolução.",
+  "returns": [],
+  "queue": "passage"
+}

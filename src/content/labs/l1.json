@@ -1,0 +1,11 @@
+{
+  "id": "l1",
+  "collection": "labs",
+  "level": 1,
+  "name": "Oficina do bairro",
+  "price": 900,
+  "description": "Ardósia, extratora e prateleira. A etiqueta molhada agora tem onde ficar sem colar no chão.",
+  "effect": "Ardósia; 1 bancada; prateleira e extratora.",
+  "camera": "Luz frontal restaura contrastes dos punhos, chaves e solas.",
+  "risk": "Uma bancada e uma fila."
+}

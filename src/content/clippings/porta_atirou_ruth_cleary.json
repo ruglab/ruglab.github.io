@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_atirou_ruth_cleary",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Caixa do motel fecha depois do plantão",
+  "body": "Ruth Cleary morreu. As vias deixadas na contabilidade ficaram lacradas para conferência.",
+  "trigger": {
+    "flag": "atirou_ruth_cleary"
+  }
+}

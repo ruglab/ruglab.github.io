@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_liberou_nora_pike",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Família procura parente em dois plantões",
+  "body": "A procura de um adulto levou à mesma matrícula na recepção e na garagem. O nome falta em uma via.",
+  "trigger": {
+    "flag": "liberou_nora_pike"
+  }
+}

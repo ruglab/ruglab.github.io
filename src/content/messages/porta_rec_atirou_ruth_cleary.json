@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_atirou_ruth_cleary",
+  "from": "Starlight Motel",
+  "text": "Ninguém assinou pela Ruth no próximo turno. Lacraram as duas pastas e deixaram a luz acesa.",
+  "tone": "estranho",
+  "trigger": {
+    "flag": "atirou_ruth_cleary"
+  }
+}

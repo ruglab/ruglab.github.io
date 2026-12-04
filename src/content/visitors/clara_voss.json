@@ -1,0 +1,56 @@
+{
+  "id": "clara_voss",
+  "collection": "visitors",
+  "client": "nora_pike",
+  "name": "Clara Voss",
+  "role": "psychopath",
+  "look": {
+    "build": "média",
+    "skin": "retinta",
+    "hair": "trança curta",
+    "clothes": "blusa cinza",
+    "accessories": [
+      "talão creme",
+      "óculos de aro branco"
+    ]
+  },
+  "tells": [
+    "guia_sem_destino",
+    "conhece_rubrica",
+    "poca_fixa"
+  ],
+  "alibi": "Os pedestais voltaram da garagem molhados.",
+  "returns": [],
+  "returnOf": "nora_pike",
+  "trigger": {
+    "flag": "liberou_nora_pike"
+  },
+  "outcomeCase": "pike_espera",
+  "returnRug": {
+    "title": "Forro do carro de coleta",
+    "blood": {
+      "layout": "pool",
+      "amount": 0.38,
+      "age": 0.42
+    },
+    "soil": "earth",
+    "link": "O intervalo das rodas coincide com a peça de empréstimo do plantão que procurou Elaine."
+  },
+  "evidence": [
+    {
+      "tell": "poca_fixa",
+      "source": "pike_espera",
+      "observe": "O círculo sob o suporte de coroas acompanha a distância entre as rodas anotada na ficha de Elaine."
+    },
+    {
+      "tell": "guia_sem_destino",
+      "source": "porta_indice_mercer",
+      "observe": "O anúncio mostra a saída assinada por Nora antes da entrada e sem destino registrado."
+    },
+    {
+      "tell": "conhece_rubrica",
+      "source": "nora_pike",
+      "observe": "Ela antecipa a rubrica na segunda linha de um canhoto em branco. Só o talão recolhido pelo motorista tinha essa dobra."
+    }
+  ]
+}

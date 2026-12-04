@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_atirou_ventura",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "O livro de visitas sai do escritório",
+  "body": "A portaria suspendeu o expediente. O contador convocado para a manhã seguinte confirmou que não entrou no elevador de serviço.",
+  "trigger": {
+    "flag": "atirou_ventura"
+  }
+}

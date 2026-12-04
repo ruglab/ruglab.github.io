@@ -1,0 +1,9 @@
+{
+  "id": "ombro_remendado",
+  "collection": "tells",
+  "category": "body",
+  "inspect": "O ombro tem um remendo claro do tamanho de uma ficha dobrada.",
+  "innocentExplanation": "A quina de uma prateleira rasgou o casaco. O tecido da manga reserva tem o mesmo retalho.",
+  "spriteHint": "Quadrado bege no alto da manga.",
+  "minLab": 1
+}

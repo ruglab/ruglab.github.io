@@ -1,0 +1,20 @@
+{
+  "id": "joan_wicker",
+  "collection": "visitors",
+  "client": "joan_wicker",
+  "name": "Joan Wicker",
+  "role": "innocent",
+  "look": {
+    "build": "alta",
+    "skin": "clara",
+    "hair": "grisalho preso",
+    "clothes": "vestido ameixa",
+    "accessories": [
+      "caderno de tecido"
+    ]
+  },
+  "tells": [],
+  "alibi": "A borda do bule e o caderno de amostras confirmam a visita.",
+  "case": "wicker_cha",
+  "returns": []
+}

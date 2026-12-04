@@ -1,0 +1,11 @@
+{
+  "id": "floorline_extract",
+  "collection": "tools",
+  "name": "Floorline Extract",
+  "family": "rodo",
+  "level": 3,
+  "price": 1210,
+  "description": "Rodo com extração de apoio. Sai com guia de borracha dupla.",
+  "effect": "Reduz água livre que volta para a peça.",
+  "risk": "Diminui a velocidade de manobra."
+}

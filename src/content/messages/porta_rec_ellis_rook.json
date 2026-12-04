@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_ellis_rook",
+  "from": "Rook Salvage",
+  "tone": "oficial",
+  "text": "Aqui é da balança. A ficha foi junto no relatório. A câmera da etiqueta não aparece na lista.",
+  "trigger": {
+    "flag": "denunciou_ellis_rook"
+  }
+}

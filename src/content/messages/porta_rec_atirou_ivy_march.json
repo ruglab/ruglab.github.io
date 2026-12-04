@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_atirou_ivy_march",
+  "from": "Portaria da March Court",
+  "text": "Adiaram a vistoria. O síndico guardou a chave da Ivy na gaveta do livro.",
+  "tone": "estranho",
+  "trigger": {
+    "flag": "atirou_ivy_march"
+  }
+}

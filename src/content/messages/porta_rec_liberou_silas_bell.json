@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_liberou_silas_bell",
+  "from": "Secretaria da paróquia",
+  "text": "O rapaz da segunda leitura faltou. Na porta tem um Martin dizendo que veio ver o sino.",
+  "tone": "estranho",
+  "trigger": {
+    "flag": "liberou_silas_bell"
+  }
+}

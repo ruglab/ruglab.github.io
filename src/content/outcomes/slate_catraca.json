@@ -1,0 +1,12 @@
+{
+  "id": "slate_catraca",
+  "collection": "outcomes",
+  "case": "slate_catraca",
+  "client": "benny_slate",
+  "shot_guilty": "A faixa de tracking cobre a porta. Fica as três baixas da parcela no balcão. A família de Gordon recebe a via que faltava. O porteiro do próximo turno entrega a chave e vai para casa.",
+  "shot_innocent": "O áudio corta. A campainha toca de novo com a porta aberta. A polícia leva as três baixas da parcela e lacra o balcão.",
+  "refused": "A via de serviço fica em branco. De manhã, alguém telefona de livro da portaria para perguntar se a ordem ainda vale.",
+  "police": "A porta fica aberta para o agente fotografar as três baixas da parcela. O relatório cita a catraca de carga.",
+  "released": "A guarita abre no horário de sempre. O porteiro da noite deixa o paletó no encosto e some.",
+  "accomplice": "A encomenda sai limpa. O cliente paga por fora. No bloco de carbono, a segunda via prende as três baixas da parcela ao nome da oficina."
+}

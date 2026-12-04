@@ -1,0 +1,9 @@
+{
+  "id": "ordem_plantao",
+  "collection": "tells",
+  "category": "document",
+  "inspect": "O horário impresso no talão difere do apontamento do plantão.",
+  "innocentExplanation": "O relógio da recepção adiantava. A concessionária guardou a hora da pane de luz.",
+  "spriteHint": "Duas horas ampliadas lado a lado.",
+  "minLab": 1
+}

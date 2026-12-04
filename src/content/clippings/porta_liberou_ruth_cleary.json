@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_liberou_ruth_cleary",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Contabilidade arquiva folha fora do livro",
+  "body": "Duas vias de manutenção foram guardadas em pastas diferentes. A gerência fala em erro de formulário.",
+  "trigger": {
+    "flag": "liberou_ruth_cleary"
+  }
+}

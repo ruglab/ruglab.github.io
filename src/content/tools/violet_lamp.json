@@ -1,0 +1,11 @@
+{
+  "id": "violet_lamp",
+  "collection": "tools",
+  "name": "Violet Lamp",
+  "family": "investigacao",
+  "level": 0,
+  "price": 0,
+  "description": "Lanterna UV de mão. Marca da oficina no verso.",
+  "effect": "Destaca vestígios comparáveis no tapete.",
+  "risk": "Leitura espacial sem identificação de origem."
+}

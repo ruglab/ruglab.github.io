@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_nora_pike",
+  "from": "Pike Funeral Home",
+  "tone": "oficial",
+  "text": "Recepção da Pike. Se achar outro talão com o furo na margem, anota qual foi o motorista.",
+  "trigger": {
+    "flag": "denunciou_nora_pike"
+  }
+}

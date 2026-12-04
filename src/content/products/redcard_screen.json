@@ -1,0 +1,10 @@
+{
+  "id": "redcard_screen",
+  "collection": "products",
+  "name": "Redcard Screen",
+  "level": 1,
+  "price": 48,
+  "description": "REDCARD. Uma cor no teste. Anote o resto na ficha.",
+  "effect": "Sinaliza presença de sangue no teste estilizado.",
+  "risk": "A leitura isolada carece de origem e horário."
+}

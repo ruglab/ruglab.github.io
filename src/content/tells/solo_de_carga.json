@@ -1,0 +1,9 @@
+{
+  "id": "solo_de_carga",
+  "collection": "tells",
+  "category": "rug",
+  "inspect": "A crosta tem grãos de argila clara e fuligem, iguais aos do piso de carga.",
+  "innocentExplanation": "A peça chegou pelo depósito. A ficha de descarga registra o mesmo acesso.",
+  "spriteHint": "Pontos ocres entre placas grafite.",
+  "minLab": 1
+}

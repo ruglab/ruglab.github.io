@@ -1,0 +1,10 @@
+{
+  "id": "clayline_reset",
+  "collection": "products",
+  "name": "Clayline Reset",
+  "level": 2,
+  "price": 69,
+  "description": "CLAYLINE. A passadeira voltou da obra? Peça refil pelo fax.",
+  "effect": "Aumenta o desprendimento de argila da trama.",
+  "risk": "Satura rápido em peças já encharcadas."
+}

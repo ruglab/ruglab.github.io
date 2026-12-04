@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_atirou_benny_slate",
+  "from": "Portaria do prédio",
+  "text": "Separaram o livro do caixa. O porteiro do dia ficou com a chave. Gordon ainda aparece na via amarela.",
+  "tone": "estranho",
+  "trigger": {
+    "flag": "atirou_benny_slate"
+  }
+}

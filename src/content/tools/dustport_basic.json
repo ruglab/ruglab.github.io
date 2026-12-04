@@ -1,0 +1,11 @@
+{
+  "id": "dustport_basic",
+  "collection": "tools",
+  "name": "Dustport Basic",
+  "family": "aspirador",
+  "level": 0,
+  "price": 0,
+  "description": "Bocal curto para o espaço entre o ralo e a bancada.",
+  "effect": "Extração básica de umidade.",
+  "risk": "Mais passadas em pelo alto."
+}

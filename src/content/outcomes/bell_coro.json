@@ -1,0 +1,12 @@
+{
+  "id": "bell_coro",
+  "collection": "outcomes",
+  "case": "bell_coro",
+  "client": "silas_bell",
+  "shot_guilty": "O estampido corta a fita. O jornal publica outra data sobre o patamar do coro. O substituto de Amos recebe a ordem de não subir. O ensaio muda para o térreo.",
+  "shot_innocent": "Um estampido. A via cai da mão de Silas. Horas depois, a polícia recolhe o papel e a fita.",
+  "refused": "A ficha volta pelo vão. A encomenda segue para torre da paróquia. O fecho e a ordem de reparo sai junto com a peça.",
+  "police": "A viatura pede o fecho e a ordem de reparo. Na fita, um agente dita o endereço de torre da paróquia ao rádio.",
+  "released": "O substituto de Amos falta ao ensaio do sábado. Sua assinatura ficou na lista junto à torre.",
+  "accomplice": "O dinheiro vem inteiro e em dinheiro vivo. A próxima ficha chega de torre da paróquia já com o nome da oficina."
+}

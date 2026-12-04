@@ -1,0 +1,11 @@
+{
+  "id": "drawline",
+  "collection": "tools",
+  "name": "Drawline",
+  "family": "aspirador",
+  "level": 1,
+  "price": 680,
+  "description": "Extratora com visor no reservatório.",
+  "effect": "Aumenta a extração no sentido da fibra.",
+  "risk": "O bocal é mais estreito."
+}

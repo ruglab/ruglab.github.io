@@ -1,0 +1,11 @@
+{
+  "id": "dosefax",
+  "collection": "tools",
+  "name": "Dosefax",
+  "family": "produto",
+  "level": 3,
+  "price": 1260,
+  "description": "Dosador de catálogo, corpo fumê e marca de nível.",
+  "effect": "Aplica pulsos mais consistentes na trama.",
+  "risk": "Alto volume favorece resíduo se o enxágue atrasar."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "blueframe_luminol",
+  "collection": "products",
+  "name": "Blueframe Luminol",
+  "level": 0,
+  "price": 42,
+  "description": "BLUEFRAME. Veja a faixa inteira. Guarde junto à lanterna da oficina.",
+  "effect": "Revela vestígios para registro na ficha.",
+  "risk": "A leitura expira. Fotografar toma tempo de prazo."
+}

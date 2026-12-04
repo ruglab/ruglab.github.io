@@ -1,0 +1,11 @@
+{
+  "id": "l0",
+  "collection": "labs",
+  "level": 0,
+  "name": "Garagem do porão",
+  "price": 0,
+  "description": "Piso bruto, lâmpada nua e um balde. Para pegar o primeiro serviço, assine a via do balcão.",
+  "effect": "Concreto; 1 bancada; ralo irregular; lâmpada nua.",
+  "camera": "Contorno do rosto, mãos e manchas grandes. Ficha e hora continuam legíveis.",
+  "risk": "Goteira e falhas na imagem dificultam pistas de cor."
+}

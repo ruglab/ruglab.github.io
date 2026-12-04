@@ -1,0 +1,9 @@
+{
+  "id": "via_checkout",
+  "collection": "tells",
+  "category": "document",
+  "inspect": "A coluna da baixa está vazia. A etiqueta da mala continua grampeada na entrada.",
+  "innocentExplanation": "A caixa fechou antes da retirada. O turno seguinte pode apresentar a autorização.",
+  "spriteHint": "Grampo cinza sobre margem vazia.",
+  "minLab": 0
+}

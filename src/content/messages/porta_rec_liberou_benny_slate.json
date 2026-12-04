@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_liberou_benny_slate",
+  "from": "Portaria do prédio",
+  "text": "Meu colega da guarita não voltou. Aqui apareceu um Bruce querendo pegar a pasta dele.",
+  "tone": "estranho",
+  "trigger": {
+    "flag": "liberou_benny_slate"
+  }
+}

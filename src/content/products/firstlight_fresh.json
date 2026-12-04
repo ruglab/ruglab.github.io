@@ -1,0 +1,10 @@
+{
+  "id": "firstlight_fresh",
+  "collection": "products",
+  "name": "Firstlight Fresh",
+  "level": 1,
+  "price": 58,
+  "description": "FIRSTLIGHT. Giro rápido. Para ordens recém-chegadas.",
+  "effect": "Bônus de simulação contra sangue fresco.",
+  "risk": "Rendimento cai conforme a idade da mancha."
+}

@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_denunciou_ellis_rook",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Ocorrência inclui etiqueta sem câmera",
+  "body": "O agente listou a ficha patrimonial entre os documentos recebidos. O equipamento será conferido no pátio.",
+  "trigger": {
+    "flag": "denunciou_ellis_rook"
+  }
+}

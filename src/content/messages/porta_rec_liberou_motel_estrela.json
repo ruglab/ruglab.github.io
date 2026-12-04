@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_liberou_motel_estrela",
+  "from": "Starlight Motel",
+  "text": "A mala mudou de armário. Se vier papel de retirada, manda falar com o caixa.",
+  "tone": "estranho",
+  "trigger": {
+    "flag": "liberou_motel_estrela"
+  }
+}

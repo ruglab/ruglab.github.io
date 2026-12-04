@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_liberou_ventura",
+  "from": "Portaria do escritório",
+  "text": "O contador faltou. Um tal de Hugh passou cedo com uma ficha nova. Se vir o nome, olha o número bordado.",
+  "tone": "estranho",
+  "trigger": {
+    "flag": "liberou_ventura"
+  }
+}

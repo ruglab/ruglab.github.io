@@ -1,0 +1,12 @@
+{
+  "id": "rook_balanca",
+  "collection": "outcomes",
+  "case": "rook_balanca",
+  "client": "ellis_rook",
+  "shot_guilty": "A fita corta no estampido. Fica a ficha patrimonial no balcão. A seguradora buscaria a etiqueta. A câmera continua sem número na foto de vistoria.",
+  "shot_innocent": "O áudio corta. A campainha toca de novo com a porta aberta. A polícia leva a ficha patrimonial e lacra o balcão.",
+  "refused": "A via de serviço fica em branco. De manhã, alguém telefona de pátio de sucata para perguntar se a ordem ainda vale.",
+  "police": "A porta fica aberta para o agente fotografar a ficha patrimonial. O relatório cita a cabine de balança.",
+  "released": "Ellis fecha a cabine e entrega a ficha ao segurador. O cabeçalho traz a hora da próxima pane.",
+  "accomplice": "A entrega é paga. A ficha patrimonial fica com o cliente. No livro da oficina consta uma encomenda concluída."
+}

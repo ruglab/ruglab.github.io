@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_denunciou_irma_celeste",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Delegacia pede via do comunicado paroquial",
+  "body": "O plantão registrou um chamado e solicitou o livro de horários que acompanhou a passadeira.",
+  "trigger": {
+    "flag": "denunciou_irma_celeste"
+  }
+}

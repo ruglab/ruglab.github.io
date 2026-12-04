@@ -1,0 +1,12 @@
+{
+  "id": "cleary_recepcao",
+  "collection": "outcomes",
+  "case": "cleary_recepcao",
+  "client": "ruth_cleary",
+  "shot_guilty": "A fita corta no estampido. Fica o canhoto da chave no balcão. O chaveiro iria para a garagem. O canhoto fica do lado de fora do caixa.",
+  "shot_innocent": "A fita perde um quadro. O canhoto da chave fica na soleira. A polícia fecha a oficina para preservar a gravação.",
+  "refused": "Você cancela a ordem. Pela câmera, a pessoa espera o portão fechar e sai levando o canhoto da chave.",
+  "police": "O agente anota o prego vazio e recolhe o canhoto da chave. A segunda viatura passa sem parar.",
+  "released": "Ruth leva as vias para os fundos. No dia seguinte a parede da recepção tem só a sombra.",
+  "accomplice": "A entrega é paga. O canhoto da chave fica com o cliente. No livro da oficina consta uma encomenda concluída."
+}

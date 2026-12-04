@@ -1,0 +1,9 @@
+{
+  "id": "ficha_desligada",
+  "collection": "tells",
+  "category": "document",
+  "inspect": "O ramal anotado na ficha está riscado no quadro de linhas ativas.",
+  "innocentExplanation": "O aparelho mudou de cômodo. A ordem do técnico conserva o número da ligação anterior.",
+  "spriteHint": "Risco cinza grosso em uma lista de ramais.",
+  "minLab": 2
+}

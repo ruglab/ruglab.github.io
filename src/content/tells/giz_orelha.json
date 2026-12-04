@@ -1,0 +1,9 @@
+{
+  "id": "giz_orelha",
+  "collection": "tells",
+  "category": "body",
+  "inspect": "A haste dos óculos tem um traço de giz atrás da orelha.",
+  "innocentExplanation": "Os óculos ficaram na bancada de marcação. O estojo também tem pó de giz.",
+  "spriteHint": "Um ponto branco na haste.",
+  "minLab": 4
+}

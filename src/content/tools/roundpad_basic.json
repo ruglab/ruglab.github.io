@@ -1,0 +1,11 @@
+{
+  "id": "roundpad_basic",
+  "collection": "tools",
+  "name": "Roundpad Basic",
+  "family": "rotativa",
+  "level": 0,
+  "price": 0,
+  "description": "Cabeçote de entrada. Vai com o primeiro jogo de discos.",
+  "effect": "Inicia a formação de espuma e o agito local.",
+  "risk": "O agito forte fica concentrado no centro."
+}

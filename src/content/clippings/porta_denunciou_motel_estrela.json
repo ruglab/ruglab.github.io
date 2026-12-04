@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_denunciou_motel_estrela",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Plantão confere o livro de quartos do Starlight",
+  "body": "A apuração iniciou pelo horário de entrada. A coluna de saída do sete ainda está vazia.",
+  "trigger": {
+    "flag": "denunciou_motel_estrela"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "faye_nettle",
+  "collection": "visitors",
+  "client": "faye_nettle",
+  "name": "Faye Nettle",
+  "role": "innocent",
+  "look": {
+    "build": "média",
+    "skin": "castanha",
+    "hair": "castanho preso",
+    "clothes": "blusa verde",
+    "accessories": [
+      "carta dobrada"
+    ]
+  },
+  "tells": [],
+  "alibi": "A folha de reserva do salão registra o café e o ensaio.",
+  "returns": [],
+  "queue": "passage"
+}

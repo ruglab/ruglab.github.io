@@ -1,0 +1,8 @@
+{
+  "collection": "clients",
+  "id": "iris_tiller",
+  "name": "Iris Tiller",
+  "kind": "day",
+  "bio": "O livro de correspondência registra o carrinho na entrada.",
+  "voice": "Fala do serviço em termos práticos e pede recibo."
+}

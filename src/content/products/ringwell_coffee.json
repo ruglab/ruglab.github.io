@@ -1,0 +1,10 @@
+{
+  "id": "ringwell_coffee",
+  "collection": "products",
+  "name": "Ringwell Coffee",
+  "level": 0,
+  "price": 36,
+  "description": "RINGWELL. Especial para mesa de reunião e café de repartição.",
+  "effect": "Reduz a mancha superficial de café e chá.",
+  "risk": "Pouco ganho em sujeira mineral."
+}

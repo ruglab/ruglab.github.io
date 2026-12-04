@@ -1,0 +1,9 @@
+{
+  "id": "poca_fixa",
+  "collection": "tells",
+  "category": "rug",
+  "inspect": "A luz desenha uma poça sob a borda. O centro segue escuro.",
+  "innocentExplanation": "Um ferimento no local explica a poça. A ficha de atendimento registra o mesmo ponto.",
+  "spriteHint": "Disco irregular de três tons.",
+  "minLab": 0
+}

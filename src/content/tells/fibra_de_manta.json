@@ -1,0 +1,9 @@
+{
+  "id": "fibra_de_manta",
+  "collection": "tells",
+  "category": "rug",
+  "inspect": "Tem um fio grosso preso na trama. A cor aparece dos dois lados.",
+  "innocentExplanation": "A manta do frete pegou na franja. O transportador guardou a manta com o mesmo fio.",
+  "spriteHint": "Fio claro cruzando dois pontos escuros.",
+  "minLab": 3
+}

@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_liberou_ellis_rook",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Monitor volta à cabine coberto por lona",
+  "body": "A Rook Salvage guardou o aparelho após remarcar a vistoria. A etiqueta patrimonial saiu em envelope de papel.",
+  "trigger": {
+    "flag": "liberou_ellis_rook"
+  }
+}

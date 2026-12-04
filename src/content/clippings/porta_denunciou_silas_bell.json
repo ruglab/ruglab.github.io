@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_denunciou_silas_bell",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Perícia solicita cópia da planta da torre",
+  "body": "A administração pediu acesso ao livro do aterro e ao horário do toque. O ensaio continua transferido para a sala baixa.",
+  "trigger": {
+    "flag": "denunciou_silas_bell"
+  }
+}

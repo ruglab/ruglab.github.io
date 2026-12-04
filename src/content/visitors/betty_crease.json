@@ -1,0 +1,20 @@
+{
+  "id": "betty_crease",
+  "collection": "visitors",
+  "client": "betty_crease",
+  "name": "Betty Crease",
+  "role": "innocent",
+  "look": {
+    "build": "baixa",
+    "skin": "retinta",
+    "hair": "cachos presos",
+    "clothes": "cardigã verde",
+    "accessories": [
+      "engradado baixo"
+    ]
+  },
+  "tells": [],
+  "alibi": "As bandejas e o relatório da irrigação explicam a terra.",
+  "returns": [],
+  "queue": "passage"
+}

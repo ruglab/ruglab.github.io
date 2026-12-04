@@ -1,0 +1,10 @@
+{
+  "collection": "messages",
+  "id": "porta_rec_ivy_march",
+  "from": "Portaria da March Court",
+  "tone": "oficial",
+  "text": "Portaria. Levaram a cópia da ficha. O livro ainda tá aberto na página do andar de fundos.",
+  "trigger": {
+    "flag": "denunciou_ivy_march"
+  }
+}

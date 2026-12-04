@@ -1,0 +1,20 @@
+{
+  "id": "iris_tiller",
+  "collection": "visitors",
+  "client": "iris_tiller",
+  "name": "Iris Tiller",
+  "role": "innocent",
+  "look": {
+    "build": "baixa",
+    "skin": "oliva",
+    "hair": "ruivo preso",
+    "clothes": "colete ocre",
+    "accessories": [
+      "maço de envelopes"
+    ]
+  },
+  "tells": [],
+  "alibi": "O livro de correspondência registra o carrinho na entrada.",
+  "returns": [],
+  "queue": "passage"
+}

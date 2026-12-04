@@ -1,0 +1,10 @@
+{
+  "id": "stillwash_neutral",
+  "collection": "products",
+  "name": "Stillwash Neutral",
+  "level": 0,
+  "price": 28,
+  "description": "STILLWASH. O primeiro da prateleira. Pra peça de todo dia.",
+  "effect": "Solta sujeira comum com perfil equilibrado.",
+  "risk": "Ganho baixo contra manchas aderidas."
+}

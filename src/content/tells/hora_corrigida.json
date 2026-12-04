@@ -1,0 +1,9 @@
+{
+  "id": "hora_corrigida",
+  "collection": "tells",
+  "category": "behavior",
+  "inspect": "Ele corrige a hora que eu falei antes de olhar o relógio.",
+  "innocentExplanation": "Tinha acabado de bater o cartão. A via de ponto mostra a hora.",
+  "spriteHint": "Rosto vira um pixel na direção do relógio.",
+  "minLab": 0
+}

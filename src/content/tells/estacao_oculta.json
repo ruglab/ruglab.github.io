@@ -1,0 +1,9 @@
+{
+  "id": "estacao_oculta",
+  "collection": "tells",
+  "category": "behavior",
+  "inspect": "Ele pede que eu pule a linha que identifica o local da retirada.",
+  "innocentExplanation": "O campo repetia a rua da ficha. A via original ainda permite comparar os endereços.",
+  "spriteHint": "Indicador cobre uma linha do papel.",
+  "minLab": 0
+}

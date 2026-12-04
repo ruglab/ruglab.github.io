@@ -1,0 +1,11 @@
+{
+  "id": "garden_line",
+  "collection": "tools",
+  "name": "Garden Line",
+  "family": "pressao",
+  "level": 0,
+  "price": 0,
+  "description": "Mangueira básica. Faixa larga, pressão baixa.",
+  "effect": "Pressão moderada e abundância de água.",
+  "risk": "Leva tempo nas crostas."
+}

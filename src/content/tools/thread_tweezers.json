@@ -1,0 +1,11 @@
+{
+  "id": "thread_tweezers",
+  "collection": "tools",
+  "name": "Thread Tweezers",
+  "family": "investigacao",
+  "level": 1,
+  "price": 170,
+  "description": "Pinça de ponta fina no estojo de amostras.",
+  "effect": "Retém fios soltos para comparação.",
+  "risk": "O jogador precisa marcar o local da coleta."
+}

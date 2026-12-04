@@ -1,0 +1,9 @@
+{
+  "id": "halo_lavado",
+  "collection": "tells",
+  "category": "rug",
+  "inspect": "A faixa clara atravessa o tapete, mas a luz pega junto à costura.",
+  "innocentExplanation": "Alguém tentou limpar a bebida no próprio local. A ficha da lavanderia registra um atendimento parcial.",
+  "spriteHint": "Faixa apagada com linha ciano na costura.",
+  "minLab": 0
+}

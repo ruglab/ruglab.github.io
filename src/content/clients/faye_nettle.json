@@ -1,0 +1,8 @@
+{
+  "collection": "clients",
+  "id": "faye_nettle",
+  "name": "Faye Nettle",
+  "kind": "day",
+  "bio": "A folha de reserva do salão registra o café e o ensaio.",
+  "voice": "Fala do serviço em termos práticos e pede recibo."
+}

@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_liberou_ivy_march",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Apartamento vazio recebe fechadura nova",
+  "body": "A zeladoria assinou a troca e manteve o ramal desligado. Uma ficha de vistoria voltou à portaria sem assinatura.",
+  "trigger": {
+    "flag": "liberou_ivy_march"
+  }
+}

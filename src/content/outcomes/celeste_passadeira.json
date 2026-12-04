@@ -1,0 +1,12 @@
+{
+  "id": "celeste_passadeira",
+  "collection": "outcomes",
+  "case": "celeste_passadeira",
+  "client": "irma_celeste",
+  "shot_guilty": "A fita corta no estampido. Fica o santinho preso à via no balcão. A fita da torre seria recolhida. O livro de missa fica sobre o banco vazio.",
+  "shot_innocent": "A fita perde um quadro. O santinho preso à via fica na soleira. A polícia fecha a oficina para preservar a gravação.",
+  "refused": "Você cancela a ordem. Pela câmera, a pessoa espera o portão fechar e sai levando o santinho preso à via.",
+  "police": "O agente anota o acesso à torre e recolhe o santinho preso à via. A segunda viatura passa sem parar.",
+  "released": "Celeste leva a passadeira. Na missa seguinte, pede notícia de Amos como se ainda esperasse a volta.",
+  "accomplice": "A entrega é paga. O santinho preso à via fica com o cliente. No livro da oficina consta uma encomenda concluída."
+}

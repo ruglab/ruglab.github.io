@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_indice_amos",
+  "date": "11/09/1997",
+  "paper": "Northbank Ledger",
+  "headline": "Técnico devolve planta e laudo da botoeira",
+  "body": "O laudo registra a botoeira acionada antes do ensaio e um fecho com risco em V no vídeo da inspeção. A sirene da rua toca antes do sino. A planta põe o comando ao alcance do último técnico no patamar.",
+  "trigger": {
+    "day": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "flashledger",
+  "collection": "tools",
+  "name": "Flashledger",
+  "family": "investigacao",
+  "level": 2,
+  "price": 330,
+  "description": "Câmera instantânea de revelação rápida, com cartão de notas.",
+  "effect": "Registra a localização de vestígios na ficha.",
+  "risk": "O filme é limitado por turno."
+}

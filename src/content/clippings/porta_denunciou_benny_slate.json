@@ -1,0 +1,11 @@
+{
+  "collection": "clippings",
+  "id": "porta_denunciou_benny_slate",
+  "date": "22/09/1997",
+  "paper": "Northbank Evening Post",
+  "headline": "Plantonistas recolhem guias de carga",
+  "body": "O elevador foi isolado durante a entrega de três baixas. A identificação da caixa faz parte da ocorrência.",
+  "trigger": {
+    "flag": "denunciou_benny_slate"
+  }
+}

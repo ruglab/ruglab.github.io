@@ -1,0 +1,11 @@
+{
+  "id": "straightedge",
+  "collection": "tools",
+  "name": "Straightedge",
+  "family": "rodo",
+  "level": 1,
+  "price": 330,
+  "description": "Lâmina larga, para uma passada sem emenda.",
+  "effect": "Aumenta alcance de escoamento.",
+  "risk": "Exige mais espaço na borda."
+}

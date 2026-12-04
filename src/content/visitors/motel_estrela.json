@@ -1,0 +1,22 @@
+{
+  "id": "motel_estrela",
+  "collection": "visitors",
+  "client": "motel_estrela",
+  "name": "Darcy Webb",
+  "role": "accomplice",
+  "look": {
+    "build": "baixo",
+    "skin": "parda clara",
+    "hair": "preto ondulado",
+    "clothes": "paletó rosa escuro",
+    "accessories": [
+      "chave sete"
+    ]
+  },
+  "tells": [
+    "via_checkout"
+  ],
+  "alibi": "Darcy registrou uma saída sem ver o hóspede sair. A cópia do livro ficou com Ruth.",
+  "case": "motel_quarto7",
+  "returns": []
+}

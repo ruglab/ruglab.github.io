@@ -1,0 +1,20 @@
+{
+  "id": "della_finch",
+  "collection": "visitors",
+  "client": "della_finch",
+  "name": "Della Finch",
+  "role": "innocent",
+  "look": {
+    "build": "média",
+    "skin": "oliva",
+    "hair": "preto curto",
+    "clothes": "jaqueta lilás",
+    "accessories": [
+      "bobina de papel"
+    ]
+  },
+  "tells": [],
+  "alibi": "A foto da fachada mostra a peça na calçada após a faxina.",
+  "returns": [],
+  "queue": "passage"
+}

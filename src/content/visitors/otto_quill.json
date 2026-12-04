@@ -1,0 +1,20 @@
+{
+  "id": "otto_quill",
+  "collection": "visitors",
+  "client": "otto_quill",
+  "name": "Otto Quill",
+  "role": "innocent",
+  "look": {
+    "build": "baixo",
+    "skin": "castanha",
+    "hair": "castanho ondulado",
+    "clothes": "camisa ocre",
+    "accessories": [
+      "espelho pequeno"
+    ]
+  },
+  "tells": [],
+  "alibi": "A folha de ponto tem três assinaturas e o barro bate com a calçada em obra.",
+  "case": "quill_vitrine",
+  "returns": []
+}

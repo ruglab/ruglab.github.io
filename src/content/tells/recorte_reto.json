@@ -1,0 +1,9 @@
+{
+  "id": "recorte_reto",
+  "collection": "tells",
+  "category": "rug",
+  "inspect": "O rasgo acaba numa linha lisa que atravessa a trama.",
+  "innocentExplanation": "O estofador tirou uma amostra para casar o desenho. A ordem de corte traz o molde.",
+  "spriteHint": "Retângulo ausente com três lados retos.",
+  "minLab": 2
+}
