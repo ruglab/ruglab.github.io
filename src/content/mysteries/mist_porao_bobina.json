@@ -2,7 +2,7 @@
   "collection": "mysteries",
   "id": "mist_porao_bobina",
   "title": "A bobina do porão",
-  "summary": "O rolo da CAM 04 continuou recebendo imagens depois que Ellis perdeu a câmera. A voz do tio aponta para o volume que se mexe atrás da porta de ferro.",
+  "summary": "A fita da CAM 04 continuou gravando depois que Ellis perdeu a câmera. Numa gravação, a voz do tio manda olhar o volume enrolado que se mexe atrás da porta de ferro.",
   "steps": [
     "ventura_escritorio",
     "tape_tio_porao_01",
@@ -12,5 +12,5 @@
     "rook_portao",
     "vhs_portao"
   ],
-  "ending": "O volume enrolado guarda o gravador de segurança. Na fita que ainda corre dentro dele, o balcão da oficina aparece filmado de dentro de sua própria gaveta."
+  "ending": "Dentro do volume enrolado está o gravador de segurança, e a fita ainda roda. Na imagem, o balcão da oficina aparece filmado de dentro da própria gaveta."
 }

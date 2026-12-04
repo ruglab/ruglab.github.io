@@ -3,8 +3,8 @@
   "id": "recorte_trena",
   "date": "28/04/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Seguradora pede medidas da cabine da sucata",
-  "body": "Uma etiqueta de câmera foi entregue com a documentação do acidente. Na foto de vistoria, a fita métrica indica uma bancada mais curta que a registrada no vídeo.",
+  "headline": "Seguradora mede a cabine onde Ellis Rook se machucou",
+  "body": "Junto com os papéis do acidente de Ellis Rook, a Rook Salvage entregou à seguradora a etiqueta de uma câmera de vigilância. Na foto da vistoria, a trena mostra uma bancada mais curta do que a que aparece no vídeo de segurança.",
   "trigger": {
     "after": "rook_balanca"
   }

@@ -2,7 +2,7 @@
   "collection": "messages",
   "id": "porta_rec_atirou_ellis_rook",
   "from": "Rook Salvage",
-  "text": "O rapaz da seguradora encontrou a cabine fechada. A etiqueta foi com o livro de carga.",
+  "text": "Aqui é da Rook Salvage. O rapaz da seguradora veio ver o caso do Ellis e encontrou a cabine da balança trancada. A etiqueta da câmera foi embora junto com o livro de carga, que a polícia levou. Ninguém aqui sabe o que responder pro seguro. Se o senhor souber, liga pra gente.",
   "tone": "estranho",
   "trigger": {
     "flag": "atirou_ellis_rook"

@@ -3,8 +3,8 @@
   "id": "porta_atirou_benny_slate",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Carnês chegam ao balcão sem cobrador",
-  "body": "O próximo porteiro escalado devolveu o molho da catraca. Na pasta recolhida, a família de Gordon Nash identificou uma via de parcela.",
+  "headline": "Morre Benny Slate, o cobrador do bairro, e carnês ficam sem dono",
+  "body": "Benny Slate, que emprestava dinheiro a comerciantes da avenida, inclusive à oficina de tapetes, morreu na madrugada. O porteiro que seria o próximo cobrado chegou cedo ao prédio e devolveu as chaves da catraca, aliviado. Numa pasta de Benny, a família de Gordon Nash reconheceu o recibo de uma parcela paga por Gordon antes de ele sumir.",
   "trigger": {
     "flag": "atirou_benny_slate"
   }

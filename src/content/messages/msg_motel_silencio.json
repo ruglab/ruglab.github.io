@@ -3,7 +3,7 @@
   "id": "msg_motel_silencio",
   "from": "desconhecido",
   "tone": "ameaça",
-  "text": "(estática) ...quarto sete... (respiração) ...você limpou errado.",
+  "text": "(chiado) ...Alô? É da oficina? ...Quarto sete. (uma respiração longa, bem perto do bocal) ...Você limpou errado. Limpou o lado que não era pra limpar. (a linha cai)",
   "trigger": {
     "after": "motel_quarto7"
   }

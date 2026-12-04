@@ -3,7 +3,7 @@
   "id": "rec_bell_coro",
   "from": "Silas Bell",
   "tone": "oficial",
-  "text": "Mudou o ensaio. Sem sino. Eu falei que a corda arrebentou. Se te perguntarem, ouviu de mim, no telefone.",
+  "text": "Aqui é o Silas, da paróquia. O ensaio do coro mudou pro térreo, depois da primeira missa. Sem sino. Eu disse pra todo mundo que a corda arrebentou. Se perguntarem, o senhor ouviu isso de mim, por telefone. Só isso.",
   "trigger": {
     "after": "bell_coro"
   }

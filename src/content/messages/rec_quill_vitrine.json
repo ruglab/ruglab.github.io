@@ -3,7 +3,7 @@
   "id": "rec_quill_vitrine",
   "from": "Otto Quill",
   "tone": "normal",
-  "text": "Confere se escrevi ABERTO certo. Tô vendo do lado de dentro, e já virei o espelhinho tanto que perdi a referência.",
+  "text": "Aqui é o Otto, o pintor. Confere pra mim se escrevi ABERTO direito na vitrine? Tô olhando de dentro da loja, e já virei o espelhinho tantas vezes que perdi a referência. O acabamento ficou lindo, isso eu garanto.",
   "trigger": {
     "after": "quill_vitrine"
   }

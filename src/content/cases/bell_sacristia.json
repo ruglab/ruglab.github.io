@@ -3,8 +3,8 @@
   "id": "bell_sacristia",
   "client": "silas_bell",
   "title": "Vinho na sacristia",
-  "claim": "Esse jarro veio rachado da quermesse. O que sobrou vazou debaixo do armário. Antes da primeira missa, se der.",
-  "truth": "Silas abriu a antiga saleta do sino em 1997. A peça guardava sangue seco da queda de Amos. O livro paroquial indicava que a saleta fora aterrada em 1984.",
+  "claim": "O jarro de vinho já veio rachado da quermesse. O que sobrou vazou debaixo do armário da sacristia. Se der, quero de volta antes da primeira missa.",
+  "truth": "Em 1997, Silas abriu a antiga saleta do sino. O tapete estava lá dentro, com o sangue seco da queda de Amos. Pelo livro paroquial, essa saleta tinha sido aterrada em 1984.",
   "night": true,
   "minLevel": 5,
   "weight": 0.85,
@@ -27,9 +27,9 @@
     "vhs_pagina"
   ],
   "verdicts": {
-    "clean": "Silas paga e deixa uma chave que abre o armário do livro paroquial.",
-    "traces": "Ele separa metade do dinheiro e troca de bolso a chave diante da lanterna.",
-    "visible": "Silas volta com a peça sem pagar e manda descer o sino da escala de domingo."
+    "clean": "Silas paga e deixa no balcão uma chave pequena. É a do armário onde fica o livro paroquial.",
+    "traces": "Silas separa metade do dinheiro. Quando vê a lanterna, passa a chave de um bolso pro outro.",
+    "visible": "Silas leva o tapete sem pagar. No domingo, o sino não toca: ele o tirou da escala."
   },
   "deadline": 370,
   "blood": {

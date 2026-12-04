@@ -3,8 +3,8 @@
   "id": "recorte_aterro",
   "date": "27/06/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Levantamento aponta saleta sob torre do sino",
-  "body": "O livro de obras dá a saleta como aterrada em 1984. No desenho entregue nesta semana, uma porta aparece atrás do armário da sacristia no mesmo ponto.",
+  "headline": "Planta nova mostra porta numa saleta da paróquia que foi aterrada",
+  "body": "Segundo o livro de obras da paróquia, a saleta sob a torre do sino foi enchida de terra em 1984. Mas a planta entregue nesta semana mostra uma porta nesse mesmo ponto, atrás do armário da sacristia. Na época, uma oficina de tapetes da avenida levou embora o material da obra.",
   "trigger": {
     "after": "bell_sacristia"
   }

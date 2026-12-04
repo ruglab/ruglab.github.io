@@ -3,8 +3,8 @@
   "id": "porta_atirou_ruth_cleary",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Caixa do motel fecha depois do plantão",
-  "body": "Ruth Cleary morreu. As vias deixadas na contabilidade ficaram lacradas para conferência.",
+  "headline": "Morre Ruth Cleary, caixa do Starlight Motel",
+  "body": "Ruth Cleary, que fechava o caixa do Starlight Motel havia anos, morreu na madrugada. A polícia lacrou as cópias de recibo que ela deixou na contabilidade até alguém conferir as contas. Colegas contam que, dias antes, ela tinha levado um tapete do motel para lavar na oficina da avenida.",
   "trigger": {
     "flag": "atirou_ruth_cleary"
   }

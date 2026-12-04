@@ -2,8 +2,8 @@
   "id": "pedido_cinza",
   "collection": "tells",
   "category": "behavior",
-  "inspect": "Ela pede a via cinza. A ficha no balcão tem só a amarela.",
-  "innocentExplanation": "No trabalho dela a via de arquivo é cinza. O bloco antigo continua na bolsa.",
-  "spriteHint": "Dois quadros de dedo apontando a margem.",
+  "inspect": "Ela pede a cópia cinza do recibo. Mas a ficha no balcão só tem a cópia amarela.",
+  "innocentExplanation": "No motel, a cópia de arquivo é cinza. O bloco antigo ainda está na bolsa dela.",
+  "spriteHint": "Dedo apontando a margem de um recibo amarelo.",
   "minLab": 0
 }

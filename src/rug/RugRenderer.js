@@ -118,7 +118,10 @@ export class RugRenderer {
     if (shaded) {
       // GPU path: water, foam, wet darkening and pile lie are drawn by the shader. The textile
       // texture (pattern + crust) is recomposed and uploaded only when the crust changed.
-      const crustChanged = this.dirtSurface.refresh();
+      // Lite tiers recompose the crust texture every other redraw (the fluid shader still runs each time).
+      const tier = this.scene.perf?.tier || 0;
+      const crustDue = !tier || (this.crustTick = (this.crustTick || 0) + 1) % 2 === 0 || this.baseStale;
+      const crustChanged = crustDue && this.dirtSurface.refresh();
       if (crustChanged || this.baseStale) {
         ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
         ctx.drawImage(this.base, 0, 0);

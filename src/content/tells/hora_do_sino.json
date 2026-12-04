@@ -2,8 +2,8 @@
   "id": "hora_do_sino",
   "collection": "tells",
   "category": "behavior",
-  "inspect": "Ele diz que o sino tocou depois do ensaio. A sirene da rua marca a ordem inversa.",
-  "innocentExplanation": "Ele ouviu a gravação do ensaio em casa. A ordem do toca-fitas mostra a reprodução.",
+  "inspect": "Ele jura que o sino tocou depois do ensaio. Mas, na gravação da rua, a sirene toca antes do sino.",
+  "innocentExplanation": "Ele pode ter ouvido em casa a fita do ensaio, fora de ordem. O contador do toca-fitas mostraria isso.",
   "spriteHint": "Olhos voltados para a janela da torre.",
   "minLab": 0
 }

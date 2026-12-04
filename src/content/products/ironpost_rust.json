@@ -4,7 +4,7 @@
   "name": "Ironpost Rust",
   "level": 2,
   "price": 73,
-  "description": "IRONPOST. A borda do móvel fica do lado de fora da garantia.",
-  "effect": "Trata manchas minerais e ferrugem simulada.",
-  "risk": "Deixa um halo temporário na leitura visual."
+  "description": "IRONPOST. O pé do móvel enferrujou seu tapete? Resolvido.",
+  "effect": "Tira manchas de ferrugem e de minério.",
+  "risk": "Deixa uma auréola clara por um tempo."
 }

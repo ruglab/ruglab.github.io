@@ -2,7 +2,7 @@
   "collection": "messages",
   "id": "porta_rec_liberou_silas_bell",
   "from": "Secretaria da paróquia",
-  "text": "O rapaz da segunda leitura faltou. Na porta tem um Martin dizendo que veio ver o sino.",
+  "text": "Paz e bem, secretaria da paróquia. O rapaz da segunda leitura faltou à missa sem avisar. E tem um homem na porta da igreja dizendo que se chama Martin e que veio ver o sino. Não sei se deixo ele subir.",
   "tone": "estranho",
   "trigger": {
     "flag": "liberou_silas_bell"

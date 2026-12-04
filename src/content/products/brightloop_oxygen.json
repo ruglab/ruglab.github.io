@@ -4,7 +4,7 @@
   "name": "Brightloop Oxygen",
   "level": 2,
   "price": 80,
-  "description": "BRIGHTLOOP. Caixa econômica. Mancha antiga pede segunda via.",
-  "effect": "Aumenta a remoção de manchas orgânicas no simulador.",
-  "risk": "Excesso reduz a definição temporária da cor."
+  "description": "BRIGHTLOOP. Oxigênio ativo em caixa econômica. Mancha velha? Passe duas vezes.",
+  "effect": "Remove melhor as manchas orgânicas.",
+  "risk": "Em excesso, desbota a cor por um tempo."
 }

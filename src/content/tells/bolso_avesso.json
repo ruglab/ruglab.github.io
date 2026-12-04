@@ -2,8 +2,8 @@
   "id": "bolso_avesso",
   "collection": "tells",
   "category": "body",
-  "inspect": "A ponta do forro saiu do bolso. Dá para ler uma inicial no tecido.",
-  "innocentExplanation": "A lavanderia usa iniciais na parte solta do forro. A mesma marca consta no vale.",
-  "spriteHint": "Triângulo laranja com uma inicial escura.",
+  "inspect": "O forro do bolso ficou para fora. Tem uma inicial bordada nele, e ela não bate com o nome que ele deu.",
+  "innocentExplanation": "Lavanderia borda iniciais no forro para não trocar as roupas. O tíquete da lavanderia teria a mesma letra.",
+  "spriteHint": "Ponta de forro laranja saindo do bolso, com uma letra escura.",
   "minLab": 3
 }

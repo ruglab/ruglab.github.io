@@ -2,8 +2,8 @@
   "id": "fita_punho",
   "collection": "tells",
   "category": "body",
-  "inspect": "Uma fita de manutenção numerada segura o fecho do punho.",
-  "innocentExplanation": "O porteiro cedeu a fita para prender o fecho. Outra tira ficou no livro de ferramentas.",
-  "spriteHint": "Retângulo amarelo com um traço escuro.",
+  "inspect": "Um pedaço de fita amarela numerada prende o botão do punho. É fita de manutenção de prédio.",
+  "innocentExplanation": "O porteiro emprestou a fita para segurar o botão. O resto do rolo está anotado no livro de ferramentas.",
+  "spriteHint": "Retângulo amarelo com um traço escuro, no punho.",
   "minLab": 2
 }

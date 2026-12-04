@@ -18,7 +18,7 @@
     "estacao_oculta",
     "conta_dobro"
   ],
-  "alibi": "O sangue da mão em slate_escritorio é de Benny. A via de carga liga a retirada forçada de Gordon Nash a Benny por assinatura; o porteiro confirma que Benny pediu a supressão do local; a segunda quantia na pasta corresponde ao recibo de Gordon, recolhido naquela noite.",
+  "alibi": "Benny levou Gordon Nash à estação de carga para cobrar à força. A guia tem a assinatura dele, o porteiro confirma que ele mandou apagar o local e o segundo maço bate com o recibo de Gordon. O sangue no tapete é do próprio Benny.",
   "case": "slate_escritorio",
   "returns": [
     "bruce_merrow",
@@ -28,17 +28,17 @@
     {
       "tell": "carbono_selo",
       "source": "porta_indice_nash",
-      "observe": "A guia de retirada da caixa de Gordon Nash tem assinatura de Benny e o selo da estação de carga."
+      "observe": "A guia de retirada da caixa de Gordon Nash tem a assinatura de Benny e o carimbo da estação de carga."
     },
     {
       "tell": "estacao_oculta",
       "source": "benny_slate",
-      "observe": "Na conversa da ficha, Benny pede para omitir a estação de carga antes que alguém leia a guia."
+      "observe": "Enquanto a ficha é preenchida, Benny pede para deixar em branco o local da retirada: a estação de carga."
     },
     {
       "tell": "conta_dobro",
       "source": "slate_escritorio",
-      "observe": "As duas quantias têm vias diferentes. A de Gordon tem hora posterior à sua última entrada na portaria."
+      "observe": "Ele paga com dois maços, cada um com seu recibo. O de Gordon tem hora depois da última vez que Gordon passou pela portaria."
     }
   ]
 }

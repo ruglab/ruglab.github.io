@@ -3,8 +3,8 @@
   "id": "knox_tiragem",
   "client": "lester_knox",
   "title": "Pilha de encalhe",
-  "claim": "Levaram as edições velhas, deixaram a borra do café e aquele pó da veneziana. Tem três meses de recorte nessa pilha.",
-  "truth": "O café derramou entre a banca e o engradado. Pó da veneziana caiu sobre as folhas molhadas.",
+  "claim": "Levaram as edições velhas e deixaram a borra do café e o pó da veneziana. Tinha três meses de recorte nessa pilha, rapaz. Três meses!",
+  "truth": "O café derramou entre a banca e o engradado de jornais. O pó da veneziana caiu sobre as folhas molhadas e grudou no tapete que estava por baixo.",
   "night": false,
   "minLevel": 5,
   "weight": 0.85,
@@ -24,8 +24,8 @@
     "rec_knox_tiragem"
   ],
   "verdicts": {
-    "clean": "Lester descola a edição que usava de forro. O tapete volta para a banca.",
-    "traces": "Ele corta um retângulo de jornal para pôr sobre a auréola mais clara.",
-    "visible": "O engradado volta vazio. Lester usa a própria pilha de jornais para recolher a peça."
+    "clean": "Lester descola o jornal velho que forrava o tapete. A peça volta limpa pra banca.",
+    "traces": "Lester recorta um retângulo de jornal e cobre a auréola mais clara.",
+    "visible": "O engradado volta vazio. Lester embrulha o tapete na própria pilha de jornais e leva."
   }
 }

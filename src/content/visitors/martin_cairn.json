@@ -19,7 +19,7 @@
     "hora_do_sino",
     "planta_torre"
   ],
-  "alibi": "O banco de madeira marcou a passadeira.",
+  "alibi": "O banco de madeira soltou verniz e marcou a passadeira do coro. Tem ensaio cedo.",
   "returns": [],
   "returnOf": "silas_bell",
   "trigger": {
@@ -34,23 +34,23 @@
       "age": 0.77
     },
     "soil": "dust",
-    "link": "A fita de inspeção do fecho em V aparece na capa da planta usada na nova ficha."
+    "link": "A fita de inspeção do botão riscado em V está colada na capa da planta usada na nova ficha."
   },
   "evidence": [
     {
       "tell": "risco_botoeira",
       "source": "porta_indice_amos",
-      "observe": "O fecho no quadro da porta repete o V captado no painel acionado no patamar."
+      "observe": "Na câmera da porta, o botão do punho tem o mesmo risco em V do painel do sino, apertado no patamar."
     },
     {
       "tell": "planta_torre",
       "source": "porta_indice_amos",
-      "observe": "A planta independente do livro insiste em localizar a botoeira junto ao patamar onde Silas estava."
+      "observe": "Uma planta que não vem do livro da paróquia também põe o botão do sino no patamar onde Silas estava."
     },
     {
       "tell": "hora_do_sino",
       "source": "silas_bell",
-      "observe": "Ao cotejar a fala de Silas com o áudio da fita, a sirene da rua antecede o sino."
+      "observe": "Comparando a fala de Silas com o som da fita: a sirene da rua toca antes do sino, e não depois."
     }
   ]
 }

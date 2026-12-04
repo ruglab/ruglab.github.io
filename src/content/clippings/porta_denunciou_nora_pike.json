@@ -3,8 +3,8 @@
   "id": "porta_denunciou_nora_pike",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Motoristas ouvidos na garagem da Pike",
-  "body": "Duas fichas de transferência foram entregues ao plantão. O campo de destino permaneceu sem endereço.",
+  "headline": "Polícia ouve motoristas na garagem da funerária Pike",
+  "body": "Os motoristas da Pike Funeral Home prestaram depoimento na própria garagem. A polícia recebeu duas ordens de transferência assinadas por Nora Pike. Nas duas, a linha do endereço de destino está em branco.",
   "trigger": {
     "flag": "denunciou_nora_pike"
   }

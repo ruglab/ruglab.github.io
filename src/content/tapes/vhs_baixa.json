@@ -7,23 +7,23 @@
   "lines": [
     {
       "t": "00:08",
-      "text": "(O elevador mostra T no visor. A porta abre num piso de ladrilho.)"
+      "text": "(O visor do elevador mostra T, de térreo. A porta abre para um piso de ladrilho xadrez.)"
     },
     {
       "t": "00:26",
-      "text": "TIO: Vance comprou os recibos. A parte que ele quer é a linha da data."
+      "text": "TIO: O Vance comprou o malote com os recibos do Benny. Ele não quer o dinheiro. Quer a linha da data."
     },
     {
       "t": "00:52",
-      "text": "(A caixa passa de mão em mão. O visor continua no T.)"
+      "text": "(Uma caixa de papelão passa de mão em mão dentro do elevador. O visor continua parado no T.)"
     },
     {
       "t": "01:21",
-      "text": "TIO: Se o Benny cobrar a quarta vez, pede pra ele botar o que recebeu em cima da mesa."
+      "text": "TIO: Se o Benny te cobrar uma quarta vez, pede pra ele pôr na mesa tudo o que já recebeu. Tudo."
     },
     {
       "t": "01:46",
-      "text": "(Uma folha cai na catraca. A sombra no piso demora a cair.)"
+      "text": "(Uma folha cai sobre a catraca. A sombra dela só chega ao chão um segundo depois.)"
     }
   ],
   "trigger": {

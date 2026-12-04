@@ -2,7 +2,7 @@
   "collection": "messages",
   "id": "porta_rec_atirou_motel_estrela",
   "from": "Starlight Motel",
-  "text": "A chave do sete ficou no fundo da bandeja. A polícia levou a fita com o Darcy no balcão.",
+  "text": "Starlight Motel, recepção. A chave do sete ficou esquecida no fundo da bandeja do balcão. A polícia levou a fita da câmera da recepção, aquela em que o Darcy aparece no balcão. Se alguém ligar pedindo o sete, a gente não aluga mais. Até.",
   "tone": "estranho",
   "trigger": {
     "flag": "atirou_motel_estrela"

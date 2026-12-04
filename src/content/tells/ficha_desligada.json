@@ -2,8 +2,8 @@
   "id": "ficha_desligada",
   "collection": "tells",
   "category": "document",
-  "inspect": "O ramal anotado na ficha está riscado no quadro de linhas ativas.",
-  "innocentExplanation": "O aparelho mudou de cômodo. A ordem do técnico conserva o número da ligação anterior.",
-  "spriteHint": "Risco cinza grosso em uma lista de ramais.",
+  "inspect": "O telefone anotado na ficha está riscado no quadro de linhas. É o ramal de um apartamento vazio há meses.",
+  "innocentExplanation": "O aparelho pode ter mudado de cômodo. A ordem do técnico ainda guarda o número antigo.",
+  "spriteHint": "Lista de ramais com um número riscado em cinza.",
   "minLab": 2
 }

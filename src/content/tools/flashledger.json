@@ -5,7 +5,7 @@
   "family": "investigacao",
   "level": 2,
   "price": 330,
-  "description": "Câmera instantânea de revelação rápida, com cartão de notas.",
-  "effect": "Registra a localização de vestígios na ficha.",
-  "risk": "O filme é limitado por turno."
+  "description": "FLASHLEDGER. Câmera instantânea: a foto sai na hora, com um cartão para anotar.",
+  "effect": "Fotografa onde está cada vestígio e guarda a foto entre as suas pistas.",
+  "risk": "Poucas fotos por turno. Escolha bem."
 }

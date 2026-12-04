@@ -2,7 +2,7 @@
   "collection": "messages",
   "id": "porta_rec_atirou_irma_celeste",
   "from": "Secretaria da paróquia",
-  "text": "A primeira missa foi suspensa. A folha de horário ainda tem o nome da Celeste no rodapé.",
+  "text": "Paz e bem, aqui é da secretaria da paróquia. A primeira missa de amanhã foi suspensa. A folha de horários pregada na porta ainda tem o nome da Celeste no rodapé, e ninguém teve coragem de tirar. Rezamos pelo senhor também.",
   "tone": "estranho",
   "trigger": {
     "flag": "atirou_irma_celeste"

@@ -3,7 +3,7 @@
   "id": "msg_ventura_obrigado",
   "from": "ventura",
   "tone": "estranho",
-  "text": "Aqui é o Vance. Serviço impecável. Seu tio também era assim, discreto. Vou indicar o senhor para uns amigos. Ah: o porão da oficina ainda tem a fechadura antiga? Pergunto por curiosidade.",
+  "text": "Boa noite. Aqui é o Vance. O tapete voltou impecável, obrigado. Seu tio também era assim: rápido e discreto. Vou indicar o senhor pra uns amigos. Ah, uma curiosidade: o porão da oficina ainda tem aquela fechadura antiga? Não precisa retornar. Eu passo aí.",
   "trigger": {
     "after": "ventura_escritorio"
   }

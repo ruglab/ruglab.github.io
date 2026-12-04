@@ -4,7 +4,7 @@
   "date": "14/03/1997",
   "paper": "Diário da Zona Norte",
   "headline": "Empresário do ramo de importação está desaparecido há quatro dias",
-  "body": "Família de Oscar Pratt, 52, pede informações. Ele foi visto pela última vez saindo de uma reunião num escritório da Rua Voluntários. O sócio, que não quis se identificar, disse à reportagem que \"Oscar sempre foi de sumir\".",
+  "body": "A família de Oscar Pratt, 52 anos, pede informações. Ele foi visto pela última vez saindo de uma reunião num escritório da Rua Voluntários. O sócio, que pediu para não ser identificado, disse à reportagem que \"Oscar sempre foi de sumir\".",
   "trigger": {
     "after": "ventura_escritorio"
   }

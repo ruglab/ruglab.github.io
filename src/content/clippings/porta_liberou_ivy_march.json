@@ -3,8 +3,8 @@
   "id": "porta_liberou_ivy_march",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Apartamento vazio recebe fechadura nova",
-  "body": "A zeladoria assinou a troca e manteve o ramal desligado. Uma ficha de vistoria voltou à portaria sem assinatura.",
+  "headline": "Apartamento vazio da March Court ganha fechadura nova",
+  "body": "A zeladoria da March Court trocou a fechadura do apartamento de fundos, desocupado há meses. O interfone da unidade continua desligado. Mesmo assim, um formulário de vistoria do apartamento apareceu na portaria, preenchido e sem assinatura.",
   "trigger": {
     "flag": "liberou_ivy_march"
   }

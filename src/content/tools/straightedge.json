@@ -5,7 +5,7 @@
   "family": "rodo",
   "level": 1,
   "price": 330,
-  "description": "Lâmina larga, para uma passada sem emenda.",
-  "effect": "Aumenta alcance de escoamento.",
-  "risk": "Exige mais espaço na borda."
+  "description": "STRAIGHTEDGE. Rodo de lâmina larga: uma passada só, sem emenda.",
+  "effect": "Empurra a água por uma faixa mais larga.",
+  "risk": "Precisa de mais espaço na borda."
 }

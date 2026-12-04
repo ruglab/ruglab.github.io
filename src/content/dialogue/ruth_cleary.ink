@@ -1,31 +1,31 @@
 -> recepcao
 
 === recepcao ===
-Eu fico atrás do caixa no primeiro turno. # speaker:ruth_cleary # mood:neutral
-A máquina vazou xarope junto à soleira. # speaker:ruth_cleary # mood:neutral
-A ficha cabe no vão do balcão. # speaker:narrador # mood:neutral
-* [Perguntar sobre a mancha]
-    Da máquina. O xarope foi debaixo da roda. # speaker:ruth_cleary # mood:neutral
+Ruth Cleary, contabilidade do Starlight. Se precisar ligar, eu fico no caixa no primeiro turno. # speaker:ruth_cleary # mood:neutral
+A máquina de refrigerante vazou xarope na soleira. Puxaram o tapete e a rodinha espalhou tudo. # speaker:ruth_cleary # mood:neutral
+Ruth passa a ficha pela fresta, com um lápis amarelo atravessado sobre o endereço. # speaker:narrador # mood:neutral
+* [Perguntar da mancha]
+    Xarope de cola. Sai com água morna e sabão neutro, a lavanderia do motel faz isso toda semana. # speaker:ruth_cleary # mood:neutral
     -> bancada
-* [Pedir documento]
-    Me passa a via cinza. Vocês trocaram o bloco? # speaker:ruth_cleary # mood:neutral
-    A coluna da baixa está vazia. A etiqueta da mala continua grampeada na entrada. # speaker:narrador # mood:neutral # tell:via_checkout
+* [Pedir comprovante]
+    O ch... check-out do hóspede tá lançado, sim. Agora me passa a via cinza do recibo? # speaker:ruth_cleary # mood:neutral
+    Na cópia do livro, a coluna de saída está em branco. A etiqueta da mala segue grampeada na entrada. # speaker:narrador # mood:neutral # tell:via_checkout
     -> bancada
-* [Comentar o recorte]
-    A soleira já está em manutenção. O resto é com Darcy. # speaker:ruth_cleary # mood:neutral
+* [Falar do jornal]
+    A soleira já tá em manutenção. O resto do assunto é com o Darcy. # speaker:ruth_cleary # mood:neutral
     -> bancada
-* [Ficar em silêncio]
-    O lápis fica atravessado no campo do endereço. # speaker:narrador # mood:neutral
+* [Ficar calado]
+    O lápis amarelo fica parado em cima do campo do endereço, sem escrever nada. # speaker:narrador # mood:neutral
     -> bancada
 
 === bancada ===
-A ordem segue aberta para a bancada. # speaker:narrador # mood:neutral
+O tapete vai pra bancada. O xarope gruda nos dedos e puxa fios quando você desenrola. # speaker:narrador # mood:neutral
 -> END
 
 === entrega ===
-A porta volta ao quadro no horário da entrega. # speaker:narrador # mood:neutral
-Eu arquivo a manutenção longe do livro do caixa. O Darcy sabe em que gaveta. # speaker:ruth_cleary # mood:neutral
-Ela pede a via cinza. A ficha no balcão tem só a amarela. # speaker:narrador # mood:neutral # tell:pedido_cinza
-As duas vias ficam lado a lado no balcão. # speaker:narrador # mood:neutral
-O som da campainha some do áudio. # speaker:narrador # mood:neutral
+Às seis, Ruth está no vidro, conferindo o relógio de pulso. # speaker:narrador # mood:neutral
+A manutenção eu arquivo longe do livro do caixa. Se alguém perguntar, o Darcy sabe a gaveta. # speaker:ruth_cleary # mood:neutral
+Ela pede de novo a via cinza. A ficha do balcão só tem a cópia amarela: cinza não existe aqui. # speaker:narrador # mood:neutral # tell:pedido_cinza
+A ficha e o recibo ficam lado a lado. No campo do motivo, ela escreve "lavanderia". # speaker:narrador # mood:neutral
+A campainha toca outra vez. No vídeo, não sai som nenhum. # speaker:narrador # mood:neutral
 -> END

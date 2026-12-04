@@ -98,7 +98,7 @@ export class WorkshopScene extends Phaser.Scene {
       this.floorSimulation?.applyFromRugCoordinates(tool, point, radius, motion, dt, this.simulation);
     };
     this.view = new ViewZoom(this);
-    this.perf = new PerfGovernor();
+    this.perf = new PerfGovernor(this);
     this.applyEquipment();
     this.controller.setTool('hose');
     this.workshopAudio = new WorkshopAudio(this);
@@ -234,6 +234,7 @@ export class WorkshopScene extends Phaser.Scene {
       this.rugShadow.fillStyle(0x0c1713,.035+(.07-layer*.008))
         .fillPoints(outline.map(p=>({x:this.rugBounds.x-spread+p.x*(rugWidth+spread*2)+4,y:this.rugBounds.y-spread+p.y*(rugHeight+spread*2)+5})),true);
     }
+    this.bakeRugShadow(width, height);
     this.rugRenderer.layout(rugX, rugY, rugWidth, rugHeight);
     const rightClearance = width - this.rugBounds.right;
     const drainX = Math.min(width - 38, Math.max(38, this.rugBounds.right + rightClearance * .53));
@@ -244,6 +245,19 @@ export class WorkshopScene extends Phaser.Scene {
     this.drawDrain();
     this.configureFloor(width, height);
     this.view?.clamp();
+  }
+
+  // The soft shadow is 8 stacked polygons (thousands of vertices): bake it once per layout instead of
+  // re-triangulating it every frame (it was the single most expensive object on tablets).
+  bakeRugShadow(width, height) {
+    const key = 'rug-shadow-baked';
+    try {
+      if (this.textures.exists(key)) this.textures.remove(key);
+      this.rugShadow.generateTexture(key, Math.max(1, Math.ceil(width)), Math.max(1, Math.ceil(height)));
+      this.rugShadow.clear();
+      if (!this.rugShadowImage?.scene) this.rugShadowImage = this.add.image(0, 0, key).setOrigin(0).setDepth(this.rugShadow.depth);
+      else this.rugShadowImage.setTexture(key);
+    } catch { /* keep the vector shadow */ }
   }
 
   worldPoint(pointer) { return this.view ? this.view.worldPoint(pointer) : pointer; }
@@ -261,7 +275,7 @@ export class WorkshopScene extends Phaser.Scene {
     this.perf.update(delta);
     const stepped = this.restorationUI.complete ? 0 : this.simulation.update(dt, this.perf.maxSteps, this.perf.rugStep);
     for (const runoffEvent of this.simulation.consumeRunoffEvents()) this.floorSimulation.receiveRugRunoff(runoffEvent, this.simulation);
-    this.floorSimulation.update(dt, this.perf.lite ? 1 : 3); // lite: floor puddles may run in slow motion
+    this.floorSimulation.update(dt, this.perf.floorSteps); // lite tiers: floor puddles may run in slow motion
     this.visuals.update(_time, dt);
     this.luminol.update(dt, _time);
     this.updateDeadline(dt);
@@ -292,7 +306,8 @@ export class WorkshopScene extends Phaser.Scene {
     if (!due && !stepped) this.restorationUI.update(); // self-throttled to 150 ms
     if (due) {
       this.rugRenderer.redraw(this.renderElapsed / 1000);
-      this.floorFluidRenderer.redraw(this.renderElapsed / 1000);
+      this.floorElapsed = (this.floorElapsed || 0) + this.renderElapsed;
+      if (this.perf.floorRedrawDue()) { this.floorFluidRenderer.redraw(this.floorElapsed / 1000); this.floorElapsed = 0; }
       this.renderElapsed = 0;
       if (this.debugHUD.visible) {
         const sum = (f) => f.reduce((a, b) => a + b, 0).toFixed(1);

@@ -3,8 +3,8 @@
   "id": "recorte_soleira",
   "date": "07/04/1997",
   "paper": "Northbank Ledger",
-  "headline": "Manutenção troca perfil de alumínio no Starlight Motel",
-  "body": "Uma peça da soleira cedeu durante o plantão. O relatório de manutenção registra dois chamados com o mesmo ramal. A gerência atribui a duplicação à impressora.",
+  "headline": "Soleira de porta afunda no Starlight Motel durante a madrugada",
+  "body": "A peça de alumínio na soleira de uma porta do Starlight Motel afundou durante o turno da noite e foi trocada. O relatório de manutenção mostra dois chamados vindos do mesmo telefone. A gerência põe a culpa na impressora.",
   "trigger": {
     "after": "cleary_corredor"
   }

@@ -1,29 +1,29 @@
 -> recepcao
 
 === recepcao ===
-Iris Tiller. Vim pela ordem do balcão. # speaker:iris_tiller # mood:neutral
-Descarreguei envelopes depois de chover e o carrinho sujou a passadeira. # speaker:iris_tiller # mood:neutral
-A ficha cabe no vão do balcão. # speaker:narrador # mood:neutral
-* [Perguntar sobre a mancha]
-    O livro de correspondência registra o carrinho na entrada. # speaker:iris_tiller # mood:neutral
+Iris Tiller, da portaria do prédio. Bom dia. Vim deixar a passadeira e pegar recibo. # speaker:iris_tiller # mood:neutral
+Descarreguei envelopes logo depois da chuva e o carrinho entrou com as rodas sujas. # speaker:iris_tiller # mood:neutral
+Ela traz um maço de envelopes preso com elástico e conta os da ponta sem perceber. # speaker:narrador # mood:neutral
+* [Perguntar da mancha]
+    Marca de roda com barro. O livro de correspondência tem a hora que o carrinho entrou. # speaker:iris_tiller # mood:neutral
     -> bancada
-* [Pedir documento]
-    O livro de correspondência registra o carrinho na entrada. # speaker:iris_tiller # mood:neutral
+* [Pedir comprovante]
+    O livro de correspondência registra o carrinho na entrada. Posso trazer a página. # speaker:iris_tiller # mood:neutral
     -> bancada
-* [Comentar o recorte]
-    Se chegar um envelope molhado aqui, o porteiro deve ter errado a ordem. # speaker:iris_tiller # mood:neutral
+* [Falar do jornal]
+    Se aparecer envelope molhado por aqui, foi o porteiro que trocou a ordem. Não fui eu. # speaker:iris_tiller # mood:neutral
     -> bancada
-* [Ficar em silêncio]
-    Iris espera com a ficha por cima da peça. # speaker:narrador # mood:neutral
+* [Ficar calado]
+    Iris espera, alinhando os envelopes pela borda. # speaker:narrador # mood:neutral
     -> bancada
 
 === bancada ===
-A ordem segue aberta para a bancada. # speaker:narrador # mood:neutral
+O tapete vai pra bancada. O relógio começa a correr. # speaker:narrador # mood:neutral
 -> END
 
 === entrega ===
-A porta volta ao quadro no horário da entrega. # speaker:narrador # mood:neutral
-Se chegar um envelope molhado aqui, o porteiro deve ter errado a ordem. # speaker:iris_tiller # mood:neutral
-As duas vias ficam lado a lado no balcão. # speaker:narrador # mood:neutral
-O som da campainha some do áudio. # speaker:narrador # mood:neutral
+Na hora combinada, o colete ocre de Iris aparece de novo no monitor da porta. # speaker:narrador # mood:neutral
+Achou algum envelope molhado no meio? Se achou, foi o porteiro que errou a ordem. # speaker:iris_tiller # mood:neutral
+O recibo dela e a cópia amarela ficam lado a lado no balcão. # speaker:narrador # mood:neutral
+A campainha toca quando ela sai, mas no vídeo não sai som nenhum. # speaker:narrador # mood:neutral
 -> END

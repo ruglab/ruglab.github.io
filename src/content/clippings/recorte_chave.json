@@ -3,8 +3,8 @@
   "id": "recorte_chave",
   "date": "18/06/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Starlight Motel retira quadro de chaves da recepção",
-  "body": "O inventário aponta uma chave retirada depois do fechamento do caixa. O canhoto foi rubricado por Darcy. A coluna destinada ao nome do hóspede está vazia.",
+  "headline": "Starlight Motel tira da parede o quadro de chaves da recepção",
+  "body": "O Starlight Motel removeu o quadro de chaves da recepção depois de uma contagem. Uma das chaves foi retirada quando o caixa já tinha fechado. O comprovante foi assinado por Darcy, que cuida das chaves, mas o espaço para o nome do hóspede está em branco.",
   "trigger": {
     "after": "cleary_recepcao"
   }

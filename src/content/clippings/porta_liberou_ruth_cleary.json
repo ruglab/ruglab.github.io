@@ -3,8 +3,8 @@
   "id": "porta_liberou_ruth_cleary",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Contabilidade arquiva folha fora do livro",
-  "body": "Duas vias de manutenção foram guardadas em pastas diferentes. A gerência fala em erro de formulário.",
+  "headline": "Starlight guarda em pastas separadas dois pedidos de conserto iguais",
+  "body": "A contabilidade do Starlight Motel arquivou fora do livro dois pedidos de manutenção idênticos, com a mesma data e o mesmo quarto. Cada um foi para uma pasta diferente. A gerência diz que o formulário saiu impresso duas vezes.",
   "trigger": {
     "flag": "liberou_ruth_cleary"
   }

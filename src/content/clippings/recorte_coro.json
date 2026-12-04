@@ -3,8 +3,8 @@
   "id": "recorte_coro",
   "date": "06/04/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Coro transfere ensaio para o salão baixo",
-  "body": "O acesso à torre ficará fechado até a próxima vistoria. Segundo o aviso, a esteira retirada do patamar deve voltar dobrada para caber no armário do coro.",
+  "headline": "Coro da paróquia passa a ensaiar no salão de baixo",
+  "body": "A escada da torre fica fechada até a próxima vistoria, e o coro vai ensaiar no salão de baixo. O aviso na porta pede que a esteira tirada do patamar volte dobrada, para caber no armário. A esteira foi mandada para lavar numa oficina da avenida.",
   "trigger": {
     "after": "bell_coro"
   }

@@ -2,8 +2,8 @@
   "id": "ficha_retirada",
   "collection": "tells",
   "category": "document",
-  "inspect": "A ficha de retirada tem um endereço onde a empresa diz usar outro.",
-  "innocentExplanation": "Um lote mudou de entrada. A guia de remessa registra a mudança de porta.",
-  "spriteHint": "Linha sublinhada e carimbo de endereço.",
+  "inspect": "O papel da retirada traz um endereço diferente do que a empresa diz usar.",
+  "innocentExplanation": "Um lote pode ter mudado de entrada. A nota de remessa registraria a troca de porta.",
+  "spriteHint": "Linha sublinhada ao lado de um carimbo de endereço.",
   "minLab": 0
 }

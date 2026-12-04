@@ -3,7 +3,7 @@
   "id": "rec_tio_cleary_corredor",
   "from": "Tio",
   "tone": "estranho",
-  "text": "O interfone do sete toca aqui embaixo também. Deixa tocar. Se o Darcy ligar, pede o número da sala dele.",
+  "text": "Escuta, garoto. O interfone do quarto sete toca aqui embaixo também, na oficina. Deixa tocar. Não atende. Se for o Darcy, pede o número da sala de onde ele tá ligando. Quero ver o que ele responde.",
   "trigger": {
     "flag": "feito_cleary_corredor"
   }

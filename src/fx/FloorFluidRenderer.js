@@ -61,6 +61,8 @@ export class FloorFluidRenderer {
     this.lowCtx.putImageData(this.pixels, 0, 0);
     ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
     ctx.drawImage(this.low, 0, 0, this.canvas.width, this.canvas.height);
+    // Low quality tier: skip the sheen pass and the bubble details.
+    if (this.scene.perf?.tier === 2) { this.scene.textures.get(this.key).refresh(); return; }
     // Neutral wet sheen, no window pattern or projected stains.
     for(let i=0;i<s.length;i++){
       const water=s.water[i],offset=i*4;

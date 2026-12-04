@@ -3,7 +3,7 @@
   "id": "rec_reed_avental",
   "from": "Harvey Reed",
   "tone": "normal",
-  "text": "O entregador perguntou se pode esperar o próximo intervalo no seco. Fala pra ele que eu vendi a caixa em que ele sentava.",
+  "text": "Harvey, do açougue. O entregador perguntou se pode esperar o próximo intervalo num lugar seco. Fala pra ele que eu vendi a caixa onde ele sentava. Ele entende. Tô no meu almoço, tchau.",
   "trigger": {
     "after": "reed_avental"
   }

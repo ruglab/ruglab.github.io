@@ -5,7 +5,7 @@
   "family": "investigacao",
   "level": 1,
   "price": 130,
-  "description": "Teste de bancada estilizado, em estojo de plástico fumê.",
-  "effect": "Sinaliza se a marca é sangue na ficção do jogo.",
-  "risk": "O resultado isolado carece de procedência."
+  "description": "REDCARD DROPPER. Teste de gotas em estojo de plástico fumê. Uma gota diz se é sangue.",
+  "effect": "Mostra se a mancha é sangue.",
+  "risk": "Sozinho, o teste não diz de quem é nem de quando."
 }

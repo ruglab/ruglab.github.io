@@ -3,10 +3,10 @@
   "collection": "outcomes",
   "case": "motel_quarto7",
   "client": "motel_estrela",
-  "shot_guilty": "A fita corta no estampido. Fica a chave sete no balcão. A cópia do quadro seguiria ao delegado. A chave fica no prego depois que a luz apaga.",
-  "shot_innocent": "O áudio corta. A campainha toca de novo com a porta aberta. A polícia leva a chave sete e lacra o balcão.",
-  "refused": "A via de serviço fica em branco. De manhã, alguém telefona de balcão do Starlight para perguntar se a ordem ainda vale.",
-  "police": "A porta fica aberta para o agente fotografar a chave sete. O relatório cita o quarto 7.",
-  "released": "Darcy guarda a mala uma noite a mais. O armário é esvaziado quando muda o turno.",
-  "accomplice": "A entrega é paga. A chave sete fica com o cliente. No livro da oficina consta uma encomenda concluída."
+  "shot_guilty": "O tiro corta a fita. A chave sete fica no balcão. A cópia do quadro de chaves ia para o delegado. Quando a luz apaga, a chave está de volta no prego.",
+  "shot_innocent": "O som da fita corta. A campainha toca de novo, com a porta já aberta. A polícia leva a chave sete e lacra o balcão.",
+  "refused": "A ficha de serviço fica em branco. De manhã, alguém liga do balcão do Starlight para perguntar se o serviço ainda está de pé.",
+  "police": "Você deixa a porta aberta para o policial fotografar a chave sete. O relatório fala do quarto 7 e de um hóspede que ninguém viu sair.",
+  "released": "Darcy guarda a mala do hóspede por mais uma noite. Na troca de turno, alguém esvazia o armário.",
+  "accomplice": "Darcy paga e leva a peça limpa, com a chave sete. No livro da oficina, fica só mais um serviço concluído."
 }

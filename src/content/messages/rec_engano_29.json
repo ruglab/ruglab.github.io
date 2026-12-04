@@ -3,7 +3,7 @@
   "id": "rec_engano_29",
   "from": "Linha sem identificação",
   "tone": "estranho",
-  "text": "É o teste da linha. Depois do bipe, espera o tom. Se ouvir o sino, aguarda mais um pouco. A ligação ainda não chegou.",
+  "text": "Teste de linha. Depois do bipe, espere o sinal. Se ouvir um sino, aguarde mais um pouco. A sua ligação ainda não chegou. Ela está a caminho. Teste de linha.",
   "trigger": {
     "day": 29
   }

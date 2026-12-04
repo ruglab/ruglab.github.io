@@ -2,8 +2,8 @@
   "id": "carbono_selo",
   "collection": "tells",
   "category": "document",
-  "inspect": "O carbono tem o selo do elevador de carga, ausente da via branca.",
-  "innocentExplanation": "A via passou pelo livro da portaria, que usa selo próprio. O recibo de entrega tem a mesma marca.",
-  "spriteHint": "Losango preto no rodapé amarelo.",
+  "inspect": "A cópia de carbono tem o carimbo da estação de carga. Na via branca, que fica na ficha, esse carimbo sumiu.",
+  "innocentExplanation": "A guia pode ter passado pela portaria, que usa carimbo próprio. Aí o recibo de entrega teria o mesmo carimbo.",
+  "spriteHint": "Carimbo preto em losango no rodapé de um papel amarelo.",
   "minLab": 0
 }

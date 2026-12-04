@@ -3,7 +3,7 @@
   "id": "rec_pike_transferencia",
   "from": "Nora Pike",
   "tone": "súplica",
-  "text": "Tem dois furos no talão e um nome começou a passar pelo papel. Meu carimbo tá fechado na gaveta. Se aparecer outra via, me avisa.",
+  "text": "Nora de novo. O meu talão de saída tem dois furos, e eu só carimbei uma vez. Um nome começou a aparecer no papel, como se viesse de trás. Meu carimbo está trancado na gaveta. Se aparecer outra folha desse talão, me avise antes de qualquer um.",
   "trigger": {
     "after": "pike_transferencia"
   }

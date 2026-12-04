@@ -19,7 +19,7 @@
     "estacao_oculta",
     "conta_dobro"
   ],
-  "alibi": "Uma garrafa pingou no piso do depósito.",
+  "alibi": "Uma garrafa pingou a noite inteira no chão do depósito. O tapete da sala do malote estava bem embaixo.",
   "returns": [],
   "returnOf": "benny_slate",
   "trigger": {
@@ -34,23 +34,23 @@
       "age": 0.83
     },
     "soil": "soot",
-    "link": "O selo real da estação de carga reaparece no carbono da nova ordem."
+    "link": "O carimbo verdadeiro da estação de carga aparece de novo na cópia de carbono da nova encomenda."
   },
   "evidence": [
     {
       "tell": "carbono_selo",
       "source": "porta_indice_nash",
-      "observe": "A guia de retirada da caixa de Gordon Nash tem assinatura de Benny e o selo da estação de carga."
+      "observe": "A guia de retirada da caixa de Gordon Nash tem a assinatura de Benny e o carimbo da estação de carga."
     },
     {
       "tell": "estacao_oculta",
       "source": "benny_slate",
-      "observe": "Na conversa da ficha, Benny pede para omitir a estação de carga antes que alguém leia a guia."
+      "observe": "Enquanto a ficha é preenchida, Benny pede para deixar em branco o local da retirada: a estação de carga."
     },
     {
       "tell": "conta_dobro",
       "source": "slate_escritorio",
-      "observe": "As duas quantias têm vias diferentes. A de Gordon tem hora posterior à sua última entrada na portaria."
+      "observe": "Ele paga com dois maços, cada um com seu recibo. O de Gordon tem hora depois da última vez que Gordon passou pela portaria."
     }
   ]
 }

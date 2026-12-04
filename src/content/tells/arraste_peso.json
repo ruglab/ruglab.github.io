@@ -2,8 +2,8 @@
   "id": "arraste_peso",
   "collection": "tells",
   "category": "rug",
-  "inspect": "A faixa de luminol parte de um volume largo e termina num risco fino.",
-  "innocentExplanation": "O freio de uma maca puxou o tecido. O sulco da roda bate com o relatório.",
-  "spriteHint": "Faixa larga que afina até a borda.",
+  "inspect": "No luminol, a mancha começa larga e vai afinando até a borda. Parece coisa pesada sendo arrastada.",
+  "innocentExplanation": "Uma maca com o freio travado puxa o tecido desse jeito. O relatório da maca diria por onde a roda passou.",
+  "spriteHint": "Faixa brilhante larga que afina até a borda do tapete.",
   "minLab": 0
 }

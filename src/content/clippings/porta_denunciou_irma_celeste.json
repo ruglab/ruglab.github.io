@@ -3,8 +3,8 @@
   "id": "porta_denunciou_irma_celeste",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Delegacia pede via do comunicado paroquial",
-  "body": "O plantão registrou um chamado e solicitou o livro de horários que acompanhou a passadeira.",
+  "headline": "Polícia pede à paróquia o livro de horários da torre",
+  "body": "Um telefonema levou a polícia até a Paróquia São Judas. Os agentes pediram uma cópia do aviso que anunciava a viagem do sacristão Amos. Pediram também o livro de horários que veio enrolado na passadeira da igreja, mandada para lavar numa oficina da avenida.",
   "trigger": {
     "flag": "denunciou_irma_celeste"
   }

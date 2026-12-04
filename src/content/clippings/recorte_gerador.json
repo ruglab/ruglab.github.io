@@ -3,8 +3,8 @@
   "id": "recorte_gerador",
   "date": "16/04/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Concessionária revê relatório do plantão",
-  "body": "O gerador da funerária funcionou durante a madrugada. Ao religar as luzes, a recepção registrou que a senha em atendimento era a mesma de antes da pane.",
+  "headline": "Companhia de luz revisa relatório da queda de energia na funerária",
+  "body": "Durante a queda de luz da madrugada, o gerador da Pike Funeral Home funcionou normalmente. Quando a energia voltou, a recepção anotou algo estranho: o painel mostrava a mesma senha de antes da pane, como se ninguém tivesse sido atendido.",
   "trigger": {
     "after": "pike_espera"
   }

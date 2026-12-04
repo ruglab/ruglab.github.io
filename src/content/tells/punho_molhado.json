@@ -2,8 +2,8 @@
   "id": "punho_molhado",
   "collection": "tells",
   "category": "body",
-  "inspect": "Só o punho esquerdo está molhado. A camisa tem uma dobra seca logo acima.",
-  "innocentExplanation": "A torneira do tanque respingou. O avental guardado na bolsa está molhado no mesmo lado.",
-  "spriteHint": "Faixa cinza-azulada de dois pixels.",
+  "inspect": "Só o punho esquerdo está molhado. Logo acima, a manga está seca.",
+  "innocentExplanation": "A torneira do tanque respingou nele. O avental guardado na bolsa está molhado do mesmo lado.",
+  "spriteHint": "Faixa cinza-azulada no punho esquerdo.",
   "minLab": 0
 }

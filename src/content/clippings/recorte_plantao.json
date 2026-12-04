@@ -3,8 +3,8 @@
   "id": "recorte_plantao",
   "date": "13/04/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Plantão da Pike registra senha sem nome",
-  "body": "A Pike Funeral Home anotou uma interrupção no fornecimento durante o atendimento. Uma segunda senha no livro traz o mesmo horário, sem o nome do atendido.",
+  "headline": "Funerária Pike registra senha de atendimento sem nome",
+  "body": "Durante um atendimento na madrugada, a luz caiu na Pike Funeral Home. No livro da recepção, há duas senhas com o mesmo horário. Uma tem o nome da família atendida. A outra está em branco.",
   "trigger": {
     "after": "pike_espera"
   }

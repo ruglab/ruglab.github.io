@@ -4,7 +4,7 @@
   "name": "Stillwash Neutral",
   "level": 0,
   "price": 28,
-  "description": "STILLWASH. O primeiro da prateleira. Pra peça de todo dia.",
-  "effect": "Solta sujeira comum com perfil equilibrado.",
-  "risk": "Ganho baixo contra manchas aderidas."
+  "description": "STILLWASH. O primeiro da prateleira. Para o tapete de todo dia.",
+  "effect": "Solta a sujeira comum sem agredir a fibra.",
+  "risk": "Rende pouco contra mancha grudada."
 }

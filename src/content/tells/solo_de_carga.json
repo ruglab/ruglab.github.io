@@ -2,8 +2,8 @@
   "id": "solo_de_carga",
   "collection": "tells",
   "category": "rug",
-  "inspect": "A crosta tem grãos de argila clara e fuligem, iguais aos do piso de carga.",
-  "innocentExplanation": "A peça chegou pelo depósito. A ficha de descarga registra o mesmo acesso.",
-  "spriteHint": "Pontos ocres entre placas grafite.",
+  "inspect": "A sujeira tem barro claro e fuligem, igual ao chão da estação de carga.",
+  "innocentExplanation": "O tapete pode ter entrado pelo depósito. A ficha da descarga registraria essa entrada.",
+  "spriteHint": "Pontinhos ocres entre placas cinza-escuras.",
   "minLab": 1
 }

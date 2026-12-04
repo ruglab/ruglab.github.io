@@ -552,3 +552,21 @@ body.perf-lite .tape-note.crt-tv { filter: none; }
   .restoration-ui .workshop-dock.hud-objects .dock-advice { font-size: 21px !important; }
   .step-stamp span { white-space: normal; }
 }
+/* lowest tier: no CSS layers over the canvas at all, flat HUD shadows */
+body.perf-low .footage-scan, body.perf-low .footage-dim { display: none; }
+body.perf-low .restoration-ui .hud-objects, body.perf-low .restoration-ui .hud-objects > *,
+body.perf-low .restoration-ui .workshop-dock.hud-objects > *, body.perf-low .restoration-ui .workshop-dock.hud-objects .meter-switches,
+body.perf-low .step-stamp { filter: none !important; }
+
+/* ---------- door: clippings as real newsprint, the work order typed ---------- */
+.door-paper { background: #ece6d3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Crect width='4' height='4' fill='%23000' opacity='.025'/%3E%3C/svg%3E"); transform: rotate(-.6deg); }
+.door-paper h3 { font: 900 22px Georgia, "Times New Roman", serif !important; letter-spacing: .02em !important; color: #1d1b16 !important; border-bottom: 3px double #1d1b16; padding-bottom: 4px; text-transform: none; }
+.door-clip { background: transparent !important; border: 0 !important; border-bottom: 1px dashed #8a826d !important; border-radius: 0 !important; box-shadow: none !important; color: #1d1b16 !important; cursor: pointer; padding: 8px 2px !important; }
+.door-clip small { font: 400 12px var(--typed, monospace) !important; color: #6c6555 !important; letter-spacing: .04em; }
+.door-clip strong { font: 700 20px/1.1 Georgia, "Times New Roman", serif !important; color: #141210 !important; }
+.door-clip span { font: 400 16px/1.3 Georgia, serif !important; color: #2b281f !important; }
+.door-clip:not(.is-open) strong::after { content: '  ▸ ler'; font: 400 13px var(--typed, monospace); color: #8f1620; }
+.door-clip:hover strong { text-decoration: underline; text-decoration-color: #8f162066; }
+.door-order { font-family: var(--typed, monospace) !important; transform: rotate(.5deg); }
+.door-order h3 { font: 400 18px var(--marker, sans-serif) !important; letter-spacing: .04em !important; }
+.door-order dl { font-size: 18px; }

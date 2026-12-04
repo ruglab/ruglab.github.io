@@ -3,7 +3,7 @@
   "id": "rec_tio_rook_balanca",
   "from": "Tio",
   "tone": "estranho",
-  "text": "A etiqueta da câmera tá na sucata. A câmera devia estar lá junto. Se tiver imagem, anota a hora antes de mexer no botão.",
+  "text": "É o tio. A etiqueta da nossa câmera foi parar na sucata do Ellis. A câmera devia estar lá junto, e não está. Se aparecer imagem dela, anota a hora antes de apertar qualquer botão. A hora primeiro. Sempre.",
   "trigger": {
     "flag": "feito_rook_balanca"
   }

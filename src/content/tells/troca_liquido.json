@@ -2,8 +2,8 @@
   "id": "troca_liquido",
   "collection": "tells",
   "category": "behavior",
-  "inspect": "Na ida era vinho. Agora ele descreve uma falha no elevador.",
-  "innocentExplanation": "Foram dois serviços anotados na mesma ficha. As ordens separadas mostram datas distintas.",
-  "spriteHint": "Boca entreaberta e ficha na altura do rosto.",
+  "inspect": "Quando trouxe o tapete, ele falou de vinho na reunião. Agora diz que a mancha começou no elevador.",
+  "innocentExplanation": "Podem ser dois serviços anotados na mesma ficha. As ordens separadas teriam datas diferentes.",
+  "spriteHint": "Boca entreaberta, ficha erguida na altura do rosto.",
   "minLab": 0
 }

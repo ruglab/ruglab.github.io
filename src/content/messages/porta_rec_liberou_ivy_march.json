@@ -2,7 +2,7 @@
   "collection": "messages",
   "id": "porta_rec_liberou_ivy_march",
   "from": "Portaria da March Court",
-  "text": "Trocaram o miolo da fechadura. O ramal de fundos voltou a chamar a portaria.",
+  "text": "Portaria da March Court. Trocaram o miolo da fechadura do apartamento de fundos. Mesmo assim, o interfone de lá voltou a chamar aqui na portaria. Ontem tocou, hoje tocou de novo. O apartamento continua vazio.",
   "tone": "estranho",
   "trigger": {
     "flag": "liberou_ivy_march"

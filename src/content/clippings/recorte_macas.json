@@ -3,8 +3,8 @@
   "id": "recorte_macas",
   "date": "22/06/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Transportadora devolve ficha de transferência",
-  "body": "Dois comprovantes rubricados pela Pike Funeral Home trazem a mesma matrícula. Os motoristas declaram ter saído do mesmo corredor em turnos diferentes. A firma pediu confirmação do endereço.",
+  "headline": "Transportadora devolve à Pike dois papéis com o mesmo número",
+  "body": "Dois comprovantes assinados pela Pike Funeral Home trazem o mesmo número de registro. Os dois motoristas dizem que saíram do mesmo corredor, cada um num turno diferente. A transportadora devolveu os papéis e pediu que a funerária confirme o endereço de entrega.",
   "trigger": {
     "after": "pike_transferencia"
   }

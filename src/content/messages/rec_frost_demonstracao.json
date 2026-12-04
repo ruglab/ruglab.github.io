@@ -3,7 +3,7 @@
   "id": "rec_frost_demonstracao",
   "from": "Mabel Frost",
   "tone": "normal",
-  "text": "Tem promoção de controle sem pilha. Um cliente pediu pra testar. Eu disse que sem pilha custa mais barato justamente por causa disso.",
+  "text": "Oi, aqui é a Mabel, da loja! Promoção da semana: controle remoto sem pilha, preço de banana. Um cliente pediu pra testar antes de levar. Expliquei que sem pilha sai mais barato justamente porque não funciona. Ele levou dois. Passa aqui!",
   "trigger": {
     "after": "frost_demonstracao"
   }

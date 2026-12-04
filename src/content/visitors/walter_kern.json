@@ -19,7 +19,7 @@
     "numero_pratt",
     "troca_liquido"
   ],
-  "alibi": "Um barril de mostruário manchou a entrada.",
+  "alibi": "Um barril do mostruário vazou e manchou o forro da entrada. Preciso dele antes de abrir a loja.",
   "returns": [],
   "returnOf": "ventura",
   "trigger": {
@@ -34,23 +34,23 @@
       "age": 0.71
     },
     "soil": "earth",
-    "link": "A etiqueta de conferência liga a peça ao mesmo lote registrado junto da mala de Pratt."
+    "link": "A etiqueta de conferência liga o forro ao mesmo lote registrado junto da mala de Pratt."
   },
   "evidence": [
     {
       "tell": "arraste_peso",
       "source": "ventura_escritorio",
-      "observe": "O luminol mostra a linha de arraste até a borda que ficava no elevador."
+      "observe": "No luminol, a marca de arraste vai até a borda do tapete que ficava dentro do elevador."
     },
     {
       "tell": "numero_pratt",
       "source": "porta_indice_pratt",
-      "observe": "A foto pública da ficha 41 bate com a etiqueta bordada no avesso."
+      "observe": "A foto do jornal mostra a ficha 41 de Oscar Pratt. É o mesmo número bordado no avesso do tapete."
     },
     {
       "tell": "troca_liquido",
       "source": "ventura",
-      "observe": "Na recepção, a garrafa caiu na reunião. Na entrega, a marca começou no elevador."
+      "observe": "Ao trazer o tapete, ele disse que a garrafa caiu na reunião. Na entrega, diz que a mancha começou no elevador."
     }
   ]
 }

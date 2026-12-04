@@ -3,8 +3,8 @@
   "id": "recorte_carbono",
   "date": "11/04/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Papelaria vende últimas folhas de carbono azul",
-  "body": "O comprador pediu papel avulso para encerrar um livro de cobrança. Uma folha usada ficou no balcão. A impressão legível do verso é a data do malote seguinte.",
+  "headline": "Papelaria do bairro vende suas últimas folhas de papel-carbono",
+  "body": "Um cliente levou as últimas folhas de papel-carbono azul da papelaria, dizendo que precisava fechar um livro de cobranças. Ele esqueceu uma folha usada no balcão. Contra a luz, dá para ler uma data marcada nela: a da próxima entrega de documentos, que ainda não aconteceu.",
   "trigger": {
     "after": "slate_escritorio"
   }

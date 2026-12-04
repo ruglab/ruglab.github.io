@@ -4,7 +4,7 @@
   "name": "Ringwell Coffee",
   "level": 0,
   "price": 36,
-  "description": "RINGWELL. Especial para mesa de reunião e café de repartição.",
-  "effect": "Reduz a mancha superficial de café e chá.",
-  "risk": "Pouco ganho em sujeira mineral."
+  "description": "RINGWELL. Feito para a mesa de reunião e o cafezinho da repartição.",
+  "effect": "Tira mancha de café e chá da superfície.",
+  "risk": "Quase não ajuda contra barro e poeira mineral."
 }

@@ -3,8 +3,8 @@
   "id": "recorte_elevador",
   "date": "17/04/1997",
   "paper": "Northbank Evening Post",
-  "headline": "March Court recebe chamado de unidade vazia",
-  "body": "A portaria registrou uma ocorrência na porta do elevador. Uma cópia foi recolhida no apartamento de fundos, cujo medidor segue desligado desde a desocupação.",
+  "headline": "Apartamento vazio da March Court chama a portaria",
+  "body": "O interfone da portaria da March Court tocou com uma chamada do apartamento de fundos, vazio desde que o último morador saiu. O porteiro anotou a ocorrência na porta do elevador. Uma cópia do registro foi encontrada dentro do apartamento, onde até a luz está cortada.",
   "trigger": {
     "after": "march_elevador"
   }

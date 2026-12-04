@@ -2,8 +2,8 @@
   "id": "conhece_rubrica",
   "collection": "tells",
   "category": "behavior",
-  "inspect": "Ela prevê onde a rubrica vai aparecer na segunda via, com a ficha ainda fechada.",
-  "innocentExplanation": "Ela treinou o plantão com um bloco igual. A rubrica tem sempre a mesma posição no modelo.",
-  "spriteHint": "Mão paira sobre o canto do talão.",
+  "inspect": "Antes de eu abrir a ficha, ela aponta o canto exato da segunda via onde vai estar a assinatura. Como ela sabe?",
+  "innocentExplanation": "Ela treina o pessoal do plantão com um bloco igual. Nesse modelo, a assinatura fica sempre no mesmo canto.",
+  "spriteHint": "Mão parada sobre o canto de um bloco de recibos.",
   "minLab": 0
 }

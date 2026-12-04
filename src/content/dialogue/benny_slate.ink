@@ -1,32 +1,32 @@
 -> recepcao
 
 === recepcao ===
-Hoje é serviço. A parcela continua na sexta. # speaker:benny_slate # mood:neutral
-Tinta de carimbo caiu perto da gaveta. # speaker:benny_slate # mood:neutral
-A ficha cabe no vão do balcão. # speaker:narrador # mood:neutral
-* [Perguntar sobre a mancha]
-    Pegou tinta quando a pasta abriu. # speaker:benny_slate # mood:neutral
+Sobrinho! Hoje eu vim como cliente, tá? A parcela de seiscentos continua na sexta. # speaker:benny_slate # mood:neutral
+Caiu tinta de carimbo perto da gaveta. Vermelha. Coisa de escritório, sabe como é. # speaker:benny_slate # mood:neutral
+Ele apoia a pasta com elástico no balcão. A mão direita fica escondida no bolso. # speaker:narrador # mood:neutral
+* [Perguntar da mancha]
+    A pasta bateu na quina da mesa, abriu e o carimbo foi junto. Despesa de escritório. # speaker:benny_slate # mood:neutral
     -> bancada
-* [Pedir documento]
-    Pula a linha do endereço. Eu preencho no meu livro. # speaker:benny_slate # mood:neutral
-    O carbono tem o selo do elevador de carga, ausente da via branca. # speaker:narrador # mood:neutral # tell:carbono_selo
+* [Pedir comprovante]
+    Deixa a linha do endereço em branco, sobrinho. Eu preencho depois, no meu livro. # speaker:benny_slate # mood:neutral
+    Na cópia amarela tem um carimbo em losango do elevador de carga. Na via branca, nada. # speaker:narrador # mood:neutral # tell:carbono_selo
     -> bancada
-* [Comentar o recorte]
-    O jornal viu a caixa, não viu quem pagou. # speaker:benny_slate # mood:neutral
+* [Falar do jornal]
+    O jornal fotografou a caixa. Agora, quem pagou por ela, isso eles não viram. # speaker:benny_slate # mood:neutral
     -> bancada
-* [Ficar em silêncio]
-    Duas quantias separadas saem de dentro da pasta. # speaker:narrador # mood:neutral
+* [Ficar calado]
+    Ele tira da pasta dois maços de dinheiro e deixa cada um num canto do balcão. # speaker:narrador # mood:neutral
     -> bancada
 
 === bancada ===
-A ordem segue aberta para a bancada. # speaker:narrador # mood:neutral
+O tapete vai pra bancada. Benny olha a escada do porão como quem já desceu por ela. # speaker:narrador # mood:neutral
 -> END
 
 === entrega ===
-A porta volta ao quadro no horário da entrega. # speaker:narrador # mood:neutral
-O carimbo já estava seco. Foi no elevador que eu vi o primeiro pingo. # speaker:benny_slate # mood:tense
-Ele pede que eu pule a linha que identifica o local da retirada. # speaker:narrador # mood:neutral # tell:estacao_oculta
-Ele já separou duas quantias para uma encomenda só. # speaker:narrador # mood:neutral # tell:conta_dobro
-As duas vias ficam lado a lado no balcão. # speaker:narrador # mood:neutral
-O som da campainha some do áudio. # speaker:narrador # mood:neutral
+Seis da manhã. A pasta com elástico aparece de novo no monitor da porta. # speaker:narrador # mood:neutral
+A tinta já tava seca, sabia? O primeiro pingo eu vi foi no elevador. Coisa boba. # speaker:benny_slate # mood:tense
+Ele põe o dedo em cima da linha do local de retirada e pede pra você não preencher essa. # speaker:narrador # mood:neutral # tell:estacao_oculta
+Ele empurra dois maços de dinheiro pelo balcão. Dois pagamentos para um tapete só. # speaker:narrador # mood:neutral # tell:conta_dobro
+O recibo dele e a cópia amarela ficam lado a lado no balcão. # speaker:narrador # mood:neutral
+Benny sai dizendo "até sexta". A campainha toca, mas no vídeo não sai som nenhum. # speaker:narrador # mood:neutral
 -> END

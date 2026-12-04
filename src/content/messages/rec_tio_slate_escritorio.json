@@ -3,7 +3,7 @@
   "id": "rec_tio_slate_escritorio",
   "from": "Tio",
   "tone": "estranho",
-  "text": "Separei a via amarela pra você. O Benny vai lembrar que recebeu quando vir a própria letra. Da minha ele já não gosta.",
+  "text": "Garoto, separei pra você a cópia amarela do recibo do Benny. Quando ele vir a própria letra, vai lembrar que recebeu. A minha letra ele nunca engoliu. Não deixa ele levar a cópia, ouviu?",
   "trigger": {
     "flag": "feito_slate_escritorio"
   }

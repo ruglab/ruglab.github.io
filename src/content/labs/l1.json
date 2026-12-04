@@ -4,8 +4,8 @@
   "level": 1,
   "name": "Oficina do bairro",
   "price": 900,
-  "description": "Ardósia, extratora e prateleira. A etiqueta molhada agora tem onde ficar sem colar no chão.",
-  "effect": "Ardósia; 1 bancada; prateleira e extratora.",
-  "camera": "Luz frontal restaura contrastes dos punhos, chaves e solas.",
-  "risk": "Uma bancada e uma fila."
+  "description": "OFICINA DO BAIRRO! Piso de ardósia, extratora e prateleira. Tapete molhado nunca mais grudado no chão.",
+  "effect": "Piso de ardósia, 1 bancada, prateleira e extratora.",
+  "camera": "Luz de frente: punhos, chaves e solas de sapato aparecem com mais contraste.",
+  "risk": "Só uma bancada: um tapete por vez, e os outros esperam na fila."
 }

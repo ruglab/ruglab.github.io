@@ -3,7 +3,7 @@
   "id": "rec_bell_sacristia",
   "from": "Silas Bell",
   "tone": "súplica",
-  "text": "Abre na página do aterro. Meu nome tá na coluna do turno da noite. A gente assinava presença. Tem uma assinatura de quarta que eu não fiz.",
+  "text": "É o Silas de novo. O senhor tem o livro da sacristia? Abre na página do aterro. Meu nome tá na coluna do turno da noite, a gente assinava presença. Tem uma assinatura minha numa quarta-feira. Eu não fiz aquela assinatura. Juro que não fiz.",
   "trigger": {
     "after": "bell_sacristia"
   }

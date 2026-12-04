@@ -1,32 +1,32 @@
 -> recepcao
 
 === recepcao ===
-Clara Voss. Preciso da ficha no meu nome. # speaker:clara_voss # mood:neutral
-Os pedestais voltaram da garagem molhados. # speaker:clara_voss # mood:neutral
-A ficha cabe no vão do balcão. # speaker:narrador # mood:neutral
-* [Perguntar sobre a mancha]
-    É ferrugem, no lugar onde o vaso encostava. # speaker:clara_voss # mood:neutral
+Clara Voss. A ficha vai no meu nome. E fala baixo, por favor, que o carro lá fora tá carregado. # speaker:clara_voss # mood:neutral
+É o forro do carro de coleta. Os pedestais voltaram molhados da garagem e mancharam tudo. # speaker:clara_voss # mood:neutral
+Ela segura um talão creme contra o peito, com a caneta já destampada. # speaker:narrador # mood:neutral
+* [Perguntar da mancha]
+    Ferrugem do pedestal, bem onde o vaso encostava. Ele ficou parado ali a noite toda. # speaker:clara_voss # mood:neutral
     -> bancada
-* [Pedir documento]
-    A ficha desse turno vai no nome que eu dei. Pode olhar a via. # speaker:clara_voss # mood:neutral
-    A via da maca traz um horário de saída. O campo de destino continua vazio. # speaker:narrador # mood:neutral # tell:guia_sem_destino
+* [Pedir comprovante]
+    A ficha desse turno vai no nome que eu dei. Pode conferir a guia da maca. # speaker:clara_voss # mood:neutral
+    A guia da maca tem a hora de saída anotada. O campo do destino está em branco. # speaker:narrador # mood:neutral # tell:guia_sem_destino
     -> bancada
-* [Comentar o recorte]
-    A via do jornal também ficou sem endereço? # speaker:clara_voss # mood:neutral
+* [Falar do jornal]
+    O jornal também ficou sem endereço? Acontece. Tem papel que sai sem destino. # speaker:clara_voss # mood:neutral
     -> bancada
-* [Ficar em silêncio]
-    No vidro aparece um detalhe diferente: óculos de aro branco. # speaker:narrador # mood:neutral
+* [Ficar calado]
+    No vidro, o rosto é o de uma visita antiga. Só os óculos de aro branco são novos. # speaker:narrador # mood:neutral
     -> bancada
 
 === bancada ===
-A ordem segue aberta para a bancada. # speaker:narrador # mood:neutral
+O tapete vai pra bancada. Lá fora, o carro de coleta continua parado com o motor desligado. # speaker:narrador # mood:neutral
 -> END
 
 === entrega ===
-A porta volta ao quadro no horário da entrega. # speaker:narrador # mood:neutral
-O carrinho veio antes dos pedestais. A marca já tava no canto. # speaker:clara_voss # mood:tense
-A luz desenha uma poça sob a borda. O centro segue escuro. # speaker:narrador # mood:neutral # tell:poca_fixa
-Ela prevê onde a rubrica vai aparecer na segunda via, com a ficha ainda fechada. # speaker:narrador # mood:neutral # tell:conhece_rubrica
-As duas vias ficam lado a lado no balcão. # speaker:narrador # mood:neutral
-O som da campainha some do áudio. # speaker:narrador # mood:neutral
+Seis da manhã. Os óculos de aro branco aparecem de novo no monitor da porta. # speaker:narrador # mood:neutral
+O carrinho chegou antes dos pedestais. A marca já tava no canto quando eu vi. # speaker:clara_voss # mood:tense
+Na luz da lanterna surge uma poça redonda junto da borda. O meio do forro continua escuro. # speaker:narrador # mood:neutral # tell:poca_fixa
+Com a ficha ainda fechada, ela aponta o canto da segunda via onde a rubrica vai estar. # speaker:narrador # mood:neutral # tell:conhece_rubrica
+O recibo dela e a cópia amarela ficam lado a lado no balcão. # speaker:narrador # mood:neutral
+Ela sai sem barulho. A campainha toca, mas no vídeo não sai som nenhum. # speaker:narrador # mood:neutral
 -> END

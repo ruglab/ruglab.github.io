@@ -3,8 +3,8 @@
   "id": "reed_avental",
   "client": "harvey_reed",
   "title": "O capacho do almoço",
-  "claim": "A chuva pegou a porta aberta. Posso buscar no intervalo? São quarenta minutos. Já botei o relógio pra contar.",
-  "truth": "Harvey deixou a entrada aberta durante a descarga de caixas. As botas do entregador marcaram o barro.",
+  "claim": "A chuva pegou a porta aberta! Busco no intervalo, pode ser? Quarenta minutos, nem um a mais. O relógio já tá correndo.",
+  "truth": "Harvey deixou a porta do açougue aberta durante a descarga de caixas. As botas molhadas do entregador marcaram o capacho de barro.",
   "night": false,
   "minLevel": 1,
   "weight": 1.4,
@@ -24,8 +24,8 @@
     "rec_reed_avental"
   ],
   "verdicts": {
-    "clean": "Harvey recolhe o capacho no toque do relógio e deixa a via carimbada.",
-    "traces": "Ficam duas marcas de bota. Harvey risca a entrega da agenda de hoje.",
-    "visible": "Ele arrasta o capacho para fora sobre uma caixa vazia e amarra tudo com barbante."
+    "clean": "Harvey busca o capacho no toque do relógio e deixa a cópia do recibo carimbada.",
+    "traces": "Ficam duas marcas de bota. Harvey risca a entrega da agenda do dia.",
+    "visible": "Harvey arrasta o capacho pra fora em cima de uma caixa vazia e amarra tudo com barbante."
   }
 }

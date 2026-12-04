@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-04 — Textos reescritos e segundo nível de desempenho
+
+- **Todo o texto narrativo foi reescrito** em português natural e claro, seguindo o novo `docs/content/ESTILO_TEXTO.md`. São cerca de 450 arquivos: diálogos, fita do tio, narrador, recados, fitas VHS, recortes, casos, clientes, visitantes, sinais, desfechos, mistérios, catálogo e anomalias. Ids, tags, gatilhos e fatos da bíblia não mudaram. Os rótulos das escolhas da porta foram unificados: Perguntar da mancha, Pedir comprovante, Falar do jornal e Ficar calado.
+- Na porta, os recortes aparecem como jornal de verdade e a ficha como texto datilografado.
+- `PerfGovernor` com três níveis. O nível baixo tira o shader VHS, dá 1 passo de água por quadro e corta camadas CSS. A detecção de toque agora inclui tablets com teclado. A crosta do tapete é refeita em quadros alternados nos níveis leves, com menos bolhas por redesenho. A sombra do tapete virou textura, em vez de 2.368 comandos por quadro.
+
 ## 2026-12-04 — Tablet, zoom, fita no CRT, limpeza satisfatória e leitura
 
 - **Fita do tio num monitor CRT** no chão, à esquerda. Não captura mais toque nem clique (só o botão Pular), fica transparente quando a ferramenta passa por baixo, e o texto é datilografado na tela. Corrigido o glifo quebrado do "fi" na fonte VHS.

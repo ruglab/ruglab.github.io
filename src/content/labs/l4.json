@@ -4,8 +4,8 @@
   "level": 4,
   "name": "Laboratório de conservação",
   "price": 10200,
-  "description": "Câmara de secagem, epóxi e ficha de exame. O olho mágico tem aumento próprio.",
-  "effect": "Epóxi; secagem controlada; UV embutido.",
-  "camera": "Zoom para giz, gravação de acessórios e fibras miúdas.",
-  "risk": "Custo de operação semanal maior."
+  "description": "LABORATÓRIO DE CONSERVAÇÃO. Câmara de secagem, piso de epóxi e fichas de exame. Até o olho mágico ganha lente de aumento!",
+  "effect": "Piso de epóxi, secagem controlada e luz UV embutida.",
+  "camera": "Zoom: giz, gravações em acessórios e fibras finas aparecem na tela.",
+  "risk": "Fica mais caro manter aberto toda semana."
 }

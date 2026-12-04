@@ -3,8 +3,8 @@
   "id": "cleary_corredor",
   "client": "ruth_cleary",
   "title": "O corredor do sete",
-  "claim": "A máquina de refrigerante vazou xarope. Puxaram o tapete pra recepção e a rodinha espalhou. Se ligar, pede pela contabilidade.",
-  "truth": "O hóspede do sete cortou o pé numa soleira partida. Caminhou até uma segunda porta com a placa 7. Darcy achou o tapete estendido do lado de fora.",
+  "claim": "A máquina de refrigerante vazou xarope no corredor. Arrastaram o tapete até a recepção e a rodinha do carrinho espalhou tudo. Se precisar ligar, pede pela contabilidade, tá?",
+  "truth": "O hóspede do quarto 7 cortou o pé numa soleira quebrada e andou sangrando até uma segunda porta, também com a placa 7. Darcy encontrou o tapete estendido do lado de fora dessa porta.",
   "night": true,
   "minLevel": 1,
   "weight": 1.4,
@@ -28,9 +28,9 @@
     "vhs_perfil"
   ],
   "verdicts": {
-    "clean": "Ruth paga, tira do bolso a ficha de manutenção da soleira e deixa a cópia.",
-    "traces": "O azul ainda marca um passo. Ruth divide as notas e recolhe a ficha de manutenção.",
-    "visible": "Ela cancela o recibo, pede a Darcy que busque a peça e leva a ficha embora."
+    "clean": "Ruth paga e tira do bolso o pedido de conserto da soleira. Deixa a cópia com você.",
+    "traces": "A lanterna ainda acha um passo azul. Ruth paga metade e guarda de volta o pedido de conserto.",
+    "visible": "Ruth rasga o recibo, manda Darcy buscar o tapete e leva o pedido de conserto embora."
   },
   "deadline": 600,
   "blood": {

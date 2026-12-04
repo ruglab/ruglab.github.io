@@ -3,10 +3,10 @@
   "collection": "outcomes",
   "case": "march_fundos",
   "client": "ivy_march",
-  "shot_guilty": "A fita corta no estampido. Fica a folha de portaria no balcão. A vistoria seria cancelada. A página recebe um número de telefone após o fechamento do livro.",
-  "shot_innocent": "O áudio corta. A campainha toca de novo com a porta aberta. A polícia leva a folha de portaria e lacra o balcão.",
-  "refused": "A via de serviço fica em branco. De manhã, alguém telefona de unidade desocupada para perguntar se a ordem ainda vale.",
-  "police": "A porta fica aberta para o agente fotografar a folha de portaria. O relatório cita a porta dos fundos.",
-  "released": "Ivy muda a fechadura e liga da portaria. Uma linha começa a tocar no apartamento vazio.",
-  "accomplice": "A entrega é paga. A folha de portaria fica com o cliente. No livro da oficina consta uma encomenda concluída."
+  "shot_guilty": "O tiro corta a fita. A folha da portaria fica no balcão, e a vistoria vai ser cancelada. Mesmo assim, um telefone aparece escrito na página depois que fecharam o livro.",
+  "shot_innocent": "O som da fita corta. A campainha toca de novo, com a porta já aberta. A polícia leva a folha da portaria e lacra o balcão.",
+  "refused": "A ficha de serviço fica em branco. De manhã, alguém liga do apartamento vazio para perguntar se o serviço ainda está de pé.",
+  "police": "Você deixa a porta aberta para o policial fotografar a folha da portaria. O relatório fala da porta dos fundos.",
+  "released": "Ivy troca a fechadura e liga da portaria. No apartamento vazio, um telefone começa a tocar.",
+  "accomplice": "Ivy paga e leva a peça limpa, com a folha da portaria. No livro da oficina, fica só mais um serviço concluído."
 }

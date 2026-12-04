@@ -3,7 +3,7 @@
   "id": "rec_tio_rook_portao",
   "from": "Tio",
   "tone": "estranho",
-  "text": "Tá ouvindo o fim do anúncio? Esse silêncio é meu. Se vier mais alguma coisa depois dele, desliga o aparelho e escreve a hora.",
+  "text": "Tá ouvindo o fim deste recado? Esse silêncio aí sou eu, garoto. Se vier mais alguma coisa depois dele, qualquer barulho, desliga a secretária e escreve a hora num papel. Não escuta até o fim.",
   "trigger": {
     "flag": "feito_rook_portao"
   }

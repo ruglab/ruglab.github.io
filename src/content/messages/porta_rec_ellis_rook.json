@@ -3,7 +3,7 @@
   "id": "porta_rec_ellis_rook",
   "from": "Rook Salvage",
   "tone": "oficial",
-  "text": "Aqui é da balança. A ficha foi junto no relatório. A câmera da etiqueta não aparece na lista.",
+  "text": "Aqui é da balança da Rook Salvage. O relatório da clínica foi junto com a ocorrência, como o senhor pediu. Só uma coisa: a câmera daquela etiqueta não aparece na lista de equipamento que a polícia levou. Sumiu. Bom dia.",
   "trigger": {
     "flag": "denunciou_ellis_rook"
   }

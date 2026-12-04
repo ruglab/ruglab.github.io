@@ -1,29 +1,29 @@
 -> recepcao
 
 === recepcao ===
-Glen Shale. Vim pela ordem do balcão. # speaker:glen_shale # mood:neutral
-Me emprestaram o tapete de degrau pra obra. Voltou coberto de terra. # speaker:glen_shale # mood:neutral
-A ficha cabe no vão do balcão. # speaker:narrador # mood:neutral
-* [Perguntar sobre a mancha]
-    A guia de material confirma a devolução. # speaker:glen_shale # mood:neutral
+Glen Shale, bom dia. Esse tapete nem é meu, e é por isso que eu tô com pressa. # speaker:glen_shale # mood:neutral
+Me emprestaram pra forrar o degrau da obra. Voltou coberto de terra e o dono quer de volta. # speaker:glen_shale # mood:neutral
+Ele gira um rolo de fita no pulso e olha o tapete com cara de culpa. # speaker:narrador # mood:neutral
+* [Perguntar da mancha]
+    Terra da obra mesmo. A guia de material mostra que eu devolvi no dia certo. # speaker:glen_shale # mood:neutral
     -> bancada
-* [Pedir documento]
-    A guia de material confirma a devolução. # speaker:glen_shale # mood:neutral
+* [Pedir comprovante]
+    Tá aqui a guia de material, com a data da devolução. Só falta ele voltar limpo. # speaker:glen_shale # mood:neutral
     -> bancada
-* [Comentar o recorte]
-    A próxima vez eu peço papelão. O papelão não manda ficha. # speaker:glen_shale # mood:neutral
+* [Falar do jornal]
+    Da próxima vez eu forro o degrau com papelão. Papelão não manda cobrança. # speaker:glen_shale # mood:neutral
     -> bancada
-* [Ficar em silêncio]
-    Glen espera com a ficha por cima da peça. # speaker:narrador # mood:neutral
+* [Ficar calado]
+    Glen espera, desenrolando e enrolando a mesma ponta de fita. # speaker:narrador # mood:neutral
     -> bancada
 
 === bancada ===
-A ordem segue aberta para a bancada. # speaker:narrador # mood:neutral
+O tapete vai pra bancada. O relógio começa a correr. # speaker:narrador # mood:neutral
 -> END
 
 === entrega ===
-A porta volta ao quadro no horário da entrega. # speaker:narrador # mood:neutral
-A próxima vez eu peço papelão. O papelão não manda ficha. # speaker:glen_shale # mood:neutral
-As duas vias ficam lado a lado no balcão. # speaker:narrador # mood:neutral
-O som da campainha some do áudio. # speaker:narrador # mood:neutral
+Na hora combinada, a jaqueta terracota de Glen aparece de novo no monitor da porta. # speaker:narrador # mood:neutral
+Da próxima vez é papelão. Papelão não manda cobrança. Me dá o recibo pra mostrar pro dono? # speaker:glen_shale # mood:neutral
+O recibo dele e a cópia amarela ficam lado a lado no balcão. # speaker:narrador # mood:neutral
+A campainha toca quando ele sai, mas no vídeo não sai som nenhum. # speaker:narrador # mood:neutral
 -> END

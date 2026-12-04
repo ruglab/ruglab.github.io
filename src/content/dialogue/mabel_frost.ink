@@ -1,30 +1,30 @@
 -> recepcao
 
 === recepcao ===
-Tem um retrato da vitrine no verso do orçamento. # speaker:mabel_frost # mood:neutral
-É pó do filtro da televisão na vitrine. # speaker:mabel_frost # mood:neutral
-A ficha cabe no vão do balcão. # speaker:narrador # mood:neutral
-* [Perguntar sobre a mancha]
-    Quando batem o filtro, o pó cai todo de um lado. # speaker:mabel_frost # mood:neutral
+Oi, querido. Mabel, da Frost Television. Atrás do orçamento tem uma foto da vitrine, de brinde. # speaker:mabel_frost # mood:neutral
+É pó do filtro da televisão da vitrine. Ela fica ligada o dia todo pra chamar freguês. # speaker:mabel_frost # mood:neutral
+Mabel passa a ficha pela fresta. No bolso do colete, aparece um controle remoto sem pilha. # speaker:narrador # mood:neutral
+* [Perguntar da mancha]
+    Quando batem o filtro, o pó cai todo pra um lado. Freguês mesmo, só entrou um. Perguntou a hora. # speaker:mabel_frost # mood:neutral
     -> bancada
-* [Pedir documento]
-    Se o carimbo borrar, dá pra ler pelo espelho da caixa. # speaker:mabel_frost # mood:neutral
-    A haste dos óculos tem um traço de giz atrás da orelha. # speaker:narrador # mood:neutral # tell:giz_orelha
+* [Pedir comprovante]
+    Se o carimbo borrar, lê pelo espelho da caixa. Essa dica eu nem cobro. # speaker:mabel_frost # mood:neutral
+    Atrás da orelha, a haste dos óculos dela tem um risco branco de giz, desses de marcar bancada. # speaker:narrador # mood:neutral # tell:giz_orelha
     -> bancada
-* [Comentar o recorte]
-    A notícia da loja é da filial. A minha só vende o que liga. # speaker:mabel_frost # mood:neutral
+* [Falar do jornal]
+    Essa notícia é da filial, não da minha loja. Eu só vendo o que liga. # speaker:mabel_frost # mood:neutral
     -> bancada
-* [Ficar em silêncio]
-    Mabel coça a haste dos óculos com o estojo aberto. # speaker:narrador # mood:neutral
+* [Ficar calado]
+    Mabel coça a orelha com a haste dos óculos. O estojo aberto no colete solta um pó branco. # speaker:narrador # mood:neutral
     -> bancada
 
 === bancada ===
-A ordem segue aberta para a bancada. # speaker:narrador # mood:neutral
+O capacho vai pra bancada. A poeira cinza sobe em nuvem quando você sacode. # speaker:narrador # mood:neutral
 -> END
 
 === entrega ===
-A porta volta ao quadro no horário da entrega. # speaker:narrador # mood:neutral
-O controle fica comigo. Tenho que pôr outra etiqueta no botão de ligar. # speaker:mabel_frost # mood:neutral
-As duas vias ficam lado a lado no balcão. # speaker:narrador # mood:neutral
-O som da campainha some do áudio. # speaker:narrador # mood:neutral
+Na hora marcada, Mabel aparece no vidro, ainda com o controle no bolso. # speaker:narrador # mood:neutral
+O controle fica comigo. Preciso trocar a etiqueta do botão de ligar. Ela vive sumindo, sabe? # speaker:mabel_frost # mood:neutral
+A ficha e o recibo ficam lado a lado. Ela soma os valores de cabeça antes de pagar. # speaker:narrador # mood:neutral
+A campainha toca de novo. Na fita, o som não vem. # speaker:narrador # mood:neutral
 -> END

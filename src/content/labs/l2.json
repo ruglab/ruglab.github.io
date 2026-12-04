@@ -4,8 +4,8 @@
   "level": 2,
   "name": "Lavanderia de tapetes",
   "price": 2600,
-  "description": "Dois postos de lavagem, tanque largo e piso de cerâmica. Deixe uma peça secando enquanto recebe a outra.",
-  "effect": "Cerâmica; 2 bancadas; secagem mais rápida.",
-  "camera": "Quadro mais estável congela barro, fitas de manutenção e texturas.",
-  "risk": "Dois prazos podem correr juntos."
+  "description": "LAVANDERIA DE TAPETES. Dois postos, tanque largo, piso de cerâmica. Um tapete seca enquanto você recebe o próximo!",
+  "effect": "Piso de cerâmica, 2 bancadas e secagem mais rápida.",
+  "camera": "Imagem mais firme: barro, fitas de conserto e a textura do tecido ficam nítidos.",
+  "risk": "Com dois tapetes na casa, dois prazos podem correr ao mesmo tempo."
 }

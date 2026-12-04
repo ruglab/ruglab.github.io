@@ -3,8 +3,8 @@
   "id": "porta_liberou_ellis_rook",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Monitor volta à cabine coberto por lona",
-  "body": "A Rook Salvage guardou o aparelho após remarcar a vistoria. A etiqueta patrimonial saiu em envelope de papel.",
+  "headline": "Rook Salvage cobre com lona o monitor que falhou",
+  "body": "Ellis Rook remarcou a vistoria da seguradora e guardou o monitor na cabine da balança, coberto por uma lona. A etiqueta de inventário do aparelho foi para um envelope de papel pardo. Ellis diz que só vende depois de achar o manual.",
   "trigger": {
     "flag": "liberou_ellis_rook"
   }

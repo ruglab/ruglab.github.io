@@ -1,8 +1,8 @@
 {
   "collection": "mysteries",
   "id": "mist_agiota",
-  "title": "Livro de cobrança",
-  "summary": "Benny cobra uma dívida que passa de uma via para outra. Vance pagou pelo malote. O tio continuou assinando depois da data em que os dois fecharam as contas.",
+  "title": "A dívida do tio",
+  "summary": "Benny Slate diz que o tio morreu devendo. Os recibos contam outra história: a mesma dívida aparece em mais de uma cópia, Vance comprou uma caixa cheia deles, e a assinatura do tio continua aparecendo depois que as contas foram fechadas.",
   "steps": [
     "rec_benny_dia_2",
     "slate_escritorio",
@@ -13,5 +13,5 @@
     "vhs_baixa",
     "rec_benny_dia_30"
   ],
-  "ending": "As três vias mostram uma parcela só. Benny recolhe o que assinou e reconhece a baixa da conta original. A via de carbono fica na gaveta, com outro mês no cabeçalho."
+  "ending": "As três cópias provam que era uma parcela só, cobrada três vezes. Benny recolhe os papéis que assinou e admite que a conta original já estava paga. Na gaveta fica a cópia em carbono, com outro mês no cabeçalho."
 }

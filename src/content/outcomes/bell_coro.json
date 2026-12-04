@@ -3,10 +3,10 @@
   "collection": "outcomes",
   "case": "bell_coro",
   "client": "silas_bell",
-  "shot_guilty": "O estampido corta a fita. O jornal publica outra data sobre o patamar do coro. O substituto de Amos recebe a ordem de não subir. O ensaio muda para o térreo.",
-  "shot_innocent": "Um estampido. A via cai da mão de Silas. Horas depois, a polícia recolhe o papel e a fita.",
-  "refused": "A ficha volta pelo vão. A encomenda segue para torre da paróquia. O fecho e a ordem de reparo sai junto com a peça.",
-  "police": "A viatura pede o fecho e a ordem de reparo. Na fita, um agente dita o endereço de torre da paróquia ao rádio.",
-  "released": "O substituto de Amos falta ao ensaio do sábado. Sua assinatura ficou na lista junto à torre.",
-  "accomplice": "O dinheiro vem inteiro e em dinheiro vivo. A próxima ficha chega de torre da paróquia já com o nome da oficina."
+  "shot_guilty": "O tiro corta a fita. No dia seguinte, o jornal muda a data da queda no coro. O substituto de Amos fica proibido de subir, e o ensaio desce para o térreo. Ele não vai cair.",
+  "shot_innocent": "Um estampido. O papel cai da mão de Silas e escorrega pela soleira. Horas depois, a polícia leva o papel e a fita da porta.",
+  "refused": "Você devolve a ficha pela fresta. Silas leva a passadeira de volta para a torre, com o botão riscado e a ordem de conserto. Alguém ainda vai subir aquela escada.",
+  "police": "A viatura chega e pede o botão riscado e a ordem de conserto. Na fita, um policial lê no rádio o endereço da torre da paróquia.",
+  "released": "No sábado, o substituto de Amos não aparece no ensaio. A assinatura dele continua na lista pregada ao pé da torre.",
+  "accomplice": "Silas paga tudo, em dinheiro vivo. A próxima ficha da paróquia já chega com o nome da oficina datilografado."
 }

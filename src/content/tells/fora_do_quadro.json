@@ -2,8 +2,8 @@
   "id": "fora_do_quadro",
   "collection": "tells",
   "category": "behavior",
-  "inspect": "Quando a luz da câmera acende, ela se aproxima até ficar sem rosto no quadro.",
-  "innocentExplanation": "O alto-falante fica no batente. Ela repete o pedido sem sair do mesmo lugar quando a luz apaga.",
-  "spriteHint": "Cortar o topo da silhueta no quadro.",
+  "inspect": "Quando a luz da câmera acende, ela chega tão perto da porta que o rosto sai da imagem.",
+  "innocentExplanation": "O interfone fica no alto do batente. Com a luz apagada, ela fala do mesmo lugar.",
+  "spriteHint": "Silhueta com a cabeça cortada pelo topo da imagem.",
   "minLab": 0
 }

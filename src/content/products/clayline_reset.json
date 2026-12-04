@@ -4,7 +4,7 @@
   "name": "Clayline Reset",
   "level": 2,
   "price": 69,
-  "description": "CLAYLINE. A passadeira voltou da obra? Peça refil pelo fax.",
-  "effect": "Aumenta o desprendimento de argila da trama.",
-  "risk": "Satura rápido em peças já encharcadas."
+  "description": "CLAYLINE. O tapete voltou da obra cheio de barro? Peça o refil pelo fax!",
+  "effect": "Solta a argila presa na trama.",
+  "risk": "Rende pouco em tapete já encharcado."
 }

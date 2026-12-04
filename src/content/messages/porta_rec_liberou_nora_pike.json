@@ -2,7 +2,7 @@
   "collection": "messages",
   "id": "porta_rec_liberou_nora_pike",
   "from": "Pike Funeral Home",
-  "text": "Ligaram pelo segundo nome na mesma matrícula. A próxima ficha veio assinada Clara.",
+  "text": "Pike Funeral Home. Ligaram de novo pela mesma transferência, mas com outro nome no mesmo número de registro. A guia nova veio assinada por uma tal de Clara. Só avisando, caso ela apareça aí.",
   "tone": "estranho",
   "trigger": {
     "flag": "liberou_nora_pike"

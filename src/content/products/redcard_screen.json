@@ -4,7 +4,7 @@
   "name": "Redcard Screen",
   "level": 1,
   "price": 48,
-  "description": "REDCARD. Uma cor no teste. Anote o resto na ficha.",
-  "effect": "Sinaliza presença de sangue no teste estilizado.",
-  "risk": "A leitura isolada carece de origem e horário."
+  "description": "REDCARD. Uma cor no teste. O resto, você anota.",
+  "effect": "Mostra se tem sangue na mancha.",
+  "risk": "Sozinho, o teste não diz de onde o sangue veio nem a que horas."
 }

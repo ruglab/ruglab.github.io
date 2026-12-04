@@ -3,7 +3,7 @@
   "id": "rec_engano_3",
   "from": "Linha sem identificação",
   "tone": "estranho",
-  "text": "Aqui é da Frost? A TV tá fora do ar, mas por um segundo apareceu a minha cozinha. Eu tava na sala.",
+  "text": "Alô, é da loja da Frost? Minha TV saiu do ar, mas por um segundo apareceu a minha cozinha na tela, com a luz acesa. Só que eu tava na sala, e a luz da cozinha tava apagada. Isso tem conserto?",
   "trigger": {
     "day": 3
   }

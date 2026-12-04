@@ -3,7 +3,7 @@
   "id": "rec_knox_tiragem",
   "from": "Lester Knox",
   "tone": "estranho",
-  "text": "O distribuidor recolheu tudo menos um pedaço da página de classificados. Tem um quarto pra alugar e o telefone é o da banca.",
+  "text": "Lester da banca. Manchete: distribuidor recolhe a edição inteira. Só ficou um pedaço da página de classificados, preso no arame. Tem um anúncio de quarto pra alugar, e o telefone é o da minha banca. Eu não aluguei quarto nenhum.",
   "trigger": {
     "after": "knox_tiragem"
   }

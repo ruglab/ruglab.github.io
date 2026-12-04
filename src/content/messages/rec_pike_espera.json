@@ -3,7 +3,7 @@
   "id": "rec_pike_espera",
   "from": "Nora Pike",
   "tone": "oficial",
-  "text": "A sala abre às oito. Vou escrever que houve atraso da companhia elétrica. Se vier alguém com senha, pede pra ligar no plantão.",
+  "text": "Aqui é a Nora Pike, da funerária. A sala só abre às oito. Vou escrever no livro que houve atraso da companhia elétrica. Se aparecer alguém com senha de retirada, peça pra ligar no plantão. Não deixe ninguém esperando aí.",
   "trigger": {
     "after": "pike_espera"
   }

@@ -3,8 +3,8 @@
   "id": "frost_demonstracao",
   "client": "mabel_frost",
   "title": "A vitrine fora do ar",
-  "claim": "É poeira de vitrine. A televisão fica ligada pra chamar freguês. Freguês mesmo, só entrou um e perguntou a hora.",
-  "truth": "Mabel bateu o filtro do mostruário sobre o capacho. As marcas redondas são dos pés de três televisores.",
+  "claim": "É poeira de vitrine, só isso. Deixo a televisão ligada pra chamar freguês. Freguês mesmo só entrou um, e foi pra perguntar a hora.",
+  "truth": "Mabel bateu o filtro empoeirado do mostruário em cima do capacho. As marcas redondas são dos pés de três televisores que ficaram apoiados nele.",
   "night": false,
   "minLevel": 1,
   "weight": 1.4,
@@ -24,8 +24,8 @@
     "rec_frost_demonstracao"
   ],
   "verdicts": {
-    "clean": "Mabel paga com troco certo e vira a etiqueta da vitrine para ABERTO.",
-    "traces": "Ela esfrega um canto com o polegar e pega de volta o capacho pelo lado limpo.",
-    "visible": "A etiqueta volta para FECHADO. Ela estende jornal sobre a poeira e leva a peça."
+    "clean": "Mabel paga com o troco certo e vira a placa da vitrine pra ABERTO.",
+    "traces": "Mabel esfrega um canto com o polegar e pega o capacho pelo lado limpo.",
+    "visible": "A placa volta pra FECHADO. Mabel forra a poeira com jornal e leva o capacho."
   }
 }

@@ -4,7 +4,7 @@
   "client": "ventura",
   "title": "Vinho tinto no escritório",
   "claim": "Uma garrafa de vinho caiu durante uma reunião. Preciso do tapete limpo antes das seis. Pago o triplo.",
-  "truth": "A reunião terminou mal para o sócio dele. O tapete foi arrastado com o corpo até o elevador de serviço.",
+  "truth": "A reunião terminou mal para o sócio dele, Oscar Pratt. O tapete serviu para arrastar o corpo até o elevador de serviço do prédio.",
   "night": true,
   "minLevel": 1,
   "weight": 1.2,
@@ -28,9 +28,9 @@
     "priorWipe": 0.5
   },
   "verdicts": {
-    "clean": "Ele apagou a lanterna, sorriu e pagou sem contar as notas. \"O senhor tem futuro.\"",
-    "traces": "A lanterna acendeu azul na borda. Ele pagou metade e anotou o endereço da oficina.",
-    "visible": "Ele olhou a mancha por muito tempo. Não pagou. Disse que volta para conversar."
+    "clean": "Ele apaga a lanterna, sorri e paga sem contar as notas. \"O senhor tem futuro.\"",
+    "traces": "A lanterna acende azul na borda. Ele paga metade e anota o endereço da oficina.",
+    "visible": "Ele olha a mancha por muito tempo. Não paga. Diz que volta para conversar."
   },
   "unlocks": [
     "msg_ventura_obrigado",

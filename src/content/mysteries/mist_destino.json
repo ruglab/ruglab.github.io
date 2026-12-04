@@ -2,7 +2,7 @@
   "collection": "mysteries",
   "id": "mist_destino",
   "title": "A segunda chamada",
-  "summary": "Uma unidade vazia na March Court chama a portaria. Na mesma ligação, alguém pede à funerária que confirme o endereço de uma transferência que ainda está no livro.",
+  "summary": "Um apartamento vazio da March Court liga para a portaria. Na mesma ligação, alguém pede à funerária Pike que confirme o endereço de uma transferência que ainda nem saiu do livro.",
   "steps": [
     "march_elevador",
     "recorte_ramal",
@@ -13,5 +13,5 @@
     "recorte_portaria",
     "vhs_andar"
   ],
-  "ending": "O endereço que faltava na ficha da Pike é o do apartamento vazio. Ao chegar lá, Ivy encontra a porta aberta e o livro de portaria sobre um banco. A próxima linha é a da oficina."
+  "ending": "O endereço que faltava no papel da Pike é o do apartamento vazio. Quando Ivy chega lá, a porta está aberta e o livro da portaria está sobre um banco. A próxima linha a ser preenchida é a da oficina."
 }

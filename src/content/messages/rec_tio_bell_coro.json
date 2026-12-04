@@ -3,7 +3,7 @@
   "id": "rec_tio_bell_coro",
   "from": "Tio",
   "tone": "estranho",
-  "text": "O Silas escuta o badalo pelo corrimão. Você, quando era pequeno, só encostava pra tirar a poeira do dedo. Era mais sensato.",
+  "text": "Garoto, é o tio. O Silas escuta o badalo encostando a mão no corrimão da torre. Você, pequeno, só encostava ali pra limpar a poeira do dedo na calça. Era mais esperto que ele. ...Ainda é?",
   "trigger": {
     "flag": "feito_bell_coro"
   }

@@ -16,7 +16,7 @@
   "tells": [
     "ficha_desligada"
   ],
-  "alibi": "Ivy procura a irmã Elaine Mercer e reconhece o ramal do apartamento que ela desocupou.",
+  "alibi": "Ivy procura a irmã, Elaine Mercer. Ela reconhece o ramal da ficha: é o telefone do apartamento que Elaine desocupou.",
   "case": "march_elevador",
   "returns": []
 }

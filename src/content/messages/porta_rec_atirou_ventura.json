@@ -2,7 +2,7 @@
   "collection": "messages",
   "id": "porta_rec_atirou_ventura",
   "from": "Portaria do escritório",
-  "text": "O elevador ficou parado o resto da manhã. A próxima pessoa da lista assinou na portaria e voltou pra casa.",
+  "text": "Bom dia, aqui é da portaria do escritório. O elevador de serviço ficou parado o resto da manhã. A próxima pessoa da agenda do senhor Vance assinou aqui embaixo, esperou um pouco e voltou pra casa. Inteira. Achei que o senhor ia querer saber.",
   "tone": "estranho",
   "trigger": {
     "flag": "atirou_ventura"

@@ -19,7 +19,7 @@
     "estacao_oculta",
     "conta_dobro"
   ],
-  "alibi": "O entregador derrubou tinta de carimbo no carro.",
+  "alibi": "O entregador derrubou tinta de carimbo no carro e o capacho bebeu tudo. Coisa boba, mas preciso dele hoje.",
   "returns": [],
   "returnOf": "benny_slate",
   "trigger": {
@@ -34,23 +34,23 @@
       "age": 0.19
     },
     "soil": "clay",
-    "link": "Duas vias de cobrança vieram juntas no envelope do porteiro desaparecido."
+    "link": "As duas cópias da cobrança vieram juntas no envelope do porteiro que desapareceu."
   },
   "evidence": [
     {
       "tell": "carbono_selo",
       "source": "porta_indice_nash",
-      "observe": "A guia de retirada da caixa de Gordon Nash tem assinatura de Benny e o selo da estação de carga."
+      "observe": "A guia de retirada da caixa de Gordon Nash tem a assinatura de Benny e o carimbo da estação de carga."
     },
     {
       "tell": "estacao_oculta",
       "source": "benny_slate",
-      "observe": "Na conversa da ficha, Benny pede para omitir a estação de carga antes que alguém leia a guia."
+      "observe": "Enquanto a ficha é preenchida, Benny pede para deixar em branco o local da retirada: a estação de carga."
     },
     {
       "tell": "conta_dobro",
       "source": "slate_escritorio",
-      "observe": "As duas quantias têm vias diferentes. A de Gordon tem hora posterior à sua última entrada na portaria."
+      "observe": "Ele paga com dois maços, cada um com seu recibo. O de Gordon tem hora depois da última vez que Gordon passou pela portaria."
     }
   ]
 }

@@ -1,29 +1,29 @@
 -> recepcao
 
 === recepcao ===
-Errol Sheath. Vim pela ordem do balcão. # speaker:errol_sheath # mood:neutral
-O tingimento transferiu da manta para a passadeira. # speaker:errol_sheath # mood:neutral
-A ficha cabe no vão do balcão. # speaker:narrador # mood:neutral
-* [Perguntar sobre a mancha]
-    A amostra da manta conserva o mesmo pigmento. # speaker:errol_sheath # mood:neutral
+Errol Sheath, da tecelagem. Bom dia. Vou precisar de recibo discriminado, tá? # speaker:errol_sheath # mood:neutral
+Uma manta nova ficou dobrada em cima da passadeira e soltou tinta. Manchou tudo. # speaker:errol_sheath # mood:neutral
+Ele abre a caixa de amostras e mostra um retalho exatamente da cor da mancha. # speaker:narrador # mood:neutral
+* [Perguntar da mancha]
+    É o tingimento da manta. O retalho que eu trouxe tem o mesmo pigmento, pode comparar. # speaker:errol_sheath # mood:neutral
     -> bancada
-* [Pedir documento]
-    A amostra da manta conserva o mesmo pigmento. # speaker:errol_sheath # mood:neutral
+* [Pedir comprovante]
+    Tá aqui a amostra do lote, com etiqueta e tudo. O pigmento bate com a mancha. # speaker:errol_sheath # mood:neutral
     -> bancada
-* [Comentar o recorte]
-    Se achar uma ponta azul, eu preciso pra conferir o lote. # speaker:errol_sheath # mood:neutral
+* [Falar do jornal]
+    Se aparecer uma ponta de fio azul no meio da sujeira, guarda pra mim. Preciso conferir o lote. # speaker:errol_sheath # mood:neutral
     -> bancada
-* [Ficar em silêncio]
-    Errol espera com a ficha por cima da peça. # speaker:narrador # mood:neutral
+* [Ficar calado]
+    Errol espera, passando o polegar no retalho como quem conta fios. # speaker:narrador # mood:neutral
     -> bancada
 
 === bancada ===
-A ordem segue aberta para a bancada. # speaker:narrador # mood:neutral
+O tapete vai pra bancada. O relógio começa a correr. # speaker:narrador # mood:neutral
 -> END
 
 === entrega ===
-A porta volta ao quadro no horário da entrega. # speaker:narrador # mood:neutral
-Se achar uma ponta azul, eu preciso pra conferir o lote. # speaker:errol_sheath # mood:neutral
-As duas vias ficam lado a lado no balcão. # speaker:narrador # mood:neutral
-O som da campainha some do áudio. # speaker:narrador # mood:neutral
+Na hora combinada, a camisa xadrez de Errol aparece de novo no monitor da porta. # speaker:narrador # mood:neutral
+Achou alguma ponta de fio azul? Se achou, eu preciso dela pra conferir o lote. # speaker:errol_sheath # mood:neutral
+O recibo dele e a cópia amarela ficam lado a lado no balcão. # speaker:narrador # mood:neutral
+A campainha toca quando ele sai, mas no vídeo não sai som nenhum. # speaker:narrador # mood:neutral
 -> END

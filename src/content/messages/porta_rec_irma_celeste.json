@@ -3,7 +3,7 @@
   "id": "porta_rec_irma_celeste",
   "from": "Secretaria da paróquia",
   "tone": "oficial",
-  "text": "É da secretaria. A folha da missa continua com a data anterior. A via nova segue presa na prancheta.",
+  "text": "Paz e bem, aqui é da secretaria. A folha da missa continua com a data antiga, mesmo depois da polícia. A folha nova, já corrigida, ficou presa na prancheta do delegado e ninguém devolve. Até domingo, se Deus quiser.",
   "trigger": {
     "flag": "denunciou_irma_celeste"
   }

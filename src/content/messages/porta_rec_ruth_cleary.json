@@ -3,7 +3,7 @@
   "id": "porta_rec_ruth_cleary",
   "from": "Starlight Motel",
   "tone": "oficial",
-  "text": "Aqui é do caixa. Vieram com uma prancheta. Separaram as vias pela cor.",
+  "text": "Aqui é do caixa do Starlight. Vieram dois policiais com uma prancheta e separaram as cópias dos recibos pela cor: branca, amarela, azul. Ficaram mais tempo olhando a amarela. Tchau.",
   "trigger": {
     "flag": "denunciou_ruth_cleary"
   }
