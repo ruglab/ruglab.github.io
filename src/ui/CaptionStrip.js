@@ -90,19 +90,41 @@ export class CaptionStrip {
   }
 }
 
-// The uncle's tutorial tape: a small VHS note under the shelf, never blocking the door captions.
+// The uncle's tutorial tape plays on a small CRT TV parked on the floor at the left of the
+// workshop. Only the knob ("Pular fita") takes clicks: the set never steals a tool stroke, and it
+// dims itself while the tool works underneath it.
 export class TapeNote {
   constructor() {
     const el = this.element = document.createElement('aside');
-    el.className = 'tape-note'; el.hidden = true;
-    el.innerHTML = '<header><span class="tape-rec">▶ FITA DO TIO</span><button type="button" class="tape-skip">Pular fita</button></header><p></p><small></small>';
+    el.className = 'tape-note crt-tv'; el.hidden = true; el.setAttribute('aria-live', 'polite');
+    el.innerHTML = '<div class="crt-case"><div class="crt-screen"><span class="tape-rec">▶ FITA DO TIO</span><p></p><small></small><i class="crt-glare" aria-hidden="true"></i></div>'
+      + '<div class="crt-panel"><b class="crt-brand">SEMP·TV</b><span class="crt-led" aria-hidden="true"></span><button type="button" class="tape-skip" title="Pular fita">⏏ Pular</button></div></div>'
+      + '<div class="crt-feet" aria-hidden="true"></div>';
     document.body.append(el);
     this.text = el.querySelector('p'); this.hint = el.querySelector('small');
-    el.querySelector('.tape-skip').onclick = () => this.onSkip?.();
+    el.querySelector('.tape-skip').onclick = (e) => { e.stopPropagation(); this.onSkip?.(); };
   }
   show(text, { speaker = 'tio', waiting = '' } = {}) {
-    this.element.hidden = false; this.element.dataset.speaker = speaker;
-    this.text.textContent = text; this.hint.textContent = waiting;
+    const el = this.element, changed = this.text.dataset.full !== text;
+    el.hidden = false; el.dataset.speaker = speaker;
+    this.hint.textContent = waiting;
+    if (!changed) return;
+    el.classList.remove('is-flick'); void el.offsetWidth; el.classList.add('is-flick');
+    // Typed onto the screen like a captioned tape: easier to follow than a block appearing.
+    clearInterval(this.timer); let n = 0; this.text.textContent = '';
+    this.text.dataset.full = text;
+    this.timer = setInterval(() => {
+      n += 2; this.text.textContent = text.slice(0, n);
+      if (n % 6 === 0) tapeSfx.hover();
+      if (n >= text.length) clearInterval(this.timer);
+    }, 2000 / 44);
   }
-  hide() { this.element.hidden = true; }
+  hide() { this.element.hidden = true; clearInterval(this.timer); this.text.dataset.full = ''; }
+  // Called by the scene: fade the set while the tool is working under it.
+  shade(x, y, active) {
+    const el = this.element; if (el.hidden) return;
+    const r = this.rect && this.rectAt === innerWidth + 'x' + innerHeight ? this.rect : (this.rectAt = innerWidth + 'x' + innerHeight, this.rect = el.getBoundingClientRect());
+    const under = active && x > r.left - 40 && x < r.right + 40 && y > r.top - 40 && y < r.bottom + 40;
+    if (under !== this.under) { this.under = under; el.classList.toggle('is-under', under); }
+  }
 }

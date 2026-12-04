@@ -1,5 +1,6 @@
 import { soilScale } from '../rug/JobProgress.js';
 import { GAME_CONFIG } from '../core/GameConfig.js';
+import { tapeSfx } from '../audio/TapeSfx.js';
 
 // Read-only guidance. It never changes the simulation: it marks where the player is stuck
 // and where the last unfinished area is, with a shape (dashed ring) plus text, not color alone.
@@ -23,6 +24,7 @@ export class GuidanceMarks {
 
   reset() {
     this.struggle = 0; this.hint = null; this.finder = null; this.clock = 0; this.idle = 0;
+    this.bursts = []; this.prevSpots = null; this.streak = 0; this.streakAge = 9;
     this.graphics?.clear(); this.label?.setVisible(false);
   }
 
@@ -48,6 +50,7 @@ export class GuidanceMarks {
       if (this.hint.age > G.hintSeconds || s.soap[i] > .02) this.hint = null;
     }
     this.idle = c.down ? 0 : this.idle + dt;
+    this.frameDt = dt; this.streakAge += dt; if (this.streakAge > 2.5) this.streak = 0;
     this.draw();
   }
 
@@ -72,6 +75,7 @@ export class GuidanceMarks {
 
   // The last few percent: mark the largest remaining cluster, sized for a fingertip.
   setSummary(summary) {
+    this.celebrate(summary);
     this.summary = summary;
     if (!summary.hotspot || summary.share > G.finderShare || summary.share === 0) { this.finder = null; return; }
     const kind = ['stain', 'dirt', 'rinse', 'wet'].find((k) => summary.counts[k] > 0);
@@ -81,6 +85,39 @@ export class GuidanceMarks {
   // Residue markers: once most of the rug is done, every remaining patch pulses softly in the
   // colour of what it still needs (red stain, amber dirt, violet product, blue water). Faint
   // while a tool is pressed, clearer as soon as the player lifts it to look.
+  // Every marked patch that disappears between two scans pops: ring, sparks and a bell.
+  celebrate(summary) {
+    const before = this.prevSpots, now = summary.spots || [];
+    this.prevSpots = now;
+    if (!before || summary.share > G.celebrateShare || !this.scene.controller.down) return;
+    let popped = 0;
+    for (const spot of before) {
+      if (now.some((n) => Math.abs(n.x - spot.x) <= 6 && Math.abs(n.y - spot.y) <= 6)) continue;
+      if (popped++ >= 3) break;
+      this.bursts.push({ x: spot.x, y: spot.y, r: Math.max(6, Math.sqrt(spot.count / Math.PI) * 1.4), age: 0, seed: Math.random() * 6 });
+      if (this.bursts.length > 12) this.bursts.shift();
+      tapeSfx.spotClean(this.streak);
+      this.streak = Math.min(9, this.streak + 1); this.streakAge = 0;
+    }
+  }
+
+  drawBursts(g, cell, dt) {
+    if (!this.bursts.length) return;
+    const b = this.scene.rugBounds, s = this.scene.simulation, rowH = b.height / s.height, saved = g.alpha;
+    g.setAlpha(1);
+    this.bursts = this.bursts.filter((p) => (p.age += dt) < .7);
+    for (const p of this.bursts) {
+      const k = p.age / .7, x = b.x + (p.x + .5) * cell, y = b.y + (p.y + .5) * rowH, r = p.r * cell * (.6 + k * 1.3);
+      g.lineStyle(3 * (1 - k) + 1, 0xfff4c8, 1 - k); g.strokeCircle(x, y, r);
+      g.lineStyle(2, 0x9ff7e4, (1 - k) * .9);
+      for (let n = 0; n < 8; n++) {
+        const a = p.seed + n * Math.PI / 4, inner = r * .7, outer = r * (1.05 + (n % 2) * .35);
+        g.lineBetween(x + Math.cos(a) * inner, y + Math.sin(a) * inner, x + Math.cos(a) * outer, y + Math.sin(a) * outer);
+      }
+    }
+    g.setAlpha(saved);
+  }
+
   drawResidue(g, cell) {
     const spots = this.summary?.spots;
     if (!spots?.length || this.summary.share > G.residueShare) return;
@@ -88,12 +125,13 @@ export class GuidanceMarks {
     const look = Math.min(1, this.idle * 3), base = .28 + look * .55;
     const colors = { blood: 0xff2a3c, stain: 0xff4d6a, dirt: 0xffb43a, rinse: 0xc77dff, wet: 0x4fb4ff };
     const saved = g.alpha; g.setAlpha(1);
-    for (const spot of spots) {
+    // Strokes only: filled circles are triangulated (earcut) every frame, too slow on tablets.
+    for (const spot of spots.length > 28 ? [...spots].sort((p, q) => q.count - p.count).slice(0, 28) : spots) {
       const x = b.x + (spot.x + .5) * cell, y = b.y + (spot.y + .5) * rowH;
       const r = Math.max(9, Math.sqrt(spot.count / Math.PI) * cell * 1.25);
       const pulse = .5 + .5 * Math.sin(this.clock * 3.4 + spot.x * .3 + spot.y * .2);
       const color = colors[spot.kind] || colors.dirt;
-      g.fillStyle(color, (.1 + pulse * .12) * base); g.fillCircle(x, y, r * (1.25 + pulse * .2));
+      g.lineStyle(6, color, (.12 + pulse * .12) * base); g.strokeCircle(x, y, r * (1.2 + pulse * .2));
       g.lineStyle(2.5, color, (.5 + pulse * .4) * base); g.strokeCircle(x, y, r * (1 + pulse * .12));
     }
     g.setAlpha(saved);
@@ -126,6 +164,7 @@ export class GuidanceMarks {
       label = { ...at, text: 'Falta aqui: ' + name + '\n' + tool, alpha: g.alpha };
     } else g.setAlpha(1);
     this.drawResidue(g, cell);
+    this.drawBursts(g, cell, this.frameDt || 0);
     if (!label) { this.label.setVisible(false); return; }
     const small = this.scene.scale.width < 620;
     this.label.setFontSize(small ? '14px' : '18px').setText(label.text).setAlpha(label.alpha).setVisible(true);

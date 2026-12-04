@@ -38,7 +38,8 @@ export class ContactFeedback {
     this.material=contactMaterial(scene.simulation,point.x,point.y);
     if(!this.material.contact && scene.floorSimulation){
       const f=scene.floorSimulation;
-      this.material=contactMaterial(f,p.x/scene.scale.width*f.width,p.y/scene.scale.height*f.height);
+      const w=scene.worldPoint?scene.worldPoint(p):p;
+      this.material=contactMaterial(f,w.x/scene.scale.width*f.width,w.y/scene.scale.height*f.height);
     }
     const m=this.material,tool=c.activeTool;
     const rug = scene.simulation;

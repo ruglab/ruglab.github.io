@@ -130,14 +130,14 @@ export class WorkshopVisuals {
     this.cable.clear();
     if (!controller.enabled) return;
     if (!controller.down && (pointer.wasTouch || !scene.input.manager.isOver)) return;
-    if(this.zones?.some(o=>pointer.x>=o.x&&pointer.x<=o.x+o.width&&pointer.y>=o.y&&pointer.y<=o.y+o.height))return;
+    const world = scene.worldPoint ? scene.worldPoint(pointer) : pointer, x = world.x, y = world.y;
+    if(this.zones?.some(o=>x>=o.x&&x<=o.x+o.width&&y>=o.y&&y<=o.y+o.height))return;
     if (!controller.down && (pointer.y < scene.workArea.top || pointer.y >= scene.workArea.bottom)) {
-      this.orientation.update(pointer.x, pointer.y, controller.activeTool, false, dt);
+      this.orientation.update(x, y, controller.activeTool, false, dt);
       return;
     }
     const tool = controller.activeTool;
     const r = (scene.controller.radiusFor?.(tool)||GAME_CONFIG.toolRadius[tool]) * b.width / scene.simulation.width;
-    const x = pointer.x, y = pointer.y;
     const rotation = this.orientation.update(x, y, tool, controller.down, dt);
     g.setPosition(x, y).setRotation(rotation);
     drawToolModel(g, tool, r, controller.down, this.feedback.reducedMotion?.matches ? 0 : time);

@@ -31,13 +31,14 @@ export class FootageOverlay {
       <div class="footage-roll"></div>
       <div class="footage-osd footage-osd-tl"><span class="osd-mode">▶ PLAY</span><span class="osd-speed">SP</span></div>
       <div class="footage-osd footage-osd-bl"><span class="osd-cam">CAM 02 · OFICINA</span></div>
-      <div class="footage-osd footage-osd-br"><span class="osd-clock"></span></div>
+      <div class="footage-osd footage-osd-br"><span class="osd-zoom" hidden></span><span class="osd-clock"></span></div>
       <div class="footage-osd footage-osd-tr" hidden><span class="osd-deadline"></span></div>`;
     el.querySelector('.footage-grain').style.backgroundImage = `url(${noiseTile()})`;
     document.body.append(el);
     this.modeText = el.querySelector('.osd-mode');
     this.cam = el.querySelector('.osd-cam');
     this.clock = el.querySelector('.osd-clock');
+    this.zoomText = el.querySelector('.osd-zoom');
     this.deadlineBox = el.querySelector('.footage-osd-tr');
     this.deadlineText = el.querySelector('.osd-deadline');
     this.night = null;
@@ -45,6 +46,12 @@ export class FootageOverlay {
     this.tickClock();
     this.clockTimer = setInterval(() => this.tickClock(), 1000);
     this.scheduleAnomaly();
+  }
+
+  setZoom(zoom) {
+    const on = zoom > 1.02;
+    this.zoomText.hidden = !on;
+    if (on) this.zoomText.textContent = `ZOOM ${zoom.toFixed(1)}×`;
   }
 
   setMode(mode) {

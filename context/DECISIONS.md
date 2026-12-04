@@ -187,3 +187,9 @@
 ### ADR-0028 — Dívida do Benny como objetivo da campanha
 
 - 2026-12-04, aceita. A campanha ganha meta e final bom: três parcelas (R$ 600, 1.200 e 1.800) vencem nos dias 3, 6 e 9 e são cobradas do caixa na manhã seguinte (`settleDebt`, puro, em `Campaign.js`). Uma parcela não paga vira juros de 30% na seguinte. Duas faltas, ou a última, levam ao final `cobrado`. Pagar tudo leva a `quitado`, ou a `quitado_atraso` se houve atraso. Os finais vistos ficam em `career.state.endings`. O estado fica em `campaign.debt`, e saves antigos começam sem nada pago.
+
+### ADR-0029 — Câmera com zoom e governador de qualidade
+
+- 2026-12-04, aceita (pedido do dono: zoom/pan limitado; "tá travando em tablet").
+- O zoom é da câmera principal do Phaser (de 1 a `view.maxZoom`), e o pan fica preso à sala. Todos os sistemas leem coordenadas de mundo por `scene.worldPoint(pointer)`; o HUD em DOM não é afetado.
+- `PerfGovernor` começa no modo leve em ponteiro grosso (toque) e cai para ele com FPS abaixo de cerca de 42 por 1,5 s. Não volta atrás durante a sessão. O modo leve troca fidelidade temporal (a água a 22 Hz e o piso podendo correr em câmera lenta) por quadros estáveis. `?lite=1` e `?lite=0` forçam o modo.

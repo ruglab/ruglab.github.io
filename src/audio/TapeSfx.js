@@ -64,6 +64,15 @@ export const tapeSfx = {
     noise(ctx, t, duration, { type: 'highpass', freq: 1200, q: .3, gain: .16, attack: .01, release: .12 });
     tone(ctx, t, duration, { type: 'square', freq: 59.94, to: 59.94, gain: .02 });
   },
+  // A patch of the rug just came clean: a soft bell, climbing a pentatonic step per streak.
+  spotClean(streak = 0) {
+    const ctx = ready(); if (!ctx) return;
+    const t = ctx.currentTime + .01, scale = [0, 2, 4, 7, 9, 12, 14, 16, 19, 21];
+    const f = 880 * 2 ** (scale[Math.min(scale.length - 1, streak)] / 12);
+    tone(ctx, t, .55, { freq: f, gain: .07, attack: .004 });
+    tone(ctx, t, .35, { freq: f * 2.01, gain: .025, attack: .004 });
+    noise(ctx, t, .05, { type: 'highpass', freq: 7000, q: .5, gain: .04, release: .05 });
+  },
   hover() {
     const ctx = ready(); if (!ctx) return;
     noise(ctx, ctx.currentTime, .012, { freq: 6000, q: 5, gain: .05 });
