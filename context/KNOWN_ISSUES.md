@@ -1,5 +1,7 @@
 # Known Issues
 
+- A rodada da issue #22 parou antes de gerar a arte. A leitura voltou a funcionar no clone com a configuração de sandbox que o Diretor agora seleciona. O pedido de arte segue pendente e os registros da primeira tentativa foram preservados.
+
 - Porta v2: os laboratórios mudam câmera e inspeção, mas não o visual da oficina. Ferramentas de trabalho do fax remetem à loja (U). Produtos não têm efeito (F6). Sem voz além dos bipes da legenda.
 - Noite sem visitante devido traz um passante com tapete diurno. `deadline_checked` do tutorial dispara sozinho quando o prazo passa de 5%.
 - Os dois agentes publicam com a mesma conta do GitHub; não há aprovação formal separada nem proteção da `main`. Workflows de CI/Pages aguardam o escopo `workflow`.
@@ -52,3 +54,9 @@ Mitigado custo excessivo de detalhes da espuma e de gestos interpolados. Teste l
 - Entrega noturna (lanterna → cartão de veredito) testada em unidade, mas não percorrida em captura ponta a ponta.
 - Avarias: água que cai num buraco interno escoa para a borda mais próxima, não para o piso sob o buraco. Fios soltos no buraco são só visuais (não seguram água).
 - HUD diegético verificado em 1440×900; outras resoluções e o menu utilitário precisam de revisão visual.
+
+## 2026-12-04
+
+- Layout de celular (abaixo de 720 px) não é suportado pelo HUD de objetos por enquanto. Tablet (1024×768) e PC verificados.
+- Os menus abertos pelo MENU (oficina, serviços, galeria) ainda usam o visual antigo de painel.
+- As trilhas novas são sintetizadas e foram verificadas só no código e na troca de modo. Falta escuta.

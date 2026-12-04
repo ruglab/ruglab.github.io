@@ -7,7 +7,7 @@
     "predev": "node scripts/compile-ink.mjs",
     "prebuild": "node scripts/compile-ink.mjs",
     "pretest": "node scripts/compile-ink.mjs",
-    "test": "node --test",
+    "test": "node --test \"tests/**/*.test.js\"",
     "dev": "vite",
     "app": "node scripts/app.mjs",
     "build": "vite build",
@@ -16,7 +16,10 @@
   "dependencies": {
     "@fontsource-variable/nunito": "^5.3.0",
     "@fontsource/anton": "^5.3.0",
+    "@fontsource/caveat": "^5.3.0",
     "@fontsource/lilita-one": "^5.3.0",
+    "@fontsource/permanent-marker": "^5.3.0",
+    "@fontsource/special-elite": "^5.3.0",
     "@fontsource/vt323": "^5.3.0",
     "inkjs": "^2.4.0",
     "phaser": "3.90.0"

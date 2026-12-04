@@ -12,13 +12,15 @@ export class WorkshopDock {
     this.element = document.createElement('section');
     this.element.className = 'workshop-dock';
     this.element.setAttribute('aria-label', 'Ferramentas de restauração');
-    // Status display: three fixed cells that never change size, so nothing jumps around.
-    //   FERRAMENTA (name + nozzle) | TAPETE (moisture gauge under the tool) | DICA (one line, held)
-    this.element.innerHTML = '<div class="dock-context" role="status">'
-      + '<div class="dock-cell dock-cell-tool"><small>Ferramenta</small><b class="dock-tool-name"></b><button class="nozzle-toggle" aria-keyshortcuts="Q"><span></span><kbd>Q</kbd></button><button class="temp-toggle" aria-keyshortcuts="T" aria-pressed="false"><span>FRIA</span><kbd>T</kbd></button></div>'
-      + '<div class="dock-cell dock-cell-rug"><small>Tapete</small><span class="dock-gauge" aria-hidden="true"><i></i><i></i><i></i></span><b class="dock-material"></b></div>'
-      + '<div class="dock-cell dock-cell-hint"><small>Dica</small><span class="dock-advice"></span></div>'
-      + '</div><div class="dock-tools"></div>';
+    // Physical objects on the floor, no panels:
+    //   moisture meter (needle dial + the hose's lever switches) | rubber mat with the tools | sticky note (hint)
+    this.element.innerHTML = '<div class="dock-meter">'
+      + '<div class="meter-body" role="status" aria-label="Umidade do tapete sob a ferramenta"><span class="meter-brand">HIGRÔMETRO</span>'
+      + '<span class="dock-gauge" aria-hidden="true"><em class="meter-scale"><i>SECO</i><i>ÚMIDO</i><i>ENCH.</i></em><b class="meter-needle"></b></span>'
+      + '<b class="dock-material"></b></div>'
+      + '<div class="meter-switches"><button class="nozzle-toggle" aria-keyshortcuts="Q"><span></span><kbd>Q</kbd></button><button class="temp-toggle" aria-keyshortcuts="T" aria-pressed="false"><span>FRIA</span><kbd>T</kbd></button></div>'
+      + '</div><div class="dock-tools"></div>'
+      + '<div class="dock-note" role="status"><b class="dock-tool-name"></b><span class="dock-advice"></span></div>';
     this.toolName = this.element.querySelector('.dock-tool-name');
     this.temp = this.element.querySelector('.temp-toggle');
     this.temp.onclick = () => scene.toggleWaterTemp();
@@ -36,7 +38,8 @@ export class WorkshopDock {
       button.className = 'dock-tool';
       button.style.setProperty('--tool-accent', ACCENTS[index]);
       button.setAttribute('aria-keyshortcuts', String(index + 1));
-      button.innerHTML = '<kbd></kbd><img alt=""><span></span>';
+      button.innerHTML = '<kbd></kbd><img alt="" draggable="false"><span></span>';
+      button.style.setProperty('--tilt', `${[-6, 4, -2, 7, -4, 3][index % 6]}deg`);
       button.querySelector('kbd').textContent = index + 1;
       button.querySelector('kbd').setAttribute('aria-hidden', 'true');
       button.querySelector('span').textContent = label;
@@ -50,8 +53,13 @@ export class WorkshopDock {
       this.element.querySelector('.dock-tools').append(button);
     });
     root.append(this.element);
-    // Diegetic: the dock is the front edge of the workbench, tools resting in cut foam.
-    requestAnimationFrame(() => dress(this.element, 'bench'));
+    // Diegetic: tools lie on a ribbed rubber mat on the workshop floor; the meter and note are objects too.
+    this.element.classList.add('hud-objects');
+    requestAnimationFrame(() => {
+      dress(this.element.querySelector('.dock-tools'), 'mat');
+      dress(this.element.querySelector('.meter-body'), 'meter');
+      dress(this.element.querySelector('.dock-note'), 'sticky');
+    });
   }
 
   toolArt(tool) {

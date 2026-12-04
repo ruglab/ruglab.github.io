@@ -171,3 +171,19 @@
 
 - 2026-12-03, aceita. O jogo usa artes WebP com alternativa procedural. A aplicação centraliza URLs e cache de imagens em `VhsArt.js`. O nome de apresentação do alias não redefine a identidade visual. A arte que não consegue representar um sinal ativo volta ao desenho procedural.
 - O efeito VHS continua na câmera e na camada DOM. As imagens-mestre não incluem estática ou textos de câmera. A prévia isolada reutiliza a porta e volta à bancada sem gravar uma decisão.
+
+### ADR-0027 — HUD de objetos soltos, sem faixas
+
+- 2026-12-04, aceita pelo usuário ("tudo deve ser simulado como um objeto físico e não painéis"). Substitui a parte de layout da ADR-0023: a prateleira do topo e a bancada da base saem. O chão da oficina passa por baixo de tudo, e cada leitura é um objeto solto, levemente girado, com a própria sombra:
+  - prancheta com a ordem de serviço e a etiqueta MENU;
+  - bilhete "A fazer" preso com fita, circulado e riscado a lápis;
+  - lata de dinheiro com etiqueta de fita-crepe, crachá com tira de furos (XP) e etiqueta de preço do serviço;
+  - higrômetro com ponteiro e chaves de alavanca do jato;
+  - ferramentas (arte do GPT) soltas num tapete de borracha, levantadas quando em uso;
+  - post-it com a dica.
+- O fim do turno virou a mesa do amanhecer: caderno do Benny, secretária eletrônica com bilhetes de transcrição, jornal e papel de fax. O título usa a arte-chave do GPT em tela cheia, com fitas VHS como menu.
+- Texturas cozidas por `HudMaterials` (bakers `paper`, `tin`, `mat`, `meter`, `sticky`). O layout fica em `src/styles-objects.css`, carregado por último, com o escopo `.hud-objects`. Foco em PC e tablet. O celular fica para depois.
+
+### ADR-0028 — Dívida do Benny como objetivo da campanha
+
+- 2026-12-04, aceita. A campanha ganha meta e final bom: três parcelas (R$ 600, 1.200 e 1.800) vencem nos dias 3, 6 e 9 e são cobradas do caixa na manhã seguinte (`settleDebt`, puro, em `Campaign.js`). Uma parcela não paga vira juros de 30% na seguinte. Duas faltas, ou a última, levam ao final `cobrado`. Pagar tudo leva a `quitado`, ou a `quitado_atraso` se houve atraso. Os finais vistos ficam em `career.state.endings`. O estado fica em `campaign.debt`, e saves antigos começam sem nada pago.

@@ -1,0 +1,456 @@
+/* ==========================================================================
+   HUD as physical objects (loaded last). No shelves, no bars, no panels: the floor of the
+   workshop runs under everything, and every readout is a thing lying on it, lit by the same
+   lamp (textures baked by HudMaterials.js), casting its own shadow, never perfectly aligned.
+     top    : clipboard with the work order · taped to-do slip · cash tin + employee badge
+     bottom : moisture meter with lever switches · rubber mat with the tools · sticky note
+   ========================================================================== */
+:root {
+  --hand: "Caveat", "Segoe Print", cursive;
+  --marker: "Permanent Marker", "Segoe Print", cursive;
+  --typed: "Special Elite", "Courier New", monospace;
+  --object-shadow: drop-shadow(3px 6px 3px #000000a8) drop-shadow(8px 14px 14px #00000066);
+}
+
+/* ---------------- top: loose objects, no shelf ---------------- */
+.restoration-ui .game-header.hud-objects {
+  background: none !important; box-shadow: none !important; pointer-events: none !important;
+  top: 0 !important; left: 0 !important; right: 0 !important; width: 100% !important; transform: none !important;
+  height: 112px !important; padding: 10px clamp(12px, 2.4vw, 34px) 0 !important;
+  display: grid !important; grid-template-columns: minmax(220px, 300px) minmax(0, 470px) minmax(230px, 300px) !important;
+  justify-content: space-between !important; align-items: start !important; gap: 18px !important;
+}
+.restoration-ui .game-header.hud-objects > * { pointer-events: auto; }
+.restoration-ui .game-header.hud-objects .hud-plate {
+  background-color: transparent !important; border: 0 !important; border-radius: 0 !important;
+  box-shadow: none !important; filter: var(--object-shadow) !important; overflow: visible !important;
+}
+
+/* Clipboard: the work order. */
+.restoration-ui .game-header.hud-objects .workshop-brand {
+  height: 96px !important; padding: 22px 14px 8px 22px !important; transform: rotate(-2.2deg); transform-origin: 20% 0;
+  align-items: flex-end !important; position: relative;
+}
+.restoration-ui .game-header.hud-objects .workshop-brand small {
+  font: 400 11px var(--typed) !important; color: #7d1a1a !important; letter-spacing: .14em !important; opacity: .85;
+}
+.restoration-ui .game-header.hud-objects .workpiece-name {
+  font: 400 13px/1.15 var(--typed) !important; color: #24231f !important; text-transform: none !important;
+  letter-spacing: 0 !important; margin-top: 4px !important; text-shadow: none !important;
+}
+.restoration-ui .game-header.hud-objects .workshop-brand h1 { transform: rotate(-1deg); }
+/* MENU: a manila tag tied to the clip with string. */
+.restoration-ui .game-header.hud-objects .header-new-job {
+  --btn: #c9a66b; --btn-lo: #a8854c; position: absolute !important; right: -6px; top: 4px;
+  padding: 7px 12px 7px 18px !important; border: 0 !important; border-radius: 3px !important;
+  background: linear-gradient(170deg, #d7b77c, #b8945a) !important; color: #3a2a12 !important;
+  font: 400 15px var(--marker) !important; letter-spacing: .04em !important; text-shadow: none !important;
+  clip-path: polygon(14px 0, 100% 0, 100% 100%, 14px 100%, 0 50%); transform: rotate(9deg) !important;
+  box-shadow: none !important; filter: drop-shadow(2px 3px 1px #0009);
+}
+.restoration-ui .game-header.hud-objects .header-new-job::before {
+  content: ''; position: absolute; left: 7px; top: calc(50% - 3px); width: 6px; height: 6px; border-radius: 50%;
+  background: #2b2010; box-shadow: inset 0 1px 1px #000;
+}
+.restoration-ui .game-header.hud-objects .header-new-job:hover { transform: rotate(4deg) translateY(-1px) !important; }
+
+/* To-do slip, taped down and ticked off in pencil. */
+.restoration-ui .game-header.hud-objects .remaining-plate {
+  height: 90px !important; padding: 12px 22px 8px 34px !important; transform: rotate(.8deg); gap: 2px !important;
+}
+.restoration-ui .game-header.hud-objects .remaining-heading > span {
+  font: 400 15px var(--marker) !important; color: #1f2b4a !important; letter-spacing: .06em !important; text-shadow: none !important;
+}
+.restoration-ui .game-header.hud-objects .remaining-note {
+  font: 700 21px var(--hand) !important; color: #b4141c !important; text-shadow: none !important; transform: rotate(-4deg);
+}
+.restoration-ui .game-header.hud-objects .remaining-list { display: flex !important; gap: 10px !important; justify-content: space-between; }
+.restoration-ui .game-header.hud-objects .remaining-list li {
+  flex: 0 1 auto !important; flex-direction: row !important; gap: 5px !important; padding: 0 !important; position: relative;
+  align-items: center !important;
+}
+.restoration-ui .game-header.hud-objects .remaining-list li b {
+  font: 700 21px/1 var(--hand) !important; letter-spacing: 0 !important; text-transform: none !important;
+  color: #23314f !important; text-shadow: none !important; overflow: visible !important;
+}
+.restoration-ui .game-header.hud-objects .remaining-check {
+  width: 13px !important; height: 13px !important; border-radius: 2px !important; flex: none;
+  border: 1.6px solid #23314f !important; background: transparent !important; box-shadow: none !important;
+  transform: rotate(-4deg); position: relative;
+}
+/* Active: circled in red pencil. Done: struck through and ticked. */
+.restoration-ui .game-header.hud-objects .remaining-list li[data-state="active"]::before {
+  content: ''; position: absolute; inset: -5px -7px -4px -6px; border: 2px solid #c0141c; border-radius: 48% 52% 45% 55%;
+  transform: rotate(-3deg); opacity: .85; animation: pencil-circle .5s ease-out both;
+}
+.restoration-ui .game-header.hud-objects .remaining-list li[data-kind="blood"][data-state="active"] b { color: #9a0e14 !important; }
+.restoration-ui .game-header.hud-objects .remaining-list li[data-state="done"] b {
+  color: #6a7186 !important; text-decoration: line-through 2px #23314f;
+}
+.restoration-ui .game-header.hud-objects .remaining-list li[data-state="done"] .remaining-check::after {
+  content: '✓'; position: absolute; left: -2px; top: -12px; font: 700 24px var(--hand); color: #b4141c; animation: pencil-tick .35s ease-out both;
+}
+.restoration-ui .game-header.hud-objects .remaining-list li[data-state="waiting"] { opacity: .78; }
+.restoration-ui .game-header.hud-objects .remaining-list i, .restoration-ui .game-header.hud-objects .remaining-list kbd { display: none !important; }
+@keyframes pencil-circle { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes pencil-tick { from { opacity: 0; transform: scale(1.6) rotate(-20deg); } to { opacity: 1; transform: none; } }
+
+/* Cash tin with the employee badge tucked under it. */
+.restoration-ui .game-header.hud-objects .career-hud {
+  height: 86px !important; position: relative; transform: rotate(1.6deg); margin-top: 4px;
+  display: grid !important; grid-template-columns: 1fr auto !important; grid-template-rows: auto auto auto !important;
+  padding: 20px 14px 8px 70px !important; column-gap: 10px !important; row-gap: 3px !important; align-items: center;
+}
+.restoration-ui .game-header.hud-objects .career-badge {
+  position: absolute; left: -16px; top: 4px; width: 66px; height: 86px; transform: rotate(-9deg);
+  border-radius: 6px; background: linear-gradient(160deg, #f4f1e6, #d9d4c3); padding: 14px 7px 6px;
+  box-shadow: inset 0 0 0 1px #ffffff90, inset 0 0 0 4px #ffffff22, 2px 4px 3px #0009; z-index: 2;
+}
+.restoration-ui .game-header.hud-objects .career-badge::before { /* lanyard clip slot */
+  content: ''; position: absolute; top: 4px; left: calc(50% - 10px); width: 20px; height: 5px; border-radius: 3px; background: #3a3a3a;
+}
+.restoration-ui .game-header.hud-objects .badge-photo {
+  display: block; height: 38px; border-radius: 2px;
+  background: radial-gradient(circle at 50% 38%, #8a7766 0 9px, transparent 10px), radial-gradient(ellipse at 50% 100%, #5d4b3d 0 18px, transparent 19px), linear-gradient(#9fb2b8, #7d9096);
+}
+.restoration-ui .game-header.hud-objects .badge-holes {
+  display: block; margin-top: 5px; height: 5px;
+  background: repeating-linear-gradient(90deg, #2f6b9a 0 18%, transparent 18% 26%); opacity: .7;
+}
+.restoration-ui .game-header.hud-objects .career-money {
+  grid-column: 1 !important; grid-row: 1 !important; height: auto !important; justify-content: flex-start !important;
+  font: 400 clamp(19px, 1.7vw, 25px)/1 var(--marker) !important; color: #161616 !important; text-shadow: none !important;
+  background: linear-gradient(180deg, #ece0b4, #dccd98) !important; padding: 4px 12px 3px !important; transform: rotate(-2.5deg);
+  box-shadow: 0 1px 2px #0007 !important; clip-path: polygon(2% 0, 99% 6%, 100% 92%, 1% 100%, 0 40%);
+}
+.restoration-ui .game-header.hud-objects .career-rank {
+  grid-column: 1 !important; grid-row: 2 !important; font: 400 12px var(--typed) !important; color: #e9e6da !important;
+  text-shadow: 0 1px 0 #000 !important; letter-spacing: .02em !important;
+}
+/* XP: a punch strip along the lid; punched holes show how far to the next level. */
+.restoration-ui .game-header.hud-objects .career-xp {
+  grid-column: 1 !important; grid-row: 3 !important; height: 9px !important; border-radius: 1px !important; border: 0 !important;
+  background: #e2dccb !important; box-shadow: 0 1px 1px #0008 !important; overflow: hidden;
+}
+.restoration-ui .game-header.hud-objects .career-xp i {
+  height: 100% !important; box-shadow: none !important;
+  background: radial-gradient(circle, #1b1a17 0 2.6px, transparent 3px) 0 50% / 9px 9px repeat-x !important;
+}
+/* Price tag on a string: what this job pays. */
+.restoration-ui .game-header.hud-objects .career-contract {
+  grid-column: 2 !important; grid-row: 1 / 4 !important; align-self: end; max-width: 92px;
+  font: 700 16px/1 var(--hand) !important; color: #3a2a12 !important; letter-spacing: 0 !important; text-shadow: none !important;
+  background: linear-gradient(170deg, #d7b77c, #b8945a) !important; padding: 6px 8px 6px 16px !important; transform: rotate(-7deg) translateY(10px);
+  clip-path: polygon(10px 0, 100% 0, 100% 100%, 10px 100%, 0 50%); filter: drop-shadow(2px 3px 1px #0009);
+}
+.restoration-ui .game-header.hud-objects .career-contract:empty { display: none; }
+
+/* ---------------- bottom: meter · mat · note, straight on the floor ---------------- */
+.restoration-ui .workshop-dock.hud-objects {
+  background: none !important; box-shadow: none !important; border: 0 !important;
+  left: 0 !important; right: 0 !important; bottom: 0 !important; width: 100% !important; transform: none !important;
+  display: flex !important; flex-direction: row !important; align-items: flex-end !important; justify-content: center !important;
+  gap: clamp(10px, 2vw, 28px) !important; padding: 0 12px 12px !important; pointer-events: none;
+}
+.restoration-ui .workshop-dock.hud-objects > * { pointer-events: auto; filter: var(--object-shadow); }
+
+/* Moisture meter + lever switches. */
+.restoration-ui .workshop-dock.hud-objects .dock-meter { display: flex; align-items: flex-end; gap: 8px; filter: none; }
+.restoration-ui .workshop-dock.hud-objects .meter-body {
+  position: relative; width: 104px; height: 118px; transform: rotate(-5deg); filter: var(--object-shadow);
+  background-color: transparent;
+}
+.restoration-ui .workshop-dock.hud-objects .meter-body:not([data-dressed]) { background: #d7a827; border-radius: 14px; }
+.restoration-ui .workshop-dock.hud-objects .meter-brand {
+  position: absolute; left: 0; right: 0; top: 6px; text-align: center; font: 900 7px var(--font-label, sans-serif); letter-spacing: .2em; color: #3b2b05;
+}
+.restoration-ui .workshop-dock.hud-objects .dock-gauge {
+  position: absolute !important; left: 50%; top: 48%; width: 75px; height: 75px; transform: translate(-50%, -50%);
+  display: block !important; background: none !important; box-shadow: none !important; border: 0 !important;
+}
+.restoration-ui .workshop-dock.hud-objects .dock-gauge i { all: unset; }
+.restoration-ui .workshop-dock.hud-objects .meter-scale {
+  position: absolute; inset: 0; border-radius: 50%; font-style: normal;
+  background: conic-gradient(from -110deg, #6aa86a 0 70deg, #d8b23a 70deg 150deg, #3d78c0 150deg 220deg, transparent 220deg);
+  -webkit-mask: radial-gradient(circle, transparent 0 27px, #000 28px 33px, transparent 34px); mask: radial-gradient(circle, transparent 0 27px, #000 28px 33px, transparent 34px);
+}
+.restoration-ui .workshop-dock.hud-objects .meter-scale i {
+  position: absolute; font: 400 8px var(--typed); color: #2b2b2b; top: 22px; display: none;
+}
+.restoration-ui .workshop-dock.hud-objects .meter-needle {
+  position: absolute; left: calc(50% - 1.5px); top: 8px; width: 3px; height: 30px; border-radius: 2px;
+  background: linear-gradient(#c3141c, #6b0a0e); transform-origin: 50% 100%; transform: rotate(-95deg);
+  transition: transform .9s cubic-bezier(.3, 1.6, .5, 1); box-shadow: 1px 2px 2px #0006;
+}
+.restoration-ui .workshop-dock.hud-objects .meter-needle::after {
+  content: ''; position: absolute; left: -4px; bottom: -5px; width: 11px; height: 11px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #777, #1a1a1a);
+}
+.restoration-ui .workshop-dock.hud-objects .dock-gauge[data-level="SECO"] .meter-needle { transform: rotate(-70deg); }
+.restoration-ui .workshop-dock.hud-objects .dock-gauge[data-level="ÚMIDO"] .meter-needle { transform: rotate(-5deg); }
+.restoration-ui .workshop-dock.hud-objects .dock-gauge[data-level="ENCHARCADO"] .meter-needle { transform: rotate(68deg); animation: needle-jitter .18s infinite alternate; }
+@keyframes needle-jitter { to { transform: rotate(72deg); } }
+.restoration-ui .workshop-dock.hud-objects .dock-material {
+  position: absolute; left: 0; right: 0; bottom: 8px; text-align: center;
+  font: 400 15px var(--font-vcr, monospace) !important; color: #2a1e04 !important; letter-spacing: .08em; text-shadow: none !important;
+}
+/* Lever switches screwed to a small plate (only live with the hose). */
+.restoration-ui .workshop-dock.hud-objects .meter-switches { display: flex; flex-direction: column; gap: 8px; margin-bottom: 6px; filter: var(--object-shadow); }
+.restoration-ui .workshop-dock.hud-objects .nozzle-toggle, .restoration-ui .workshop-dock.hud-objects .temp-toggle {
+  position: relative; width: 62px; min-height: 0 !important; height: 46px; padding: 30px 2px 2px !important;
+  border-radius: 6px !important; border: 0 !important; transform: none !important;
+  background: radial-gradient(circle at 50% 13px, #222 0 6px, #8d918f 7px 12px, transparent 13px), linear-gradient(160deg, #a7aaa7, #6f726f) !important;
+  box-shadow: inset 0 1px 0 #ffffff60, inset 0 -2px 0 #0005 !important;
+  font: 400 9px var(--typed) !important; color: #161616 !important; letter-spacing: 0 !important; text-shadow: none !important; text-align: center;
+}
+.restoration-ui .workshop-dock.hud-objects .nozzle-toggle::before, .restoration-ui .workshop-dock.hud-objects .temp-toggle::before {
+  content: ''; position: absolute; left: calc(50% - 3px); top: -8px; width: 6px; height: 22px; border-radius: 3px;
+  background: linear-gradient(90deg, #ddd, #8b8b8b 60%, #555); transform-origin: 50% 100%; transform: rotate(-28deg);
+  transition: transform .18s cubic-bezier(.4, 1.8, .6, 1); box-shadow: 1px 2px 1px #0007;
+}
+.restoration-ui .workshop-dock.hud-objects .nozzle-toggle[aria-pressed="true"]::before,
+.restoration-ui .workshop-dock.hud-objects .temp-toggle[aria-pressed="true"]::before { transform: rotate(28deg); }
+.restoration-ui .workshop-dock.hud-objects .temp-toggle[aria-pressed="true"] { color: #8f1010 !important; }
+.restoration-ui .workshop-dock.hud-objects .nozzle-toggle kbd, .restoration-ui .workshop-dock.hud-objects .temp-toggle kbd {
+  position: absolute; right: 3px; top: 2px; font: 400 9px var(--typed); background: none !important; box-shadow: none !important; color: #333 !important;
+}
+.restoration-ui .workshop-dock.hud-objects .nozzle-toggle.is-off, .restoration-ui .workshop-dock.hud-objects .temp-toggle.is-off { opacity: .35; filter: grayscale(1); pointer-events: none; }
+
+/* Rubber mat: the tools simply lie on it. */
+.restoration-ui .workshop-dock.hud-objects .dock-tools {
+  display: flex !important; gap: 2px !important; padding: 10px 16px 6px !important; height: 116px; box-sizing: border-box;
+  border: 0 !important; border-radius: 12px !important; box-shadow: none !important; transform: rotate(.6deg);
+  background-color: #18181a !important;
+}
+.restoration-ui .workshop-dock.hud-objects .dock-tools[data-dressed] { background-color: transparent !important; }
+.restoration-ui .workshop-dock.hud-objects .dock-tool {
+  position: relative; width: clamp(78px, 8.4vw, 112px); min-height: 0 !important; height: 100px; padding: 0 !important;
+  background: none !important; border: 0 !important; box-shadow: none !important; transform: none !important;
+  display: flex !important; flex-direction: column; align-items: center; justify-content: flex-end; overflow: visible !important;
+}
+.restoration-ui .workshop-dock.hud-objects .dock-tool::before, .restoration-ui .workshop-dock.hud-objects .dock-tool::after { display: none !important; }
+.restoration-ui .workshop-dock.hud-objects .dock-tool img {
+  width: 100% !important; height: 72px !important; margin: 0 0 4px !important; object-fit: contain;
+  transform: rotate(var(--tilt, 0deg)) !important; animation: none !important; opacity: 1 !important;
+  filter: drop-shadow(2px 4px 1px #000000c0) drop-shadow(4px 8px 6px #00000070) !important;
+  transition: transform .22s cubic-bezier(.3, 1.5, .5, 1), filter .22s ease !important;
+}
+.restoration-ui .workshop-dock.hud-objects .dock-tool:hover img { transform: rotate(var(--tilt, 0deg)) translateY(-3px) !important; }
+/* Picked up: lifted off the mat toward the lamp, its shadow falling far and soft. */
+.restoration-ui .workshop-dock.hud-objects .dock-tool[aria-pressed="true"] img {
+  transform: translateY(-14px) scale(1.14) rotate(0deg) !important;
+  filter: brightness(1.12) drop-shadow(6px 18px 8px #000000a0) drop-shadow(10px 26px 16px #00000050) !important;
+}
+/* Masking tape: number in marker, name below. */
+.restoration-ui .workshop-dock.hud-objects .dock-tool kbd {
+  position: absolute !important; left: 4px !important; top: 2px !important; transform: rotate(-8deg) !important;
+  width: 22px; height: 18px; display: grid; place-items: center; padding: 0 !important; opacity: 1 !important;
+  font: 400 14px var(--marker) !important; color: #1a1a1a !important; text-shadow: none !important;
+  background: linear-gradient(180deg, #e3d7ae, #cfc08e) !important; border: 0 !important; border-radius: 1px !important; box-shadow: 0 1px 1px #0007 !important; z-index: 2;
+}
+.restoration-ui .workshop-dock.hud-objects .dock-tool span {
+  font: 400 12px/1 var(--marker) !important; letter-spacing: .02em !important; text-transform: uppercase;
+  color: #1a1a1a !important; text-shadow: none !important; padding: 3px 7px 2px; transform: rotate(-1.5deg);
+  background: linear-gradient(180deg, #e3d7ae, #cfc08e); box-shadow: 0 1px 1px #0007; white-space: nowrap;
+}
+.restoration-ui .workshop-dock.hud-objects .dock-tool[aria-pressed="true"] span { background: linear-gradient(180deg, #ffd36b, #e9ae2c); }
+.restoration-ui .workshop-dock.hud-objects .dock-tool[aria-pressed="true"] span::after { content: none !important; }
+
+/* Sticky note: the hint, handwritten. */
+.restoration-ui .workshop-dock.hud-objects .dock-note {
+  width: clamp(150px, 15vw, 200px); height: 112px; box-sizing: border-box; padding: 14px 12px 8px; transform: rotate(2.4deg);
+  display: flex; flex-direction: column; gap: 3px; overflow: hidden; background-color: #f3d65f;
+}
+.restoration-ui .workshop-dock.hud-objects .dock-note[data-dressed] { background-color: transparent; }
+.restoration-ui .workshop-dock.hud-objects .dock-tool-name {
+  font: 400 15px/1 var(--marker) !important; color: #2b2410 !important; text-shadow: none !important; min-width: 0 !important;
+}
+.restoration-ui .workshop-dock.hud-objects .dock-advice {
+  font: 600 19px/1.02 var(--hand) !important; color: #20304f !important; text-shadow: none !important;
+  white-space: normal !important; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical;
+}
+
+/* Luminol: the room lamp is off; paper and labels read by the violet torch. */
+.restoration-ui .workshop-dock.hud-objects.is-luminol > *, .restoration-ui:has(.is-luminol) .game-header.hud-objects .hud-plate { filter: brightness(.55) saturate(.6) hue-rotate(200deg) drop-shadow(3px 6px 3px #000a) !important; }
+
+/* ---------------- small screens ---------------- */
+@media (max-width: 980px) {
+  .restoration-ui .game-header.hud-objects { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important; height: 168px !important; }
+  .restoration-ui .game-header.hud-objects .remaining-plate { grid-column: 1 / -1; grid-row: 2; height: 62px !important; padding: 8px 16px 4px 30px !important; }
+  .restoration-ui .game-header.hud-objects .remaining-heading { display: none !important; }
+  .restoration-ui .workshop-dock.hud-objects .dock-note { display: none; }
+}
+@media (max-width: 720px) {
+  .restoration-ui .workshop-dock.hud-objects .dock-meter { display: none; }
+  .restoration-ui .workshop-dock.hud-objects .dock-tool { width: 17vw; height: 82px; }
+  .restoration-ui .workshop-dock.hud-objects .dock-tool img { height: 54px !important; }
+  .restoration-ui .workshop-dock.hud-objects .dock-tools { height: 96px; padding: 8px 8px 4px !important; }
+  .restoration-ui .game-header.hud-objects .remaining-list li b { font-size: 17px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .restoration-ui .hud-objects * { animation: none !important; transition: none !important; }
+}
+
+/* Fixes after the first look. */
+.restoration-ui .game-header.hud-objects .remaining-list li[hidden] { display: none !important; }
+.restoration-ui .workshop-dock.hud-objects { padding-bottom: 30px !important; }
+.restoration-ui .workshop-dock.hud-objects .dock-tools { flex: none !important; width: auto !important; }
+.restoration-ui .game-header.hud-objects .career-contract { max-width: 112px; white-space: normal !important; font-size: 15px !important; line-height: .95 !important; }
+.restoration-ui .workshop-dock.hud-objects .dock-note { justify-content: flex-start; }
+.restoration-ui .workshop-dock.hud-objects .dock-tool-name, .restoration-ui .workshop-dock.hud-objects .dock-advice { height: auto !important; min-height: 0 !important; flex: none !important; }
+
+/* ==========================================================================
+   End of shift: the desk at dawn, seen from above. Objects, not windows:
+   Benny's ledger · the answering machine (messages as transcription slips) ·
+   the morning paper · fax paper curling out of the machine. The title key art
+   (GPT) is the room behind, blurred by the morning.
+   ========================================================================== */
+dialog.shift-end {
+  width: 100vw !important; height: 100vh !important; max-width: none !important; max-height: none !important; margin: 0 !important;
+  padding: clamp(18px, 3vw, 40px) clamp(18px, 4vw, 64px) !important; border: 0 !important; border-radius: 0 !important; overflow: auto;
+  color: #1d1b16 !important;
+  background:
+    radial-gradient(ellipse at 50% 40%, #00000000, #000000b0 80%),
+    linear-gradient(180deg, #ffbf7a1c, #00000000 40%),
+    repeating-linear-gradient(92deg, #ffffff05 0 2px, #00000008 2px 7px),
+    linear-gradient(180deg, #4b3322, #2c1d13) !important;
+}
+dialog.shift-end::backdrop { background: #000 url("/art/game/title.webp") center / cover no-repeat; filter: blur(6px) brightness(.45); }
+dialog.shift-end header { text-align: center; margin-bottom: 18px; }
+dialog.shift-end header small { font: 400 15px var(--font-vcr, monospace); color: #ff5a44; letter-spacing: .3em; }
+dialog.shift-end h2 { font: 400 clamp(30px, 3.4vw, 48px) var(--marker) !important; color: #f3ead2 !important; letter-spacing: .02em !important; text-shadow: 3px 4px 0 #0008; transform: rotate(-1deg); }
+dialog.shift-end[data-ending]:not([data-ending=""]) h2 { color: #ff7a63 !important; }
+dialog.shift-end[data-ending^="quitado"] h2 { color: #b8f0a2 !important; }
+dialog.shift-end .shift-grid { grid-template-columns: 1fr 1.15fr 1.25fr 1.1fr !important; gap: clamp(14px, 2vw, 30px) !important; align-items: start; }
+dialog.shift-end .shift-grid section {
+  max-height: 60vh; border: 0 !important; background: none; overflow: auto; position: relative; padding: 18px 16px 14px !important;
+  filter: drop-shadow(3px 7px 4px #000a) drop-shadow(10px 18px 18px #0006);
+}
+dialog.shift-end .shift-grid h3 { font: 400 18px var(--marker) !important; letter-spacing: .02em !important; margin-bottom: 10px; }
+
+/* Ledger: lined pages, red margin, carbon lines stamped. */
+dialog.shift-end .shift-debt {
+  transform: rotate(-2deg); color: #1e2a48;
+  background: repeating-linear-gradient(180deg, transparent 0 25px, #8aa4cf66 25px 26px), linear-gradient(90deg, transparent 32px, #d4424288 32px 34px, transparent 34px), #efe7cf !important;
+  border-left: 10px solid #5b1d1a !important; border-radius: 2px 6px 6px 2px;
+}
+dialog.shift-end .shift-debt h3 { color: #5b1d1a; padding-left: 26px; }
+dialog.shift-end .shift-debt ol { list-style: none; margin: 0; padding: 0 0 0 26px; display: grid; gap: 8px; }
+dialog.shift-end .shift-debt li { display: grid; grid-template-columns: 1fr auto; font: 600 21px/1 var(--hand); position: relative; }
+dialog.shift-end .shift-debt li b { font: 400 18px var(--marker); }
+dialog.shift-end .shift-debt li em { grid-column: 1 / -1; font: 400 13px var(--font-vcr, monospace); letter-spacing: .2em; font-style: normal; }
+dialog.shift-end .shift-debt li[data-status="paid"] em { color: #1d7a32; border: 2px solid #1d7a32; justify-self: start; padding: 0 6px; transform: rotate(-6deg); }
+dialog.shift-end .shift-debt li[data-status="missed"] em { color: #b5121b; border: 2px solid #b5121b; justify-self: start; padding: 0 6px; transform: rotate(4deg); }
+dialog.shift-end .shift-debt li[data-status="next"]::before { content: ''; position: absolute; inset: -6px -8px -4px -10px; border: 2px solid #c0141c; border-radius: 46% 54% 50% 50%; transform: rotate(-2deg); }
+dialog.shift-end .shift-debt li[data-status="next"] em { color: #c0141c; }
+dialog.shift-end .shift-debt p { font: 600 19px/1.05 var(--hand); margin: 12px 0 0 26px; color: #5b1d1a; }
+
+/* Answering machine: black plastic, a red LED counter, cassette window; messages are slips. */
+dialog.shift-end .shift-machine {
+  transform: rotate(1.5deg); color: #e8e3d4;
+  background: radial-gradient(circle at 22px 22px, #ff3326 0 4px, #5a0d08 5px, transparent 6px), linear-gradient(160deg, #2f3032, #17181a) !important;
+  border-radius: 12px; padding-top: 22px !important;
+}
+dialog.shift-end .shift-machine h3 { color: #c9c4b6; padding-left: 22px; font-size: 15px !important; }
+dialog.shift-end .shift-machine ol { padding: 0 !important; list-style: none; gap: 10px !important; }
+dialog.shift-end .shift-machine li { background: #f3eedf; color: #26231c; padding: 8px 10px; transform: rotate(var(--r, -1deg)); box-shadow: 1px 2px 2px #0008; }
+dialog.shift-end .shift-machine li:nth-child(even) { --r: 1.2deg; }
+dialog.shift-end .shift-machine li small { font: 400 13px var(--typed); color: #8a1a1a !important; letter-spacing: .04em; }
+dialog.shift-end .shift-machine li p { font: 600 19px/1.08 var(--hand) !important; }
+dialog.shift-end .shift-machine .is-empty { background: none; box-shadow: none; }
+dialog.shift-end .shift-machine .is-empty p { color: #8d8a80 !important; }
+
+/* Newspaper: newsprint, serif headline, two columns. */
+dialog.shift-end .shift-paper {
+  transform: rotate(-.8deg); background: linear-gradient(180deg, #e9e4d3, #d9d2bc) !important; color: #1d1b16;
+}
+dialog.shift-end .shift-paper h3 { font: 900 26px Georgia, "Times New Roman", serif !important; text-align: center; border-bottom: 3px double #1d1b16; padding-bottom: 4px; letter-spacing: .04em !important; color: #1d1b16; }
+dialog.shift-end .shift-paper article { background: none !important; padding: 6px 0 !important; border-bottom: 1px solid #1d1b1633; column-count: 1; }
+dialog.shift-end .shift-paper article small { font: 400 11px var(--typed); color: #5f584a !important; }
+dialog.shift-end .shift-paper article strong { font: 700 20px/1.05 Georgia, serif !important; }
+dialog.shift-end .shift-paper article p { font: 400 14px/1.3 Georgia, serif !important; color: #2b281f; }
+dialog.shift-end .shift-paper .is-empty { font: italic 16px Georgia, serif; color: #6c6555 !important; }
+
+/* Fax: thermal paper curling, grey dot-matrix type. */
+dialog.shift-end .shift-fax {
+  transform: rotate(2deg); color: #3a3a38;
+  background: linear-gradient(180deg, #f6f5ef, #e9e8df 90%, #d6d5cb) !important; border-radius: 0 0 40px 6px / 0 0 16px 6px;
+  font-family: var(--typed);
+}
+dialog.shift-end .shift-fax h3 { color: #3a3a38; font: 400 16px var(--typed) !important; letter-spacing: .2em !important; }
+dialog.shift-end .fax-item { border-bottom: 1px dashed #9a9a92 !important; }
+dialog.shift-end .fax-item strong { font: 400 15px var(--typed); color: #1d1d1b; }
+dialog.shift-end .fax-item p { font: 400 13px/1.25 var(--typed) !important; color: #55554f !important; }
+dialog.shift-end .fax-item span { font: 400 14px var(--typed); color: #1d1d1b !important; }
+dialog.shift-end .fax-item.is-owned span { color: #1d6b3a !important; }
+dialog.shift-end .fax-item button { font: 400 14px var(--typed) !important; background: #1d1d1b !important; color: #f6f5ef !important; border: 0 !important; border-radius: 2px !important; box-shadow: none !important; }
+dialog.shift-end .fax-note { font: 400 12px var(--typed) !important; color: #77776f !important; }
+
+dialog.shift-end footer { margin-top: 24px !important; justify-content: center !important; flex-direction: column; gap: 14px !important; }
+dialog.shift-end .shift-summary { font: 600 22px var(--hand) !important; color: #f3ead2 !important; text-shadow: 1px 2px 0 #000a; }
+/* The way out: the shop key on its tag. */
+dialog.shift-end .shift-continue {
+  font: 400 22px var(--marker) !important; color: #3a2a12 !important; border: 0 !important; padding: 12px 28px 12px 40px !important;
+  background: linear-gradient(170deg, #e2c287, #b8945a) !important; border-radius: 4px !important; text-shadow: none !important;
+  clip-path: polygon(22px 0, 100% 0, 100% 100%, 22px 100%, 0 50%); filter: drop-shadow(3px 5px 2px #000a); transform: rotate(-2deg);
+}
+dialog.shift-end .shift-continue:hover { transform: rotate(0) scale(1.04); }
+@media (max-width: 1100px) { dialog.shift-end .shift-grid { grid-template-columns: 1fr 1fr !important; } }
+
+/* ==========================================================================
+   Title: the GPT key art fills the room; the menu is a stack of labelled VHS
+   cassettes on the counter, and a paper slip says where the campaign stands.
+   ========================================================================== */
+.title-screen.has-vhs-art.title-screen {
+  background:
+    linear-gradient(90deg, #070908e6 0%, #07090899 32%, #07090822 60%, #07090866 100%),
+    radial-gradient(ellipse at 70% 40%, #ffb35a14, transparent 60%),
+    var(--vhs-title-art) center / cover no-repeat,
+    #0c0e0d !important;
+}
+.title-screen.has-vhs-art .title-rug { opacity: .0; }
+.title-screen.has-vhs-art .title-head { left: clamp(28px, 6vw, 96px) !important; right: auto !important; text-align: left !important; transform: none !important; }
+.title-screen.has-vhs-art .title-foot { left: clamp(28px, 6vw, 96px) !important; right: auto !important; transform: none !important; align-items: flex-start !important; text-align: left !important; }
+.title-tapes {
+  position: absolute; right: clamp(24px, 5vw, 80px); bottom: clamp(28px, 7vh, 70px); display: flex; flex-direction: column; gap: 10px;
+  opacity: 0; transform: translateY(20px); transition: opacity .8s ease .6s, transform .8s ease .6s; z-index: 5;
+}
+.title-screen.is-revealed .title-tapes { opacity: 1; transform: none; }
+.title-screen.is-idle .title-tapes, .title-screen.is-leaving .title-tapes { display: none; }
+/* A cassette seen from the spine: black shell, white paper label, handwriting. */
+.title-tape-item {
+  position: relative; width: clamp(230px, 22vw, 300px); min-height: 52px; padding: 7px 14px 7px 18px !important; text-align: left;
+  border: 0 !important; border-radius: 4px !important; cursor: pointer;
+  background: linear-gradient(180deg, #2a2a2c, #111113 55%, #1d1d1f) !important;
+  box-shadow: inset 0 1px 0 #ffffff22, inset 0 -2px 0 #000, 3px 6px 6px #000c !important;
+  transform: rotate(var(--r, -1deg)); transition: transform .2s cubic-bezier(.3, 1.6, .5, 1);
+}
+.title-tape-item:nth-child(2) { --r: 1.4deg; margin-left: 18px; }
+.title-tape-item:nth-child(3) { --r: -.6deg; margin-left: 6px; }
+.title-tape-item:hover, .title-tape-item:focus-visible { transform: translateX(-16px) rotate(0deg); }
+.title-tape-item span {
+  display: block; background: linear-gradient(180deg, #f4efe0, #e1dac6); color: #1c2340; padding: 2px 10px;
+  font: 700 23px/1.05 var(--hand); border-left: 6px solid #b5121b; box-shadow: inset 0 0 0 1px #00000014;
+}
+.title-tape-item small { display: block; margin-top: 3px; font: 400 11px var(--typed); color: #9b9b95; letter-spacing: .06em; }
+/* Slip of paper pinned near the logo. */
+.title-slip {
+  position: absolute; right: clamp(24px, 5vw, 80px); top: clamp(24px, 6vh, 60px); width: clamp(200px, 18vw, 250px);
+  padding: 16px 16px 12px; transform: rotate(3deg); z-index: 5; color: #1e2a48;
+  background: repeating-linear-gradient(180deg, transparent 0 23px, #8aa4cf55 23px 24px), #f1ead4;
+  box-shadow: 3px 6px 8px #000b; opacity: 0; transition: opacity .8s ease .9s;
+}
+.title-slip::before { content: ''; position: absolute; top: -9px; left: calc(50% - 24px); width: 48px; height: 18px; background: #d9cda2cc; transform: rotate(-4deg); }
+.title-screen.is-revealed .title-slip { opacity: 1; }
+.title-screen.is-idle .title-slip, .title-screen.is-leaving .title-slip { display: none; }
+.title-slip p { margin: 0; font: 600 21px/24px var(--hand); }
+.title-slip p:first-child { font: 400 18px/24px var(--marker); color: #8f1620; }
+dialog.shift-end .shift-debt li span { white-space: nowrap; font-size: 19px; }
+dialog.shift-end .shift-debt li b { font-size: 16px; }
+@media (min-width: 1101px) { dialog.shift-end .shift-grid { grid-template-columns: 1.15fr 1.1fr 1.2fr 1.1fr !important; } }
+@media (max-width: 1200px) {
+  .restoration-ui .game-header.hud-objects { grid-template-columns: minmax(200px, 270px) minmax(0, 1fr) minmax(220px, 270px) !important; gap: 12px !important; }
+  .restoration-ui .game-header.hud-objects .remaining-plate { padding: 12px 14px 8px 30px !important; }
+  .restoration-ui .game-header.hud-objects .remaining-list { gap: 4px !important; }
+  .restoration-ui .game-header.hud-objects .remaining-list li b { font-size: 17px !important; }
+  .restoration-ui .game-header.hud-objects .remaining-list li[data-state="active"]::before { inset: -4px -4px -3px -4px; }
+}

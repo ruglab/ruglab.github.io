@@ -1,6 +1,15 @@
 # Active
 
+## Depois do overhaul de 2026-12-04
+
+- Playtest de uma campanha inteira (9 dias): calibrar as parcelas do Benny (600, 1.200 e 1.800) contra pagamentos e preços das melhorias.
+- Ouvir as trilhas novas (noite, porta, amanhecer, fim) e ajustar volume e mixagem.
+- Celular: layout dos objetos fica para depois (pedido do dono). Retomar o piloto das rodadas (Diretor) depois.
+- Os menus de oficina (U), serviços (C) e galeria ainda são painéis: virar objetos.
+
 ## Coordenação
+
+- Escritório local: botão do Claude disponível junto ao do Codex. Para atribuir mudanças do próprio escritório a clones de rodadas, integrar o código do painel à `main`.
 
 - Trabalho por rodadas: `docs/FLUXO.md`. Backlog nas issues (`gh issue list -l pronto`).
 

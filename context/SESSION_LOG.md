@@ -1,5 +1,16 @@
 # Session Log
 
+## 2026-12-04 — Overhaul gráfico/musical, HUD de objetos, dívida
+
+O dono pediu para esquecer o piloto das rodadas e fazer direto um overhaul gráfico e musical, com a arte do GPT e uma progressão completa. No meio da sessão vieram três pedidos: HUD como objetos físicos, não painéis; foco em tablet e PC; limpeza mais fluida, porque estava lenta e difícil ver a sujeira restante.
+
+Feito: HUD de objetos (ADR-0027), título e fim de turno com a arte e objetos, quatro trilhas novas por cena, dívida do Benny com cinco finais (ADR-0028), limpeza mais rápida e marcadores de resíduo. Resultado: 138 testes, build e e2e da porta passando. Ainda pendente: ouvir a trilha e fazer um playtest longo, de 9 dias, para calibrar as parcelas.
+
+### Escritório local — Claude no terminal
+
+- Adicionado atalho interativo do Claude com a mesma validação local do atalho do Codex. `CLAUDE.md` indica onde programar o piloto e a interface do escritório. O verificador de escopo das rodadas aceita o código do Diretor para o Claude.
+- A rodada da issue #22 foi interrompida depois de rejeições de política do executor do Codex. O teste reproduziu o bloqueio e voltou a ler `AGENTS.md` no clone após selecionar `windows.sandbox=elevated` na chamada do painel. O clone e o registro da tentativa continuam em `Diretor-RUG-LAB/dados/`.
+
 ## 2026-12-03 (noite) — Sangue, conteúdo, HUD embutido, avarias
 
 Pedidos: história macabra com risco e progressão; objetos de conteúdo para o Codex expandir; nomes em inglês sem tratamento; HUD embutido no cenário; tapetes com imperfeições e ferramentas usadas. Implementados fase 1 (sangue/luminol/prazo), sistema de conteúdo + prompt do Codex, HUD diegético, RugDamage e desgaste das ferramentas. 122 testes, build ok. Fluxo de entrega completo (cartão de veredito) e áudio ainda não verificados por captura/ouvido.

@@ -1,5 +1,19 @@
 # Project State
 
+## Overhaul gráfico, musical e de progressão — 2026-12-04
+
+- HUD de objetos soltos sobre o chão (ADR-0027): prancheta, bilhete "A fazer", lata e crachá, higrômetro, ferramentas no tapete de borracha e post-it. O layout fica em `src/styles-objects.css` e as texturas em `HudMaterials`. Verificado em 1280×720, 1280×800 e 1024×768. O celular fica fora por decisão do dono.
+- O título usa a arte-chave do GPT e tem fitas VHS como menu. O fim do turno é a mesa do amanhecer, com o caderno do Benny.
+- Trilhas `night`, `door`, `shift` e `ending` estão em `src/audio/music/Scores.js`. O `CampaignDirector` troca a trilha conforme o lugar.
+- A dívida do Benny é a meta da campanha (ADR-0028): parcelas nos dias 3, 6 e 9 e cinco finais.
+- Limpeza mais rápida (raios e taxas em `GameConfig`, limiares em `JobProgress`). Marcadores de resíduo aparecem com menos de 30% restante (`GuidanceMarks.drawResidue`).
+- Verificado: `npm test` 138/138, `npm run build` e `door-e2e` (três noites, com a primeira parcela cobrada no dia 4) sem erro de console. A trilha nova ainda não foi ouvida por uma pessoa.
+
+## Escritório local
+
+- O botão **Abrir Claude no terminal** abre o Claude Code na pasta do RUG LAB, ao lado do atalho do Codex. `CLAUDE.md` aponta para as instruções do projeto, o piloto jogável e o código do painel.
+- A divisão por rodadas inclui o código de `Diretor-RUG-LAB/` na área do Claude. O escritório ainda está no checkout local. Clones de rodadas só recebem seus arquivos quando entrarem na `main`.
+
 ## Porta v2 integrada — 2026-12-03
 
 - Publicação atual: https://ruglab.github.io (branch `gh-pages`, deploy manual a partir da `main`). Repositório público `ruglab/ruglab.github.io`. A menção ao chatgpt.site mais abaixo é histórica.

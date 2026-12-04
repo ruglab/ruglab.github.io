@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Escritório · RUG LAB</title>
+  <link rel="stylesheet" href="/painel.css">
+  <link rel="stylesheet" href="/escritorio.css">
+  <script defer src="/escritorio.js"></script>
+  <script defer src="/painel.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">RL</span>
+      <div>
+        <h1>Escritório RUG LAB</h1>
+        <p class="brand-sub">Você é o diretor. A equipe trabalha, você decide.</p>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span class="pill" id="connection" data-state="off"><span class="dot"></span><span id="connection-text">Conectando…</span></span>
+      <a class="link-button" href="https://ruglab.github.io/" target="_blank" rel="noopener">Site do jogo ↗</a>
+      <a class="link-button" href="https://github.com/ruglab/ruglab.github.io/pulls" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main class="layout">
+    <div class="main-col">
+      <div id="live-controls">
+        <section class="card now" aria-labelledby="title">
+          <p class="eyebrow">Agora</p>
+          <p class="status" id="status" role="status">Conectando ao Diretor…</p>
+          <h2 id="title" tabindex="-1">Abrindo o painel</h2>
+          <p id="hint" class="hint"></p>
+          <p id="countdown" class="countdown" hidden></p>
+          <p id="note" class="playtest-note"></p>
+          <div id="actions"></div>
+          <p id="error" class="error" role="alert"></p>
+          <p id="reference" hidden><a id="reference-link" class="link-button" target="_blank" rel="noopener"></a></p>
+        </section>
+      </div>
+
+      <section class="card office" aria-labelledby="office-title">
+        <div class="office-toolbar">
+          <div>
+            <p class="eyebrow">Escritório</p>
+            <h2 id="office-title">Onde a equipe está</h2>
+          </div>
+          <button id="demo-toggle" class="ghost" type="button" aria-pressed="false">Ver como funciona</button>
+        </div>
+        <p id="office-mode" class="hint">Ao vivo · Clique numa sala para saber o que acontece ali.</p>
+        <div class="office-layout">
+          <div class="office-map" id="office-map">
+            <svg id="floorplan" viewBox="0 0 690 410" aria-hidden="true"></svg>
+            <div id="office-rooms"></div>
+            <div id="office-agents" aria-hidden="true"></div>
+          </div>
+          <aside class="office-talk" aria-label="Conversa do escritório">
+            <p class="room-title" id="room-title">Mesa do Diretor</p>
+            <p class="hint small" id="room-info"></p>
+            <ol id="office-conversation" aria-label="Conversa recente"></ol>
+          </aside>
+        </div>
+        <div id="demo-controls" hidden>
+          <button type="button" id="demo-back">Anterior</button>
+          <span id="demo-progress"></span>
+          <button type="button" id="demo-next">Próximo</button>
+          <button type="button" id="demo-play" aria-pressed="false">Reproduzir</button>
+        </div>
+      </section>
+
+      <section class="extras">
+        <details id="activity">
+          <summary>Atividade técnica e resultados</summary>
+          <pre id="output">A rodada ainda não começou.</pre>
+        </details>
+        <details>
+          <summary>Como uma rodada funciona</summary>
+          <ol>
+            <li><b>Nova rodada:</b> diga o que o jogador precisa sentir ou conseguir fazer.</li>
+            <li>Leia a proposta e aprove. A tarefa vai para o funcionário da área.</li>
+            <li>Os funcionários trabalham e um revisa o outro. Pode fechar a aba; deixe o inicializador aberto.</li>
+            <li>Quando aparecer <b>É sua vez de jogar</b>, abra a prévia e siga “Como testar no jogo”. Dê feedback se algo não ficou bom.</li>
+            <li>Gostou? <b>Aprovar e publicar</b>. Se os testes do GitHub passarem, o site é atualizado.</li>
+          </ol>
+        </details>
+        <details class="glossary">
+          <summary>O que esses termos significam?</summary>
+          <dl>
+            <dt>Issue</dt><dd>Uma tarefa no GitHub, com número e resultado esperado.</dd>
+            <dt>PR (Pull Request)</dt><dd>O pedido para juntar as mudanças ao jogo. É onde fica a conversa entre os funcionários.</dd>
+            <dt>CI</dt><dd>Os testes automáticos do GitHub.</dd>
+            <dt>Limite de uso</dt><dd>A cota da conta do agente acabou por um tempo. O funcionário vai para casa e volta sozinho depois do expediente de descanso.</dd>
+            <dt>GitHub Pages</dt><dd>O serviço que hospeda a versão pública do jogo.</dd>
+          </dl>
+        </details>
+      </section>
+    </div>
+
+    <aside class="side-col" aria-labelledby="team-title">
+      <section class="card team">
+        <p class="eyebrow">Equipe</p>
+        <h2 id="team-title">Seus funcionários</h2>
+        <div id="team"></div>
+        <p class="hint small" id="team-hint">Se a cota de um agente acabar, ele vai para casa e volta sozinho. Rodadas esperam por ele e continuam do ponto onde pararam.</p>
+        <div class="team-footer">
+          <button type="button" id="check-logins" class="ghost">Verificar logins</button>
+          <span class="hint small" id="team-status" role="status"></span>
+        </div>
+      </section>
+    </aside>
+  </main>
+</body>
+</html>
