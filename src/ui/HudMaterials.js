@@ -99,7 +99,81 @@ function register(w, h) {
   }, { shadow: false });
 }
 
-const BAKERS = { shelf, bench, clipboard, controlBox, register };
+// Torn notepad slip: ruled lines, a red margin, a ragged torn top edge and soft folds.
+function paper(w, h) {
+  return bakeLit(w, h, (x, y, s) => {
+    const torn = 5 + noise(x * .35, 1, 251) * 5;
+    const sd = Math.max(sdRoundRect(x, y, w / 2, h / 2, w / 2 - 2, h / 2 - 2, 2), torn - y);
+    if (sd > 0) return;
+    const fiber = fbm(x * .04, y * .04, 3, 252) * .07;
+    s.c = [.93 - fiber, .91 - fiber, .83 - fiber * 1.3];
+    if (y > 24 && Math.abs(((y - 24) % 15) - 7.5) < .45) s.c = mixColor(s.c, [.5, .62, .82], .5);
+    if (Math.abs(x - 26) < .6) s.c = mixColor(s.c, [.85, .3, .3], .55);
+    const fold = Math.abs(x - w * .62) < 1.2 ? .25 : 0;
+    s.h = 2 + fbm(x * .02, y * .02, 2, 253) * 1.4 - fold; s.a = cover(sd); s.ks = .04; s.p = 10;
+    // Two strips of masking tape at the top corners.
+    for (const [tx, ang] of [[20, -.5], [w - 22, .45]]) {
+      const lx = (x - tx) * Math.cos(ang) + (y - 8) * Math.sin(ang), ly = -(x - tx) * Math.sin(ang) + (y - 8) * Math.cos(ang);
+      if (Math.abs(lx) < 9 && Math.abs(ly) < 22) { s.c = mixColor([.86, .8, .62], [.78, .7, .5], noise(x * .3, y * .3, 254)); s.h = 3.4; s.ks = .1; }
+    }
+  }, { shadow: false });
+}
+
+// Hammered steel cash tin, green-grey enamel, lid hinge along the top, a brass latch.
+function tin(w, h) {
+  return bakeLit(w, h, (x, y, s) => {
+    const sd = sdRoundRect(x, y, w / 2, h / 2, w / 2 - 1, h / 2 - 1, 9);
+    if (sd > 0) return;
+    const dent = fbm(x * .05, y * .05, 3, 261), chip = smooth(.74, .8, fbm(x * .08, y * .08, 3, 262));
+    s.c = mixColor([.27, .34, .31], [.62, .6, .55], chip); s.a = cover(sd);
+    s.h = 7 * fillet(-sd, 6) + (dent - .5) * 1.2; s.ks = .45 - chip * .3; s.p = 34;
+    if (Math.abs(y - 13) < 1.3) { s.h -= 1.2; s.c = mixColor(s.c, [.1, .12, .11], .6); } // lid seam
+    const latch = sdRoundRect(x, y, w * .62, 13, 9, 5, 2);
+    if (latch < 0) { s.c = [.72, .58, .3]; s.h = 9 + fillet(-latch, 2); s.ks = .9; s.p = 70; }
+  }, { shadow: false });
+}
+
+// Ribbed black rubber mat with worn rounded corners and a paint drip.
+function mat(w, h) {
+  return bakeLit(w, h, (x, y, s) => {
+    const sd = sdRoundRect(x, y, w / 2, h / 2, w / 2 - 1, h / 2 - 1, 12);
+    if (sd > 0) return;
+    const rib = Math.abs(((x + y * .02) % 9) - 4.5) < 1.6, wear = fbm(x * .02, y * .03, 3, 271);
+    s.c = mixColor([.1, .1, .11], [.2, .2, .21], wear * .7 + (rib ? .25 : 0));
+    const drip = smooth(.82, .86, fbm(x * .03, y * .03, 2, 272));
+    s.c = mixColor(s.c, [.6, .56, .44], drip * .4);
+    s.h = 4 * fillet(-sd, 6) + (rib && -sd > 8 ? .9 : 0); s.a = cover(sd); s.ks = .18; s.p = 14;
+  }, { shadow: false });
+}
+
+// Handheld moisture meter: yellow ABS body, rubber bumper corners, a round glass dial.
+function meter(w, h) {
+  const cx = w / 2, cy = h * .48, r = Math.min(w, h) * .36;
+  return bakeLit(w, h, (x, y, s) => {
+    const sd = sdRoundRect(x, y, w / 2, h / 2, w / 2 - 1, h / 2 - 1, 14);
+    if (sd > 0) return;
+    const bumper = -sd < 6;
+    s.c = bumper ? [.14, .14, .14] : mixColor([.86, .66, .14], [.72, .52, .1], fbm(x * .05, y * .05, 2, 281));
+    s.h = 8 * fillet(-sd, 7); s.a = cover(sd); s.ks = bumper ? .1 : .4; s.p = 30;
+    const dr = Math.hypot(x - cx, y - cy);
+    if (dr < r + 4) { s.c = [.12, .12, .12]; s.h = 8 + fillet(r + 4 - dr, 3); s.ks = .7; }
+    if (dr < r) { s.c = [.93, .91, .84]; s.h = 7.2; s.ks = .9; s.p = 90; }
+  }, { shadow: false });
+}
+
+// Yellow sticky note, slightly curled bottom corner.
+function sticky(w, h) {
+  return bakeLit(w, h, (x, y, s) => {
+    const sd = sdRoundRect(x, y, w / 2, h / 2, w / 2 - 1, h / 2 - 1, 1.5);
+    if (sd > 0) return;
+    const curl = smooth(30, 0, Math.hypot(w - x, h - y)) * 3;
+    s.c = mixColor([.98, .89, .42], [.93, .8, .32], fbm(x * .04, y * .04, 2, 291) * .7 + curl * .08);
+    if (y < 14) s.c = s.c.map((v) => v * .96); // the glue strip
+    s.h = 2 + curl; s.a = cover(sd); s.ks = .06; s.p = 10;
+  }, { shadow: false });
+}
+
+const BAKERS = { shelf, bench, clipboard, controlBox, register, paper, tin, mat, meter, sticky };
 const TILED = new Set(['shelf', 'bench']);
 
 // Bakes the material for an element at its current size and keeps it in sync on resize.

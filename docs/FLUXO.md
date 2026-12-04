@@ -5,9 +5,11 @@ O GitHub é a memória compartilhada. Nenhum agente roda em segundo plano: cada 
 ## Papéis
 
 - **Dono:** prioriza, aprova propostas (troca `proposta` por `pronto`), dá merge e escolhe o próximo marco.
-- **Claude (`claude`):** motor, simulação e física, arquitetura, desempenho, lógica de UI em `src/**/*.js`, testes, CI e o contrato de conteúdo (`ContentSchema.js`, `ContentRegistry.js`, `scripts/compile-ink.mjs`, tags Ink, estrutura do `GameConfig`).
+- **Claude (`claude`):** motor e código do piloto jogável, simulação e física, arquitetura, desempenho, lógica de UI em `src/**/*.js`, servidor e interface do escritório em `Diretor-RUG-LAB/`, testes, CI e o contrato de conteúdo (`ContentSchema.js`, `ContentRegistry.js`, `scripts/compile-ink.mjs`, tags Ink, estrutura do `GameConfig`).
 - **Codex (`codex`):** direção visual, arte em `public/art/`, estilos `src/styles-*.css`, dados em `src/content/**` e `.ink`, textos e revisão de UX.
 - Arquivo fora da sua área: abra uma issue para o dono da área. Não edite.
+
+Os atalhos de terminal do escritório abrem sessões interativas no checkout local. Para trabalhar numa issue que já tem rodada, use o clone registrado em **Última rodada**.
 
 ## Rodada (frase do dono: "Rodada: siga docs/FLUXO.md")
 

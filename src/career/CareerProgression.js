@@ -32,10 +32,10 @@ export class CareerProgression {
   constructor(storage) {
     this.storage=storage;this.persistent=true;
     let saved;try{saved=JSON.parse(storage?.getItem(CAREER_KEY));}catch{/* Recover malformed save. */}
-    this.state={version:1,money:0,xp:0,jobs:0,earned:0,nextJob:0,upgrades:{},suspicion:0,flags:[],cases:[]};
+    this.state={version:1,money:0,xp:0,jobs:0,earned:0,nextJob:0,upgrades:{},suspicion:0,flags:[],cases:[],endings:[]};
     if(saved?.version===1){
       for(const key of ['money','xp','jobs','earned','nextJob','suspicion'])this.state[key]=integer(saved[key]);
-      for(const key of ['flags','cases'])this.state[key]=Array.isArray(saved[key])?saved[key].filter(v=>typeof v==='string').slice(0,500):[];
+      for(const key of ['flags','cases','endings'])this.state[key]=Array.isArray(saved[key])?saved[key].filter(v=>typeof v==='string').slice(0,500):[];
       for(const u of UPGRADES)this.state.upgrades[u.id]=Math.min(2,integer(saved.upgrades?.[u.id]));
     }
     // Porta v2 campaign (door, decisions, news). Careers that already worked skip the tutorial.

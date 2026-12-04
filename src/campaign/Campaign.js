@@ -13,7 +13,27 @@ const VERBS = { shoot: 'atirou', police: 'denunciou', release: 'liberou', refuse
 export function defaultCampaign(fresh = true) {
   return { version: 1, day: 1, shift: 'day', lab: 0, drawer: false, tutorial: fresh ? 'pending' : 'done',
     decisions: {}, served: [], seen: [], inbox: [], observed: {}, heard: {}, owned: [], kills: { guilty: 0, innocent: 0 },
-    log: [], ending: null };
+    log: [], ending: null, debt: { paid: 0, missed: 0, carry: 0 } };
+}
+
+// The uncle's debt to Benny: the campaign goal. Three installments, paid from the cash box on the
+// morning after the due day. A missed one rolls into the next with interest; missing two, or the
+// last one, ends the tape. Paying all three is the good ending.
+export const DEBT = { due: [3, 6, 9], amounts: [600, 1200, 1800], interest: .3 };
+export function debtStatus(state) {
+  const d = state.debt || { paid: 0, missed: 0, carry: 0 }, index = d.paid + d.missed;
+  if (index >= DEBT.due.length) return null;
+  return { index, due: DEBT.due[index], amount: DEBT.amounts[index] + d.carry, total: DEBT.due.length, paid: d.paid, missed: d.missed };
+}
+export function settleDebt(state, cash) {
+  const s = debtStatus(state);
+  if (!s || state.day - 1 < s.due) return null;
+  const d = state.debt, last = s.index === DEBT.due.length - 1;
+  const r = { index: s.index, amount: s.amount, paid: cash >= s.amount, ending: null };
+  if (r.paid) { d.paid++; d.carry = 0; if (last) r.ending = d.missed ? 'quitado_atraso' : 'quitado'; }
+  else { d.missed++; d.carry = Math.round(s.amount * (1 + DEBT.interest) / 10) * 10; if (last || d.missed >= 2) r.ending = 'cobrado'; }
+  r.next = debtStatus(state);
+  return r;
 }
 
 const strings = (v, max = 400) => Array.isArray(v) ? v.filter((s) => typeof s === 'string').slice(0, max) : [];
@@ -33,6 +53,7 @@ export function loadCampaign(saved, fresh) {
   c.kills = { guilty: int(saved.kills?.guilty, 0, 999), innocent: int(saved.kills?.innocent, 0, 999) };
   c.log = Array.isArray(saved.log) ? saved.log.filter((e) => e && typeof e.visitor === 'string').slice(-200) : [];
   c.ending = typeof saved.ending === 'string' ? saved.ending : null;
+  if (saved.debt && typeof saved.debt === 'object') c.debt = { paid: int(saved.debt.paid, 0, 3), missed: int(saved.debt.missed, 0, 3), carry: int(saved.debt.carry, 0, 1e7) };
   return c;
 }
 

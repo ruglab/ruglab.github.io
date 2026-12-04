@@ -4,13 +4,14 @@
 // sandbox jobs: they never go through the door.
 import { content } from '../content/ContentRegistry.js';
 import { commissionVisit, quoteContract } from '../career/ContractCatalog.js';
-import { nextVisit, decide, collectNews, advanceShift, identityOf, defaultCampaign, TUTORIAL, inspect } from './Campaign.js';
+import { nextVisit, decide, collectNews, advanceShift, identityOf, defaultCampaign, TUTORIAL, inspect, settleDebt } from './Campaign.js';
 import { DialogueRunner, hasDialogue } from './Dialogue.js';
 import { gameEvents } from './GameEvents.js';
 import { CaptionStrip, TapeNote } from '../ui/CaptionStrip.js';
 import { DoorUI } from '../ui/DoorUI.js';
 import { ShiftEndUI } from '../ui/ShiftEndUI.js';
 import { tapeSfx } from '../audio/TapeSfx.js';
+import { music } from '../audio/music/MusicEngine.js';
 
 const SUSPICION_LIMIT = 12;
 
@@ -97,10 +98,14 @@ export class CampaignDirector {
     s.restorationUI.dock.element.inert = on; s.deadlinePaused = on;
   }
 
+  // Score follows the place: the door (CAM 01), the bench by day or by night.
+  benchMusic() { music.play(this.state.shift === 'night' ? 'night' : 'work'); }
+
   async reception() {
     this.freeze(true);
+    music.play('door');
     const value = await this.door.open(this.visit, 'reception');
-    if (value === 'accept') { this.door.close(); this.freeze(false); this.accepted(); this.save(); return value; }
+    if (value === 'accept') { this.door.close(); this.freeze(false); this.benchMusic(); this.accepted(); this.save(); return value; }
     await this.resolve(value, 'reception');
     return value;
   }
@@ -118,6 +123,7 @@ export class CampaignDirector {
       const v = content.get('visitors', this.visit.visitor);
       if (pending.delivery?.evidence) this.door.note(inspect(this.state, v, 'bench')); // rug signs confirmed at the bench
       this.freeze(true);
+      music.play('door');
       const value = await this.door.open(this.visit, 'delivery', pending.delivery || { verdict: null });
       await this.resolve(value, 'delivery', pending);
     } finally { this.handing = false; }
@@ -145,23 +151,32 @@ export class CampaignDirector {
     if (this.tutorialStage === 'day' && shift === 'night') this.tutorialStage = 'night';
     if (shift === 'day') {
       if (this.tutorialStage) { this.state.tutorial = 'done'; this.tutorialStage = null; this.tape.hide(); }
+      // Morning: Benny comes for the installment before anything else.
+      const debt = settleDebt(this.state, career.money);
+      if (debt?.paid) { career.money -= debt.amount; this.scene.restorationUI?.careerUI?.update?.(0); }
+      if (debt?.ending && !this.state.ending) this.state.ending = debt.ending;
       const ending = this.state.ending || (career.suspicion >= SUSPICION_LIMIT ? 'investigado' : null);
-      if (ending) { this.state.ending = ending; this.save(); await this.endCampaign(ending); return; }
+      if (ending) { this.state.ending = ending; this.save(); await this.endCampaign(ending, debt); return; }
       const news = collectNews(this.state, { flags: this.flags, done: this.done });
       this.save();
-      await this.shiftEnd.open({ news });
+      music.play('shift');
+      await this.shiftEnd.open({ news, debt });
+      this.benchMusic();
       this.save();
     } else if (this.state.ending) { await this.endCampaign(this.state.ending); return; }
+    else this.benchMusic();
     this.save();
   }
 
-  async endCampaign(ending) {
+  async endCampaign(ending, debt = null) {
     this.freeze(true);
-    await this.shiftEnd.open({ news: collectNews(this.state, { flags: this.flags, done: this.done }), ending });
+    music.play('ending');
+    await this.shiftEnd.open({ news: collectNews(this.state, { flags: this.flags, done: this.done }), ending, debt });
     // Rewind: a new campaign; money, equipment and the gallery stay (the workshop survives the tape).
     const career = this.scene.career.state;
+    career.endings = [...new Set([...(career.endings || []), ending])];
     career.campaign = defaultCampaign(false); career.flags = []; career.cases = []; career.suspicion = 0;
-    this.save(); this.freeze(false);
+    this.save(); this.freeze(false); this.benchMusic();
     if (!this.busy) await this.ring();
   }
 

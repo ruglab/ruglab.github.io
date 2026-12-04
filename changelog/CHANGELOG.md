@@ -1,5 +1,35 @@
 # Changelog
 
+## 2026-12-04 — Overhaul: HUD de objetos, trilha por cena, dívida e limpeza mais fluida
+
+- **HUD como objetos físicos**, sem faixas nem painéis:
+  - prancheta com a ordem de serviço;
+  - bilhete "A fazer" circulado e riscado a lápis;
+  - lata de dinheiro com crachá e etiqueta de preço;
+  - higrômetro com ponteiro e chaves de alavanca;
+  - ferramentas soltas num tapete de borracha;
+  - post-it com a dica.
+  - Fontes manuscrita (Caveat), de marcador (Permanent Marker) e de máquina de escrever (Special Elite).
+- **Arte do GPT em todas as telas:** arte-chave em tela cheia no título, com fitas VHS etiquetadas como menu (Nova fita, Som, VHS) e um bilhete com a situação da campanha. O fim do turno virou a mesa do amanhecer: caderno do Benny, secretária eletrônica, jornal e fax.
+- **Trilha nova por cena**, toda sintetizada:
+  - noite em lá menor, com batimento e caixinha de música;
+  - porta (CAM 01), com drone, relógio e respiração;
+  - amanhecer, em jazz de piano elétrico com vassourinha;
+  - fim da fita, em coral.
+  - A trilha troca sozinha entre porta, bancada de dia, bancada de noite, fim de turno e final.
+- **Progressão:** a dívida do tio com o Benny vira o objetivo, com três parcelas nos dias 3, 6 e 9, juros por atraso e cinco finais (preso, investigado, cobrado, quitado e quitado por pouco).
+- **Limpeza mais fluida:** ferramentas cerca de 35% maiores, remoção, ativação do produto e secagem mais rápidas, e conclusão um pouco mais tolerante. Quando falta menos de 30%, cada mancha restante pulsa na cor do que ainda precisa.
+
+## Escritório local
+
+- Botão **Abrir Claude no terminal** inicia o Claude Code na pasta do projeto. O Claude recebe os pontos de entrada do piloto e o código do escritório passa a fazer parte do seu escopo nas rodadas.
+- O Diretor configura explicitamente o sandbox do Windows nas chamadas do Codex, corrigindo a rejeição de leitura reproduzida no clone da issue #22.
+- Escritório redesenhado como painel de controle: cartão **Agora** com a decisão do momento, coluna **Equipe** com os funcionários, mapa do escritório e simulação.
+- Expediente da equipe (`equipe.mjs`): um agente que bate no limite de uso vai para casa por 5 horas e volta sozinho. As rodadas esperam e retomam do ponto onde pararam. **Mandar para casa** e **Chamar de volta** ficam no cartão de cada agente. O Claude assume o planejamento quando o Codex está fora.
+- **Abrir prévia do jogo** voltou a funcionar: o Vite negava o `index.html` do clone (403) porque a regra que esconde o escritório (`**/Diretor-RUG-LAB/**`) também casava com o caminho do próprio clone. A regra agora vale só para a pasta do escritório de cada checkout (`jogo.mjs` e `vite.config.js`).
+- `npm test` roda só `tests/**/*.test.js`. Antes, na cópia principal, também executava os testes de todos os clones de rodada (1074 em vez de 134). `Diretor-RUG-LAB/dados/` entrou no `.gitignore`.
+- O planejamento não propõe mais tarefas que só um humano faz (jogar noites, medir em celular). Esse tipo de tarefa travou a rodada da issue #24. A revisão automática não bloqueia por pontos que dependem do playtest do dono. A espera pelo CI subiu de 4 para 15 minutos.
+
 ## 2026-12-03 — Porta v2: receber, investigar, decidir
 
 - A campainha leva à CAM 01: câmera, olho mágico, ficha, jornal e caderno. Decisões: aceitar, recusar, chamar a polícia; da noite 2 em diante, gaveta e espingarda.

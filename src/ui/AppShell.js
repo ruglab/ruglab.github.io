@@ -4,6 +4,7 @@ import { music } from '../audio/music/MusicEngine.js';
 import { tapeSfx } from '../audio/TapeSfx.js';
 import { createCareerRugDefinition, seededRandom } from '../rug/RugDefinition.js';
 import { CAREER_KEY } from '../career/CareerProgression.js';
+import { debtStatus } from '../campaign/Campaign.js';
 import { loadArt } from '../fx/VhsArt.js';
 import '../styles-vhs-art.css';
 
@@ -114,6 +115,12 @@ export function showTitleScreen() {
       <button class="title-play" type="button" disabled>Carregando…</button>
       <p class="title-hint">${returning ? 'Sua oficina está esperando' : 'Mouse ou toque · Tela cheia'}</p>
     </footer>
+    <nav class="title-tapes" aria-label="Menu">
+      <button type="button" class="title-tape-item" data-tape="new"><span>Nova fita</span><small>recomeçar a campanha</small></button>
+      <button type="button" class="title-tape-item" data-tape="sound"><span></span><small>música e efeitos</small></button>
+      <button type="button" class="title-tape-item" data-tape="vhs"><span></span><small>filtro de câmera</small></button>
+    </nav>
+    <aside class="title-slip" aria-label="Situação da oficina"></aside>
     <div class="title-wipe" aria-hidden="true">${'<i></i>'.repeat(18)}</div>
     <div class="title-tape" aria-hidden="true"><i></i><span>PLAY ▶</span></div>
     <button class="title-insert" type="button"><span class="title-insert-slot" aria-hidden="true"></span><b>INSIRA A FITA</b><small>clique ou pressione qualquer tecla</small></button>`;
@@ -125,6 +132,7 @@ export function showTitleScreen() {
     }
   });
   paintTitleRug(screenEl.querySelector('.title-rug-clean'), screenEl.querySelector('.title-rug-dirty'));
+  setupTitleTapes(screenEl, career, returning);
   screenEl.querySelectorAll('.title-dust i').forEach((dot, n) => {
     const r = seededRandom(n + 3);
     dot.style.cssText = `left:${30 + r() * 40}%;top:${10 + r() * 60}%;animation-delay:${-r() * 6}s;animation-duration:${5 + r() * 5}s;--size:${2 + r() * 3}px`;
@@ -196,5 +204,46 @@ export function showTitleScreen() {
     ready() { ready = true; play.disabled = false; play.textContent = returning ? 'CONTINUAR' : 'JOGAR'; play.focus({ preventScroll: true }); },
     failed(message) { play.textContent = message; },
     started,
+  };
+}
+
+// Title menu: VHS cassettes on the counter, each with a handwritten label, plus a slip of paper
+// with where the campaign stands (day, Benny's next installment, endings already seen).
+function setupTitleTapes(screenEl, career, returning) {
+  const money = (n) => 'R$ ' + Math.round(n).toLocaleString('pt-BR');
+  const slip = screenEl.querySelector('.title-slip');
+  const campaign = career?.campaign;
+  const lines = [];
+  if (returning && campaign) {
+    lines.push(`Dia ${campaign.day || 1} · ${campaign.shift === 'night' ? 'noite' : 'dia'}`);
+    const next = debtStatus(campaign);
+    lines.push(next ? `Benny: ${money(next.amount)} até o dia ${next.due}` : 'Dívida quitada');
+    lines.push(`Caixa: ${money(career.money || 0)}`);
+  } else lines.push('Seu tio deixou a oficina.', 'E uma dívida com o Benny:', 'R$ 3.600 em 3 parcelas.');
+  if (career?.endings?.length) lines.push('Finais: ' + career.endings.length + ' de 5');
+  slip.replaceChildren(...lines.map((text) => { const p = document.createElement('p'); p.textContent = text; return p; }));
+  const sound = screenEl.querySelector('[data-tape="sound"] span');
+  const vhs = screenEl.querySelector('[data-tape="vhs"] span');
+  const vhsOn = new URLSearchParams(location.search).get('vhs') !== '0';
+  const paintLabels = () => { sound.textContent = music.muted ? 'Som: desligado' : 'Som: ligado'; vhs.textContent = vhsOn ? 'VHS: ligado' : 'VHS: desligado'; };
+  paintLabels();
+  screenEl.querySelector('.title-tapes').addEventListener('pointerdown', (event) => event.stopPropagation());
+  screenEl.querySelector('[data-tape="sound"]').onclick = () => {
+    music.setMuted(!music.muted);
+    try { localStorage.setItem('rug-lab-muted', String(music.muted)); } catch { /* private mode */ }
+    tapeSfx.press(); paintLabels();
+  };
+  screenEl.querySelector('[data-tape="vhs"]').onclick = () => {
+    const url = new URL(location.href);
+    if (vhsOn) url.searchParams.set('vhs', '0'); else url.searchParams.delete('vhs');
+    location.replace(url);
+  };
+  screenEl.querySelector('[data-tape="new"]').onclick = () => {
+    if (!confirm('Recomeçar a campanha?\n\nO dinheiro, as melhorias e a galeria ficam. Dia, decisões e a dívida voltam ao começo.')) return;
+    try {
+      const saved = JSON.parse(localStorage.getItem(CAREER_KEY) || 'null');
+      if (saved) { saved.campaign = null; saved.flags = []; saved.cases = []; saved.suspicion = 0; localStorage.setItem(CAREER_KEY, JSON.stringify(saved)); }
+    } catch { /* nothing saved yet */ }
+    location.reload();
   };
 }

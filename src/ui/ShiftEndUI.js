@@ -1,13 +1,16 @@
 // End of a night shift: the answering machine plays what came in, the morning paper arrives,
 // and the fax catalogue offers labs and investigation tools. Also shows campaign endings.
 import { content } from '../content/ContentRegistry.js';
-import { INVESTIGATION } from '../campaign/Campaign.js';
+import { INVESTIGATION, DEBT, debtStatus } from '../campaign/Campaign.js';
 import { tapeSfx } from '../audio/TapeSfx.js';
 import { money } from './CareerUI.js';
 
 const ENDINGS = {
   preso: ['FIM DA FITA · PRESO', 'Duas pessoas que só queriam um tapete limpo. A polícia não precisou de luminol para entender a oficina.'],
   investigado: ['FIM DA FITA · OFICINA LACRADA', 'Suspeita demais. Uma faixa amarela cruza a porta de ferro e a CAM 01 passa a gravar só a rua.'],
+  cobrado: ['FIM DA FITA · COBRADO', 'Benny chegou com dois homens e um caminhão. Levaram a rotativa, o extrator e a placa da porta. A dívida do seu tio agora tem o seu nome.'],
+  quitado: ['FIM DA FITA · QUITADO', 'Benny conta as notas duas vezes, rasga a via amarela e vai embora sem olhar para trás. A oficina é sua. Pela primeira vez, a CAM 01 grava só a chuva.'],
+  quitado_atraso: ['FIM DA FITA · QUITADO, POR POUCO', 'Os juros doeram, mas a última parcela fechou a conta. Benny guarda o livro. Você guarda a oficina, e o costume de olhar a rua antes de abrir a porta.'],
 };
 
 export class ShiftEndUI {
@@ -16,6 +19,7 @@ export class ShiftEndUI {
     const el = this.element = document.createElement('dialog');
     el.className = 'shift-end';
     el.innerHTML = '<header><small class="shift-kicker"></small><h2></h2></header><div class="shift-grid">'
+      + '<section class="shift-debt"><h3>Caderno do Benny</h3><ol></ol><p></p></section>'
       + '<section class="shift-machine"><h3>Secretária eletrônica</h3><ol></ol></section>'
       + '<section class="shift-paper"><h3>Jornal da manhã</h3><div></div></section>'
       + '<section class="shift-fax"><h3>Catálogo por fax</h3><div></div></section></div>'
@@ -24,7 +28,7 @@ export class ShiftEndUI {
     el.addEventListener('cancel', (e) => e.preventDefault());
   }
 
-  async open({ news = [], ending = null } = {}) {
+  async open({ news = [], ending = null, debt = null } = {}) {
     const d = this.director, el = this.element, state = d.state, career = d.scene.career.state;
     el.dataset.ending = ending || '';
     el.querySelector('.shift-kicker').textContent = ending ? 'CAM 02 · OFICINA · SEM SINAL' : `FIM DO TURNO · DIA ${state.day - 1 || 1}`;
@@ -47,6 +51,7 @@ export class ShiftEndUI {
     if (!paper.childElementCount) paper.innerHTML = '<p class="is-empty">Nenhuma notícia sobre você. Ainda.</p>';
     for (const key of news.map((n) => `${n.collection}:${n.item.id}`)) if (!state.seen.includes(key)) state.seen.push(key);
     this.renderFax();
+    this.renderDebt(debt);
     el.querySelector('.shift-summary').textContent = ending ? ENDINGS[ending][1]
       : `Caixa ${money(career.money)} · suspeita ${career.suspicion} · mortos na porta: ${state.kills.guilty + state.kills.innocent}`;
     const button = el.querySelector('.shift-continue');
@@ -54,6 +59,28 @@ export class ShiftEndUI {
     el.showModal(); tapeSfx.insert?.();
     await new Promise((resolve) => { button.onclick = resolve; });
     el.close();
+  }
+
+  // Benny's ledger: one carbon line per installment, stamped PAGO / ATRASADO, the next one circled.
+  renderDebt(debt) {
+    const state = this.director.state, d = state.debt || { paid: 0, missed: 0 }, list = this.element.querySelector('.shift-debt ol');
+    list.replaceChildren();
+    const next = debtStatus(state), done = d.paid + d.missed;
+    const history = state.debtHistory || (state.debtHistory = []);
+    if (debt) history[debt.index] = debt.paid ? 'paid' : 'missed';
+    DEBT.due.forEach((day, i) => {
+      const li = document.createElement('li');
+      const status = i < done ? (history[i] || (i < d.paid ? 'paid' : 'missed')) : next?.index === i ? 'next' : 'later';
+      li.dataset.status = status;
+      li.innerHTML = '<span></span><b></b><em></em>';
+      li.querySelector('span').textContent = `Parcela ${i + 1} · dia ${day}`;
+      li.querySelector('b').textContent = money(status === 'next' ? next.amount : DEBT.amounts[i]);
+      li.querySelector('em').textContent = { paid: 'PAGO', missed: 'ATRASADO', next: 'PRÓXIMA', later: '' }[status];
+      list.append(li);
+    });
+    const note = this.element.querySelector('.shift-debt p');
+    note.textContent = debt ? (debt.paid ? `Benny levou ${money(debt.amount)} do caixa hoje cedo.` : `Faltou dinheiro: ${money(debt.amount)} viraram ${money(debt.next?.amount ?? debt.amount)} com juros.`)
+      : next ? `Benny passa na manhã seguinte ao dia ${next.due}. Tenha ${money(next.amount)} no caixa.` : 'Conta fechada.';
   }
 
   renderFax() {

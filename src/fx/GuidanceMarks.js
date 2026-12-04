@@ -78,6 +78,27 @@ export class GuidanceMarks {
     this.finder = { ...summary.hotspot, kind, radius: Math.max(5, Math.sqrt(summary.hotspot.count / Math.PI) * 1.8) };
   }
 
+  // Residue markers: once most of the rug is done, every remaining patch pulses softly in the
+  // colour of what it still needs (red stain, amber dirt, violet product, blue water). Faint
+  // while a tool is pressed, clearer as soon as the player lifts it to look.
+  drawResidue(g, cell) {
+    const spots = this.summary?.spots;
+    if (!spots?.length || this.summary.share > G.residueShare) return;
+    const b = this.scene.rugBounds, s = this.scene.simulation, rowH = b.height / s.height;
+    const look = Math.min(1, this.idle * 3), base = .28 + look * .55;
+    const colors = { blood: 0xff2a3c, stain: 0xff4d6a, dirt: 0xffb43a, rinse: 0xc77dff, wet: 0x4fb4ff };
+    const saved = g.alpha; g.setAlpha(1);
+    for (const spot of spots) {
+      const x = b.x + (spot.x + .5) * cell, y = b.y + (spot.y + .5) * rowH;
+      const r = Math.max(9, Math.sqrt(spot.count / Math.PI) * cell * 1.25);
+      const pulse = .5 + .5 * Math.sin(this.clock * 3.4 + spot.x * .3 + spot.y * .2);
+      const color = colors[spot.kind] || colors.dirt;
+      g.fillStyle(color, (.1 + pulse * .12) * base); g.fillCircle(x, y, r * (1.25 + pulse * .2));
+      g.lineStyle(2.5, color, (.5 + pulse * .4) * base); g.strokeCircle(x, y, r * (1 + pulse * .12));
+    }
+    g.setAlpha(saved);
+  }
+
   draw() {
     const g = this.graphics, b = this.scene.rugBounds, s = this.scene.simulation;
     g.clear();
@@ -104,6 +125,7 @@ export class GuidanceMarks {
       const at = ring(this.finder.x, this.finder.y, this.finder.radius, 0x3fd3c3, this.clock * 4);
       label = { ...at, text: 'Falta aqui: ' + name + '\n' + tool, alpha: g.alpha };
     } else g.setAlpha(1);
+    this.drawResidue(g, cell);
     if (!label) { this.label.setVisible(false); return; }
     const small = this.scene.scale.width < 620;
     this.label.setFontSize(small ? '14px' : '18px').setText(label.text).setAlpha(label.alpha).setVisible(true);

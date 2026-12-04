@@ -1,5 +1,6 @@
 import { Orchestra } from './Instruments.js';
 import { TITLE_THEME } from './TitleTheme.js';
+import { SCORES } from './Scores.js';
 import { CHORDS, TONIC, rng, nextChord, voiceLead, createMotif, mutateMotif, realiseMotif, humanize, rubato } from './Theory.js';
 import { GAME_CONFIG } from '../../core/GameConfig.js';
 
@@ -70,6 +71,7 @@ export class MusicEngine {
     this.nextBeat = now + fade + .08;
     this.modeGain.gain.setTargetAtTime(1, now + fade, mode === 'work' ? 1.6 : .25);
     this.work = null;
+    this.score = null;
     this.drift = 0;
     this.modeStarted = now + fade;
   }
@@ -119,11 +121,14 @@ export class MusicEngine {
       const t = this.nextBeat - this.modeStarted;
       this.drift = Math.max(-.02, Math.min(.02, this.drift + humanize(this.random, .002, .004)));
       // The groove breathes less than the ambient score (a third of the rubato), but never locks.
+      const score = SCORES[this.mode];
       const bpm = this.mode === 'title'
         ? TITLE_THEME.bpm + (rubato(TITLE_THEME.bpm, t, this.drift) - TITLE_THEME.bpm) * .35
-        : rubato(cfg().workBpm + this.tension * cfg().workBpmTension, t, this.drift);
+        : score ? score.bpm + this.tension * score.tensionBpm + (rubato(score.bpm, t, this.drift) - score.bpm) * .4
+          : rubato(cfg().workBpm + this.tension * cfg().workBpmTension, t, this.drift);
       const dur = 60 / bpm;
       if (this.mode === 'title') this.titleBeat(this.beat, this.nextBeat, dur);
+      else if (score) score.beat(this, this.beat, this.nextBeat, dur);
       else this.workBeat(this.beat, this.nextBeat, dur);
       this.nextBeat += dur;
       this.beat++;

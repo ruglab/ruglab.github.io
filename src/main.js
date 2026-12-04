@@ -3,10 +3,15 @@ import '@fontsource/lilita-one/400.css';
 import '@fontsource-variable/nunito/wght.css';
 import '@fontsource/vt323/400.css';
 import '@fontsource/anton/400.css';
+import '@fontsource/caveat/600.css';
+import '@fontsource/caveat/700.css';
+import '@fontsource/permanent-marker/400.css';
+import '@fontsource/special-elite/400.css';
 import './styles.css';
 import './styles-retro.css';
 import './styles-diegetic.css';
 import './styles-door.css';
+import './styles-objects.css';
 import { WorkshopScene } from './scenes/WorkshopScene.js';
 import { keepFullscreen, showTitleScreen } from './ui/AppShell.js';
 import { music } from './audio/music/MusicEngine.js';
@@ -23,8 +28,8 @@ window.addEventListener('ruglab:ready', () => title.ready(), { once: true });
 window.addEventListener('ruglab:failed', (event) => title.failed(event.detail), { once: true });
 title.started.then(() => {
   window.__RUG_STARTED__ = true;
+  music.play('work'); // the campaign switches to the door / night score right after
   window.__RUG_LAB__?.scene.getScene('Workshop')?.startCampaign?.();
-  music.play('work');
   footage?.setMode('work');
   window.__RUG_LAB__?.scene.getScene('Workshop')?.workshopAudio?.start?.();
 });

@@ -53,8 +53,8 @@ export function jobProgress(s, sectors) {
     count++;
     const dirt = (s.drySoil[i] + s.embeddedSoil[i] + s.suspendedSoil[i] + s.foamDirt[i]) / soilScale(s.initialSoil[i]) + bloodSeen(s, i) * BLOOD_AS_DIRT;
     const rinsed = s.foam[i] < 0.035 && s.soap[i] < 0.025;
-    const isClean = dirt < 0.045 && rinsed;
-    const isDry = s.water[i] < 0.035 && s.wetness[i] < 0.03;
+    const isClean = dirt < 0.055 && rinsed;
+    const isDry = s.water[i] < 0.045 && s.wetness[i] < 0.04;
     clean += isClean ? 1 : Math.min(0.99, Math.max(0, 1 - dirt));
     dry += isDry ? 1 : Math.min(0.99, Math.max(0, 1 - (s.wetness[i] + s.water[i]) / 0.22));
     if (isClean && isDry) {
@@ -63,7 +63,7 @@ export function jobProgress(s, sectors) {
     }
   }
   // Sub-cell fringe tolerance; never round a visibly unfinished job to 100%.
-  const complete = count > 0 && finished / count >= 0.995;
+  const complete = count > 0 && finished / count >= 0.99;
   return { clean: complete ? 100 : Math.floor(clean / count * 100),
     dry: complete ? 100 : Math.floor(dry / count * 100),
     total: complete ? 100 : Math.min(99, Math.floor(clean / count * (70 + dry / count * 30))), complete };

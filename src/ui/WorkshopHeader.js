@@ -37,8 +37,14 @@ export class WorkshopHeader {
     this.note=progress.querySelector('.remaining-note');
     career.hud.classList.add('hud-plate');
     this.element.append(brand,progress,career.hud);root.append(this.element);
-    // Diegetic: a wall shelf holding a clipboard, a control box and a cash register.
-    requestAnimationFrame(()=>{dress(this.element,'shelf');dress(brand,'clipboard');dress(progress,'controlBox');dress(career.hud,'register');});
+    // Diegetic: loose objects on the floor around the rug: the work order on a clipboard,
+    // a taped to-do slip (checked off in pencil) and the cash tin with the employee badge.
+    this.element.classList.add('hud-objects');
+    progress.querySelector('.remaining-heading > span').textContent='A FAZER';
+    const badge=document.createElement('div');badge.className='career-badge';badge.setAttribute('aria-hidden','true');
+    badge.innerHTML='<span class="badge-photo"></span><span class="badge-holes"></span>';
+    career.hud.prepend(badge);
+    requestAnimationFrame(()=>{dress(brand,'clipboard');dress(progress,'paper');dress(career.hud,'tin');});
     this.updateIdentity();
   }
   updateIdentity(){
