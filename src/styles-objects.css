@@ -570,3 +570,5 @@ body.perf-low .step-stamp { filter: none !important; }
 .door-order { font-family: var(--typed, monospace) !important; transform: rotate(.5deg); }
 .door-order h3 { font: 400 18px var(--marker, sans-serif) !important; letter-spacing: .04em !important; }
 .door-order dl { font-size: 18px; }
+/* `font:` shorthands re-enable ligatures; the VCR font draws a broken "ﬁ". Force them off everywhere. */
+.caption-strip *, .tape-note *, .door-screen *, .footage *, .shift-end *, .step-stamp * { font-variant-ligatures: none !important; font-feature-settings: "liga" 0, "clig" 0 !important; }
