@@ -19,12 +19,12 @@
         var key = 'rug-lab-reload';
         function recover() {
           try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, '1'); } catch (_) {}
-          var q = location.search.replace(/([?&])r=d+&?/, '$1').replace(/[?&]$/, '');
-          location.replace(location.pathname + (q ? q + '&' : '?') + 'r=' + Date.now() + location.hash);
+          var q = location.search.split(/[?&]/).filter(function (p) { return p && p.indexOf('r=') !== 0; }).join('&');
+          location.replace(location.pathname + '?' + (q ? q + '&' : '') + 'r=' + Date.now() + location.hash);
         }
         addEventListener('error', function (e) {
           var t = e.target, url = t && (t.src || t.href) || '';
-          if (t && (t.tagName === 'SCRIPT' || t.tagName === 'LINK') && //assets//.test(url)) recover();
+          if (t && (t.tagName === 'SCRIPT' || t.tagName === 'LINK') && url.indexOf('/assets/') !== -1) recover();
         }, true);
         addEventListener('vite:preloadError', recover);
         addEventListener('load', function () { setTimeout(function () { try { sessionStorage.removeItem(key); } catch (_) {} }, 20000); });
