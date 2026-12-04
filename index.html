@@ -12,6 +12,24 @@
     <link rel="icon" type="image/png" href="art/game/app-icon-192.png" />
     <link rel="apple-touch-icon" href="art/game/app-icon-192.png" />
     <title>RUG LAB</title>
+    <script>
+      // After a deploy, a cached index.html can point at JS/CSS files that no longer exist (blank screen).
+      // If a game asset fails to load, reload once, bypassing the cached page.
+      (function () {
+        var key = 'rug-lab-reload';
+        function recover() {
+          try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, '1'); } catch (_) {}
+          var q = location.search.replace(/([?&])r=d+&?/, '$1').replace(/[?&]$/, '');
+          location.replace(location.pathname + (q ? q + '&' : '?') + 'r=' + Date.now() + location.hash);
+        }
+        addEventListener('error', function (e) {
+          var t = e.target, url = t && (t.src || t.href) || '';
+          if (t && (t.tagName === 'SCRIPT' || t.tagName === 'LINK') && //assets//.test(url)) recover();
+        }, true);
+        addEventListener('vite:preloadError', recover);
+        addEventListener('load', function () { setTimeout(function () { try { sessionStorage.removeItem(key); } catch (_) {} }, 20000); });
+      })();
+    </script>
   </head>
   <body>
     <main id="game" aria-label="RUG LAB — simulador de limpeza de tapetes"></main>
