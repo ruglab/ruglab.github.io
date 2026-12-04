@@ -11,6 +11,8 @@ Leia antes de começar, nesta ordem:
 2. `docs/content/WORLD_BIBLE.md`: o mundo que você mesmo já escreveu. Mantenha a continuidade.
 3. `src/content/README.md`: o esquema das coleções que o jogo já lê.
 
+> **Atualização 2026-12-03:** o trabalho segue `docs/FLUXO.md` (rodadas, issues com rótulo `codex` + `pronto`, PRs revisadas pelo Claude). Sua área: `public/art/`, `src/styles-*.css`, `src/content/**`, `.ink` e `docs/content/`. Em conflito com as regras abaixo, `docs/FLUXO.md` vence.
+
 ## Regras de convivência (obrigatórias)
 1. **Você só cria ou edita arquivos em:**
    - `src/content/**/*.json`: as coleções que já existem, validadas por `npm test`;
