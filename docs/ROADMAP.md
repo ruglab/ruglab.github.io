@@ -44,9 +44,9 @@
 ## F0: Fundação (antes de qualquer fase nova)
 
 - **Git:**
-  - `git init`, `.gitignore`, primeiro commit e repositório privado no GitHub;
-  - branches `engine/*` (Claude) e `content/*` (Codex), com PRs pequenos;
-  - hoje o projeto **não está em git**, e é o maior risco com dois agentes trabalhando em paralelo.
+  - feito: repositório público em https://github.com/ruglab/ruglab.github.io (MIT), publicado em https://ruglab.github.io pela branch `gh-pages`;
+  - branches `engine/*` (Claude) e `content/*`/`art/*` (Codex), com PRs pequenos; coordenação na issue #1;
+  - pendente: escopo `workflow` no token para enviar `.github/workflows` (CI e deploy por Actions).
 - **CI** (GitHub Actions): `npm ci && npm test && npm run build` em cada PR.
 - **E2E com @playwright/test:** consolidar `tests/shot.mjs` em testes de fumaça:
   - título → jogar;
@@ -60,6 +60,17 @@
   - revisar DevMenu/Laboratório F8 para o novo fluxo.
 
 **Aceite:** CI verde, um teste E2E por fluxo e um diagrama de estados documentado em `docs/TECH_ARCHITECTURE.md`.
+
+## Estado em 2026-12-03 (Porta v2 integrada)
+
+- **F1 porta:** jogável (CAM 01, olho mágico, ficha, jornal, caderno, aceitar/recusar/polícia, entrega na porta).
+- **F2 narrador:** legendas com retrato e registro, falas em Ink. Falta: voz e mais expressões.
+- **F3 investigação:** sinais por categoria e laboratório, regra de justiça testada. Falta: gerador procedural de casos.
+- **F4 decisões:** gaveta e espingarda (noite 2+), desfechos, suspeita, aliases, jornal e secretária, finais `preso` e `investigado`.
+- **F5 tutorial:** fita do tio (dia com Mabel, noite curta com Ellis).
+- **F6 riqueza:** fax vende laboratórios e ferramentas de investigação. Falta: visual por laboratório, ferramentas de trabalho unificadas com a loja (U) e efeito dos produtos.
+- **F7 sandbox:** Livro de serviços (C) e `?sandbox`.
+- **F8/F9:** não iniciadas.
 
 ## F1: A porta (recepção do cliente)
 
@@ -268,7 +279,7 @@ Cada produto tem efeito distinto na simulação e **risco**: misturar cloro com 
 | Validação do conteúdo no editor | JSON Schema exportado do ContentSchema + **ajv** | O Codex vê erros no editor |
 | Phaser 4 | Avaliar quando estiver estável | Não migrar agora; o pipeline WebGL próprio é sensível |
 
-## Formatos de conteúdo novos (o Codex escreve em `content-drafts/` até o motor criar o esquema)
+## Formatos de conteúdo novos (integrados em `src/content/` e validados; `content-drafts/` foi aposentado)
 
 - `content-drafts/visitors/<id>.json`: a aparência por camadas e o papel na porta. Campos:
   - `client` (id existente);

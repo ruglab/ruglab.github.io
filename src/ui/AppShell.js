@@ -4,6 +4,8 @@ import { music } from '../audio/music/MusicEngine.js';
 import { tapeSfx } from '../audio/TapeSfx.js';
 import { createCareerRugDefinition, seededRandom } from '../rug/RugDefinition.js';
 import { CAREER_KEY } from '../career/CareerProgression.js';
+import { loadArt } from '../fx/VhsArt.js';
+import '../styles-vhs-art.css';
 
 // App shell: diegetic title (dirty rug under a lamp, a squeegee opens the clean stripe),
 // permanent fullscreen, and a foam wipe into the workshop. See docs/VISUAL_IDENTITY.md §8.
@@ -77,6 +79,15 @@ function paintTitleRug(clean, dirty) {
 }
 
 export function showTitleScreen() {
+  const params = new URLSearchParams(location.search);
+  const visitPreview = params.get('art-door');
+  if (visitPreview && params.has('case') && params.has('play')) {
+    window.addEventListener('ruglab:ready', () => {
+      import('./DoorArtPreview.js').then(({ showDoorArtPreview }) => {
+        showDoorArtPreview(visitPreview, window.__RUG_LAB__?.scene.getScene('Workshop')?.job);
+      });
+    }, { once: true });
+  }
   const quick = storage(INTRO_SEEN) === '1';
   let career = null;
   try { career = JSON.parse(storage(CAREER_KEY) || 'null'); } catch { /* fresh profile */ }
@@ -107,6 +118,12 @@ export function showTitleScreen() {
     <div class="title-tape" aria-hidden="true"><i></i><span>PLAY ▶</span></div>
     <button class="title-insert" type="button"><span class="title-insert-slot" aria-hidden="true"></span><b>INSIRA A FITA</b><small>clique ou pressione qualquer tecla</small></button>`;
   document.body.append(screenEl);
+  loadArt('title').then((image) => {
+    if (image && screenEl.isConnected) {
+      screenEl.style.setProperty('--vhs-title-art', `url("${image.src}")`);
+      screenEl.classList.add('has-vhs-art');
+    }
+  });
   paintTitleRug(screenEl.querySelector('.title-rug-clean'), screenEl.querySelector('.title-rug-dirty'));
   screenEl.querySelectorAll('.title-dust i').forEach((dot, n) => {
     const r = seededRandom(n + 3);

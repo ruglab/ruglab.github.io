@@ -1,0 +1,46 @@
+.title-screen.has-vhs-art {
+  background:
+    linear-gradient(90deg, #0b111051 10%, #0b111036 50%, #0b1110a8),
+    var(--vhs-title-art) center 56% / cover no-repeat,
+    #1d1a16;
+}
+
+.title-screen.has-vhs-art .title-rug {
+  filter: drop-shadow(0 12px 24px #000d);
+}
+
+.title-screen.has-vhs-art .title-head,
+.title-screen.has-vhs-art .title-foot {
+  filter: drop-shadow(0 2px 9px #080b08);
+}
+
+.door-peep-glass .vhs-art-portrait {
+  background: radial-gradient(ellipse at 50% 35%, #4d4636, #101818 72%);
+  transform-origin: 50% 70%;
+  animation: vhs-portrait-breath 4.8s ease-in-out infinite alternate;
+}
+
+body.door-open .footage-osd-bl,
+body.door-open .footage-osd-tr {
+  visibility: hidden;
+}
+
+.vhs-evidence-preview {
+  float: right;
+  margin: 0 0 .3rem .55rem;
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+}
+
+@keyframes vhs-portrait-breath {
+  to { transform: translateY(.6%) scale(1.025); }
+}
+
+@media (max-width: 700px) {
+  .title-screen.has-vhs-art { background-position: center, 58% center, center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .door-peep-glass .vhs-art-portrait { animation: none; }
+}

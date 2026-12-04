@@ -146,3 +146,15 @@ Verificação:
 - os materiais custam cerca de 0,9 s na carga, uma única vez e em cache.
 
 O som foi verificado só por código, sem audição.
+
+### 2026-12-03 — Integração da Porta v2
+
+- Conteúdo dos lotes A–F (Codex) movido de `content-drafts/` para coleções validadas em `src/content`; Ink compilado por `scripts/compile-ink.mjs`.
+- Motor: `Campaign.js` (regras), `CampaignDirector.js`, `DoorUI`, `CaptionStrip`, `ShiftEndUI`, `PixelPortrait`, `GameEvents`, `Dialogue`. Entrega da bancada passa pela porta.
+- Verificação: 134 testes, build e passeio no Chromium com `tests/door-e2e.mjs`. Corrigido: remetente de recado mostrado como id.
+- O piloto PS1 VHS do Codex estava no mesmo checkout e foi preservado e publicado junto.
+
+### 2026-12-03 — Piloto PS1 VHS
+
+- Foram geradas dez imagens-mestre e integrada uma prévia local de abertura, CAM 01, ficha e bancada. A galeria fica em `/art/preview.html` e a referência dos ativos em `docs/VHS_ART_PILOT.md`.
+- Verificados em Chromium a folha de imagens, a abertura, o rosto do Vance na porta, a ficha e o retorno ao caso jogável. Sem publicação remota nesta sessão.

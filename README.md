@@ -32,16 +32,22 @@ RUG LAB é um simulador de limpeza de tapetes visto de cima, gravado como fita d
   - música procedural;
   - cenário cozido como campo de altura;
   - HUD embutido no cenário.
-- **Narrativa como dados** (`src/content/`): clientes, casos, recados, recortes, fitas, mistérios, cenários.
+- **A porta (Porta v2):**
+  - a campainha toca e a CAM 01 mostra o cliente; você usa câmera, olho mágico, ficha e jornal e anota tudo no caderno;
+  - você decide: aceitar, recusar, chamar a polícia ou, a partir da noite 2, abrir a gaveta e pegar a espingarda;
+  - fluxo porta → bancada → porta (entrega) → fim do turno com secretária eletrônica, jornal da manhã e catálogo por fax;
+  - 33 visitantes com diálogos em Ink, legendas com retrato em pixel art, aliases que voltam com outro nome e finais (preso, oficina lacrada);
+  - tutorial guiado pela fita do tio (um dia e uma noite curta).
+- **Piloto visual PS1 VHS:** abertura, CAM 01 noturna, piso e quatro retratos em arte raster, com volta à arte procedural (`?art=classic`).
+- **Sandbox:** o Livro de serviços (C) ou `?sandbox` abre serviços sem passar pela porta.
+- **Narrativa como dados** (`src/content/`): clientes, casos, visitantes, sinais, desfechos, narrador, laboratórios, ferramentas, produtos, recados, recortes, fitas, mistérios, cenários e diálogos `.ink` compilados no build.
 
 ## Para onde vai
 
 O plano completo está em [`docs/ROADMAP.md`](docs/ROADMAP.md):
-- receber os clientes na porta;
-- achar padrões no cliente, no tapete e nos documentos;
-- decidir: aceitar, recusar, chamar a polícia ou atirar;
-- narrador com retratos em pixel art;
-- tutorial;
+- mais investigação (gerador de casos e mais sinais por laboratório);
+- produtos com efeito na simulação e visual próprio para cada laboratório;
+- voz dos personagens e retratos com mais expressões;
 - laboratórios em níveis de riqueza;
 - cenários externos;
 - o porão.

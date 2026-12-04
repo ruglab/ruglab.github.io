@@ -1,5 +1,11 @@
 # Known Issues
 
+- Porta v2: os laboratórios mudam câmera e inspeção, mas não o visual da oficina. Ferramentas de trabalho do fax remetem à loja (U). Produtos não têm efeito (F6). Sem voz além dos bipes da legenda.
+- Noite sem visitante devido traz um passante com tapete diurno. `deadline_checked` do tutorial dispara sozinho quando o prazo passa de 5%.
+- Os dois agentes publicam com a mesma conta do GitHub; não há aprovação formal separada nem proteção da `main`. Workflows de CI/Pages aguardam o escopo `workflow`.
+
+- O piloto PS1 VHS cobre quatro identidades e a porta noturna. O elenco restante e a porta diurna mantêm arte procedural. Os retratos do piloto têm movimento sutil e variação de expressão por iluminação. Quadros próprios de fala e piscada seguem pendentes.
+
 - A garantia de unicidade cobre uma sequência armazenada. Apagar os dados do site, iniciar outro perfil ou trocar de dispositivo começa outra sequência. Memória sem armazenamento cobre apenas a sessão.
 - A simulação v4 custou mais em um teste sintético com a grade inteira inundada. Falta medir quadros perdidos em dispositivo físico durante serviços reais.
 - A progressão ainda precisa de uma sessão manual inteira com equipamento básico para medir a duração até a primeira melhoria.

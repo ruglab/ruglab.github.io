@@ -1,8 +1,10 @@
 import { drawToolModel } from '../fx/ToolModel.js';
 import { TOOLS } from '../tools/ToolCatalog.js';
 import { dress } from './HudMaterials.js';
+import { artEnabled, artUrl } from '../fx/VhsArt.js';
 
 const ACCENTS = ['#5ab8ff', '#b07cff', '#ff5c8a', '#3fd3c3', '#ffd23f'];
+const TOOL_ART = { hose: 'hose', product: 'soap', rotary: 'rotary', squeegee: 'squeegee', vacuum: 'extractor' };
 
 export class WorkshopDock {
   constructor(scene, root) {
@@ -38,7 +40,11 @@ export class WorkshopDock {
       button.querySelector('kbd').textContent = index + 1;
       button.querySelector('kbd').setAttribute('aria-hidden', 'true');
       button.querySelector('span').textContent = label;
-      button.querySelector('img').src = this.toolArt(tool);
+      const image = button.querySelector('img');
+      if (artEnabled() && TOOL_ART[tool]) {
+        image.addEventListener('error', () => { image.src = this.toolArt(tool); }, { once: true });
+        image.src = artUrl(TOOL_ART[tool]);
+      } else image.src = this.toolArt(tool);
       button.onclick = () => scene.setTool(tool);
       this.buttons.set(tool, button);
       this.element.querySelector('.dock-tools').append(button);

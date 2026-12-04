@@ -1,5 +1,20 @@
 # Project State
 
+## Porta v2 integrada — 2026-12-03
+
+- Publicação atual: https://ruglab.github.io (branch `gh-pages`, deploy manual a partir da `main`). Repositório público `ruglab/ruglab.github.io`. A menção ao chatgpt.site mais abaixo é histórica.
+- Campanha jogável: campainha → CAM 01 (câmera, olho mágico, ficha, jornal, caderno) → aceitar/recusar/polícia → bancada → entrega na porta → fim do turno (secretária, jornal, fax). Gaveta e espingarda a partir da noite 2. Suspeita ≥ 12 ou dois inocentes mortos encerram a fita; rebobinar mantém dinheiro, equipamento e galeria.
+- Estado em `career.state.campaign` (save v1 inalterado; carreiras com serviços pulam o tutorial). Regras puras em `src/campaign/Campaign.js`; cola com a cena em `CampaignDirector.js`; UI em `DoorUI`, `CaptionStrip` (legendas e fita do tio) e `ShiftEndUI`.
+- Conteúdo: 33 visitantes, sinais, desfechos, narrador, laboratórios, ferramentas e produtos em `src/content`, validados; 35 roteiros Ink compilados antes de dev, build e test.
+- Verificado: `npm test` 134/134, `npm run build`, e `tests/door-e2e.mjs` no Chromium (tutorial dia/noite, inocente enganoso, Ventura liberada, retorno como Hugh Fen, polícia, jornal, secretária, recarga do save) sem erro de console.
+- Depende de fases futuras: visual por laboratório, ferramentas de trabalho do fax unificadas com a loja (U), efeito dos produtos (F6), voz, gerador procedural de casos.
+
+## Piloto visual PS1 VHS — 2026-12-03
+
+- Dez imagens-mestre autorais e recortes para o jogo. A abertura, a CAM 01 noturna, o piso, o HUD e os rostos de Victor, Harvey, Ellis e Nora já usam os novos ativos no checkout local.
+- `/art/preview.html` mostra a galeria. `/?play&case=ventura_escritorio&art-door=ventura` abre a porta em modo de inspeção visual e permite voltar à bancada. `art=classic` seleciona a arte procedural.
+- Verificação local de galeria, título, inspeção da ficha, retorno à bancada, ícones e piso. O piloto ainda está em revisão para expansão de elenco e demais cenários. Ver [VHS_ART_PILOT](../docs/VHS_ART_PILOT.md).
+
 ## Noite, conteúdo, HUD embutido e avarias — 2026-12-03
 
 - Fase 1 da história implementada: sangue (fresco, fixado, vestígio, água rosada), água fria/quente (T), lanterna de luminol (L), prazo até 06:00 e veredito de entrega com suspeita na carreira (`suspicion`, `flags`, `cases`).

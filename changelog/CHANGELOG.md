@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-03 — Porta v2: receber, investigar, decidir
+
+- A campainha leva à CAM 01: câmera, olho mágico, ficha, jornal e caderno. Decisões: aceitar, recusar, chamar a polícia; da noite 2 em diante, gaveta e espingarda.
+- A peça pronta volta à porta; o pagamento depende da decisão na entrega. Fim do turno com secretária eletrônica, jornal da manhã e catálogo por fax (laboratórios e ferramentas de investigação).
+- Legendas do narrador com retrato em pixel art e registro; tutorial guiado pela fita do tio.
+- 33 visitantes com diálogos Ink, aliases que voltam com outro nome, desfechos, suspeita e finais. O Livro de serviços (C) segue como sandbox.
+
+## 2026-12-03 — Piloto visual PS1 VHS
+
+- Abertura ilustrada, porta noturna, ardósia na bancada, quatro retratos, ícones de ferramentas, imagens de evidência e ícone de aplicativo em raster.
+- Galeria em `/art/preview.html` com acesso à prévia de CAM 01 e ao caso jogável. Roteamento e imagens do piloto descritos em [VHS_ART_PILOT](../docs/VHS_ART_PILOT.md).
+
 ## 2026-12-03 — Noite: sangue, luminol, conteúdo, HUD embutido e tapetes avariados
 
 - Novo (fase 1 da história): clientes da madrugada trazem tapetes com sangue. Água fria solta o sangue; água quente (tecla T) o cozinha na fibra, e aí só a enzima resolve. Toda limpeza deixa vestígio invisível. Prazo até 06:00 no OSD. Na entrega, o cliente acende a lanterna de luminol (L para conferir antes) e o veredito (limpo / vestígios / sangue à vista) define o pagamento e a suspeita.

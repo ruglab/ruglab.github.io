@@ -159,3 +159,15 @@
 ### ADR-0025 — Premissa da porta: investigar, decidir, atirar
 
 - 2026-12-03, aceita pelo usuário. O jogo combina o sandbox de limpeza com recepção na porta (CAM 01), padrões em cliente/tapete/documento e decisão irreversível (aceitar, recusar, polícia, atirar). Regras: justiça (psicopata com ≥3 sinais em ≥2 categorias), certeza do jogador (sem medidor de culpa), violência por insinuação. Plano em docs/ROADMAP.md (F0–F9); conteúdo novo em content-drafts/ até o esquema existir.
+
+### ADR-0026 — Integração da Porta v2: coleções, Ink e estado de campanha
+
+- 2026-12-03, aceita. Os formatos da porta viram coleções validadas em `src/content` (`visitors`, `tells`, `outcomes`, `narrator`, `labs`, `tools`, `products`) e `content-drafts/` sai do projeto. Diálogos ficam em `src/content/dialogue/*.ink`; `scripts/compile-ink.mjs` valida as tags (speaker, mood, tell, wait) e gera `src/generated/ink` (ignorado pelo git) antes de dev, build e test.
+- Estado da campanha em `career.state.campaign`, sem subir a versão do save; carreiras com serviços pulam o tutorial. Regras puras e testáveis em `Campaign.js`; identidade segue `returnOf`; flags `atirou_/liberou_/denunciou_/recusou_<cliente>` disparam retornos.
+- Decisão: atirar em culpado +1 de suspeita; em inocente +5 e dois inocentes encerram (`preso`); suspeita ≥ 12 encerra (`investigado`). Entregar a culpado com veredito limpo conta como cúmplice. Rebobinar zera campanha, flags, casos e suspeita, mas mantém dinheiro, equipamento e galeria.
+- Serviços do Livro (C) e `?sandbox`/`?case` não passam pela porta.
+
+### Piloto visual PS1 VHS — ativos raster e sinais condicionados
+
+- 2026-12-03, aceita. O jogo usa artes WebP com alternativa procedural. A aplicação centraliza URLs e cache de imagens em `VhsArt.js`. O nome de apresentação do alias não redefine a identidade visual. A arte que não consegue representar um sinal ativo volta ao desenho procedural.
+- O efeito VHS continua na câmera e na camada DOM. As imagens-mestre não incluem estática ou textos de câmera. A prévia isolada reutiliza a porta e volta à bancada sem gravar uma decisão.

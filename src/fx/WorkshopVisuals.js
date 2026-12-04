@@ -6,6 +6,7 @@ import { GAME_CONFIG } from '../core/GameConfig.js';
 import { workshopZones, pressureCoupling, paintWorkshopSet, paintWorkshopLight } from './WorkshopSet.js';
 import { ContactFeedback } from './ContactFeedback.js';
 import { damageProfile, holeDistance, fringeMissing } from '../rug/RugDamage.js';
+import { loadArt } from './VhsArt.js';
 
 const RUBBER_HOSE = [
   [4, 0x171916, 10, .24],
@@ -23,9 +24,16 @@ export class WorkshopVisuals {
     this.drainSwirl = scene.add.graphics().setDepth(1);
     const canvas = createWorkshopFloor();
     if (scene.textures.exists('workshop-floor')) scene.textures.remove('workshop-floor');
-    scene.textures.addCanvas('workshop-floor', canvas);
+    const floorTile = scene.textures.addCanvas('workshop-floor', canvas);
     this.floor = scene.add.tileSprite(0, 0, 1, 1, 'workshop-floor').setOrigin(0).setDepth(-3);
     this.floor.setTileScale(canvas.width === 512 ? .945 : .63);
+    loadArt('slate').then((image) => {
+      if (!image || scene.textures.get('workshop-floor') !== floorTile) return;
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
+      floorTile.refresh();
+      this.floor.dirty = true;
+    });
     this.cable = scene.add.graphics().setDepth(3);
     this.feedback = new ContactFeedback(scene);
     this.setCanvas = document.createElement('canvas');

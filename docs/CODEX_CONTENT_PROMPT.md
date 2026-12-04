@@ -14,14 +14,14 @@ Leia antes de começar, nesta ordem:
 ## Regras de convivência (obrigatórias)
 1. **Você só cria ou edita arquivos em:**
    - `src/content/**/*.json`: as coleções que já existem, validadas por `npm test`;
-   - `content-drafts/**`: os formatos **novos** da premissa da porta (JSON e `.ink`). O motor ainda não lê essa pasta, e o Claude cria o esquema quando chegar a fase;
+   - `src/content/dialogue/*.ink` e as coleções da porta (`visitors`, `tells`, `outcomes`, `narrator`, `labs`, `tools`, `products`), já validadas por `npm test`. `content-drafts/` foi aposentado em 2026-12-03 (Porta v2 integrada);
    - `docs/content/**/*.md`: bíblia, notas e propostas.
 2. **Nunca edite** nada fora dessas pastas:
    - nenhum `.js`, `.css` ou `.html`;
    - nem `package.json`, `tests/`, `context/`, `tasks/`, `AGENTS.md` ou `docs/ROADMAP.md`;
    - nem `ContentSchema.js`, `ContentRegistry.js` ou `src/content/README.md`.
    Ideias que precisam de motor vão para `docs/content/PROPOSTAS_DE_MOTOR.md`.
-3. **Não adicione campos novos** aos JSON de `src/content` (o teste rejeita campos desconhecidos). Coisas novas (papel do cliente, sinais, desfechos) vão em `content-drafts/`, ligadas pelo `id`. A exceção é `wear` (0–1) em `cases`, que já é aceito.
+3. **Não adicione campos novos** aos JSON de `src/content` (o teste rejeita campos desconhecidos). Campos novos são pedidos em `docs/content/PROPOSTAS_DE_MOTOR.md` e na issue #1 do GitHub. A exceção é `wear` (0–1) em `cases`, que já é aceito.
 4. **Não renomeie nem apague** objetos existentes. Para mudar um texto antigo, edite só o texto, sem mudar o `id`.
 5. **Não faça commit, rebase, reset nem formatação em massa.** Não rode `npm install`. Se o projeto estiver em git, trabalhe só na branch que o usuário indicar.
 6. Ao fim de cada lote, rode `npm test`. Os testes `content: ...` precisam passar. Falhas de motor não são seu escopo: avise e siga.
