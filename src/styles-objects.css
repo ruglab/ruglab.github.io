@@ -301,20 +301,16 @@
 /* ==========================================================================
    End of shift: the desk at dawn, seen from above. Objects, not windows:
    Benny's ledger · the answering machine (messages as transcription slips) ·
-   the morning paper · fax paper curling out of the machine. The title key art
-   (GPT) is the room behind, blurred by the morning.
+   the morning paper · fax paper curling out of the machine.
    ========================================================================== */
 dialog.shift-end {
   width: 100vw !important; height: 100vh !important; max-width: none !important; max-height: none !important; margin: 0 !important;
   padding: clamp(18px, 3vw, 40px) clamp(18px, 4vw, 64px) !important; border: 0 !important; border-radius: 0 !important; overflow: auto;
   color: #1d1b16 !important;
   background:
-    radial-gradient(ellipse at 50% 40%, #00000000, #000000b0 80%),
-    linear-gradient(180deg, #ffbf7a1c, #00000000 40%),
-    repeating-linear-gradient(92deg, #ffffff05 0 2px, #00000008 2px 7px),
-    linear-gradient(180deg, #4b3322, #2c1d13) !important;
+    radial-gradient(ellipse at 50% 40%, #0002, #000b 90%),
+    #2c1d13 url("/art/game/dawn-desk.webp") center / cover no-repeat !important;
 }
-dialog.shift-end::backdrop { background: #000 url("/art/game/title.webp") center / cover no-repeat; filter: blur(6px) brightness(.45); }
 dialog.shift-end header { text-align: center; margin-bottom: 18px; }
 dialog.shift-end header small { font: 400 15px var(--font-vcr, monospace); color: #ff5a44; letter-spacing: .3em; }
 dialog.shift-end h2 { font: 400 clamp(30px, 3.4vw, 48px) var(--marker) !important; color: #f3ead2 !important; letter-spacing: .02em !important; text-shadow: 3px 4px 0 #0008; transform: rotate(-1deg); }
@@ -559,7 +555,32 @@ body.perf-low .restoration-ui .workshop-dock.hud-objects > *, body.perf-low .res
 body.perf-low .step-stamp { filter: none !important; }
 
 /* ---------- door: clippings as real newsprint, the work order typed ---------- */
-.door-paper { background: #ece6d3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Crect width='4' height='4' fill='%23000' opacity='.025'/%3E%3C/svg%3E"); transform: rotate(-.6deg); }
+.door-paper { background: #ece6d3; transform: rotate(-.6deg); }
+.door-paper { background-image: url("/art/game/newsprint.webp"); }
+
+[data-control="orders"] { --raster-icon: url("/art/game/orders-control.webp"); }
+[data-control="workshop"] { --raster-icon: url("/art/game/workshop-control.webp"); }
+[data-control="gallery"] { --raster-icon: url("/art/game/gallery-control.webp"); }
+[data-control="xray"] { --raster-icon: url("/art/game/xray-control.webp"); }
+[data-control="wallpaper"] { --raster-icon: url("/art/game/wallpaper-control.webp"); }
+[data-control="sound"] { --raster-icon: url("/art/game/sound-control.webp"); }
+[data-control="fullscreen"] { --raster-icon: url("/art/game/fullscreen-control.webp"); }
+[data-control] .control-icon {
+  background: var(--raster-icon) center / contain no-repeat;
+}
+[data-control] .control-icon svg { display: none; }
+
+.title-tape-item {
+  background: #211c18 url("/art/game/menu-tape.webp") 96% center / 64px auto no-repeat !important;
+  padding-right: 76px !important;
+}
+
+.restoration-ui .workshop-dock.hud-objects .dock-tools[data-dressed="mat"] {
+  background-image: url("/art/game/rubber-mat-hud.webp") !important;
+}
+.restoration-ui .workshop-dock.hud-objects .dock-note[data-dressed="sticky"] {
+  background-image: url("/art/game/sticky-note-hud.webp") !important;
+}
 .door-paper h3 { font: 900 22px Georgia, "Times New Roman", serif !important; letter-spacing: .02em !important; color: #1d1b16 !important; border-bottom: 3px double #1d1b16; padding-bottom: 4px; text-transform: none; }
 .door-clip { background: transparent !important; border: 0 !important; border-bottom: 1px dashed #8a826d !important; border-radius: 0 !important; box-shadow: none !important; color: #1d1b16 !important; cursor: pointer; padding: 8px 2px !important; }
 .door-clip small { font: 400 12px var(--typed, monospace) !important; color: #6c6555 !important; letter-spacing: .04em; }

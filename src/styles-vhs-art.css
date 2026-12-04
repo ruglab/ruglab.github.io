@@ -15,8 +15,7 @@
 }
 
 .door-peep-glass .vhs-art-portrait {
-  background: radial-gradient(ellipse at 50% 35%, #4d4636, #101818 72%);
-  transform-origin: 50% 70%;
+  transform-origin: center;
   animation: vhs-portrait-breath 4.8s ease-in-out infinite alternate;
 }
 

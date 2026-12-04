@@ -1,5 +1,11 @@
 # Project State
 
+## Expansão da arte PS1 VHS
+
+- 22 imagens-mestre e 112 arquivos WebP para o jogo. A prévia de arte carregou as 32 imagens-mestre, incluindo as 10 do piloto.
+- O olho mágico usa fundo raster e centraliza o Canvas do retrato. A mesa do amanhecer, as fitas, o jornal, os ícones dos controles e parte do HUD usam texturas raster pelo CSS.
+- A integração JavaScript dos visitantes, da CAM 01 diurna e das ferramentas em uso segue na [issue #33](https://github.com/ruglab/ruglab.github.io/issues/33).
+
 ## Overhaul gráfico, musical e de progressão — 2026-12-04
 
 - HUD de objetos soltos sobre o chão (ADR-0027): prancheta, bilhete "A fazer", lata e crachá, higrômetro, ferramentas no tapete de borracha e post-it. O layout fica em `src/styles-objects.css` e as texturas em `HudMaterials`. Verificado em 1280×720, 1280×800 e 1024×768. O celular fica fora por decisão do dono.

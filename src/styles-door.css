@@ -71,9 +71,21 @@ body.door-open .caption-strip { bottom: 14px; }
 @keyframes door-flash { from { opacity: .5; } to { opacity: 0; } }
 .door-side { display: flex; flex-direction: column; gap: 10px; min-height: 0; overflow: auto; }
 .door-peep { position: relative; align-self: center; display: grid; justify-items: center; gap: 4px; color: #7f9a94; font-size: 16px; }
-.door-peep-glass { width: 150px; height: 150px; border-radius: 50%; overflow: hidden; background: #0e1312;
+.door-peep-glass { position: relative; width: 150px; height: 150px; border-radius: 50%; overflow: hidden; background: #0e1312;
   box-shadow: 0 0 0 6px #2a2420, 0 0 0 8px #000, inset 0 0 30px #000; display: grid; place-items: center; }
-.door-peep-glass canvas { width: 170px; height: 170px; image-rendering: pixelated; filter: sepia(.25) contrast(1.05); }
+.door-screen[data-shift="night"] .door-peep-glass { background: #0e1312 url("/art/game/peephole-out.webp") center / cover no-repeat; }
+.door-screen[data-shift="day"] .door-peep-glass { background: #0e1312 url("/art/game/porch-day.webp") center / cover no-repeat; }
+.door-peep-glass canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; filter: sepia(.25) contrast(1.05); }
+.door-tools [data-inspect="camera"]:focus-visible,
+.door-tools [data-inspect="peephole"]:focus-visible {
+  outline: 2px solid #ffd27a;
+  outline-offset: 2px;
+}
+.door-stage:has([data-inspect="camera"]:focus) .door-cam,
+.door-stage:has([data-inspect="peephole"]:focus) .door-peep-glass {
+  outline: 2px solid #ffd27a;
+  outline-offset: 2px;
+}
 .door-tools { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
 .door-order, .door-paper { background: #e7e1cf; color: #24221d; padding: 10px 12px; border-radius: 2px; box-shadow: 2px 4px 0 #0008; font-size: 19px; }
 .door-order[hidden], .door-paper[hidden] { display: none; }

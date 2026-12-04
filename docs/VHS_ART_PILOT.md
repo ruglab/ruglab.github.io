@@ -1,5 +1,11 @@
 # Piloto visual PS1 VHS
 
+## Expansão de arte
+
+A galeria inclui 22 novas imagens-mestre em WebP. As seis pranchas do elenco fornecem figura e retrato de 23 visitantes e do Tio. O retrato do protagonista tem uma prancha própria. Os seis disfarces usam acessórios separados para preservar a identidade do visitante. As outras pranchas contêm a CAM 01 de dia, a rua vista da lente, a mesa do amanhecer, equipamentos e texturas.
+
+Os 112 arquivos em `public/art/game/` desta expansão usam nomes prontos para o carregador. O CSS aplica a rua à lente, a mesa ao fim do turno, os ícones raster aos controles e novos materiais ao jornal, às fitas e à bandeja. A integração da câmera diurna, dos personagens e das ferramentas em uso passa pela [issue #33](https://github.com/ruglab/ruglab.github.io/issues/33).
+
 O piloto reúne a abertura, a CAM 01 noturna, o piso de ardósia, quatro personagens, ferramentas, objetos de evidência e o ícone do aplicativo. O ImageGen integrado gerou as imagens-mestre. As versões WebP estão em `public/art/masters/`. Os recortes WebP e os ícones PNG de 192 e 512 px estão em `public/art/game/`.
 
 ## Visualização local

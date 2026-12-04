@@ -1,5 +1,7 @@
 # Known Issues
 
+- Os novos recortes de visitantes e ferramentas estão disponíveis no projeto. O carregador da campanha ainda precisa usar os recortes, e os controles da porta ainda precisam alternar a vista. [Issue #33](https://github.com/ruglab/ruglab.github.io/issues/33)
+
 - A rodada da issue #22 parou antes de gerar a arte. A leitura voltou a funcionar no clone com a configuração de sandbox que o Diretor agora seleciona. O pedido de arte segue pendente e os registros da primeira tentativa foram preservados.
 
 - Porta v2: os laboratórios mudam câmera e inspeção, mas não o visual da oficina. Ferramentas de trabalho do fax remetem à loja (U). Produtos não têm efeito (F6). Sem voz além dos bipes da legenda.

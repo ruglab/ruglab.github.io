@@ -1,5 +1,10 @@
 # Changelog
 
+## Expansão da arte PS1 VHS
+
+- Adiciona a nova arte do elenco, da CAM 01 diurna, dos objetos e dos materiais à galeria.
+- Centraliza o retrato no olho mágico e aplica imagens raster ao fim do turno, aos controles e a elementos do HUD e da porta.
+
 ## 2026-12-04 — Porta leve no tablet
 
 - Com a porta ou o fim de turno abertos, a oficina dorme: a cena do Phaser fica pausada e invisível. Antes ela continuava simulando e desenhando por baixo da tela da porta e travava o tablet.
