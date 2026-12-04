@@ -23,6 +23,10 @@ import { WorkshopAudio } from '../audio/WorkshopAudio.js';
 import { CareerProgression } from '../career/CareerProgression.js';
 import { WorkshopDesignSequence } from '../rug/WorkshopDesignSequence.js';
 import { commissionRug, commissionCase } from '../career/ContractCatalog.js';
+import { CampaignDirector } from '../campaign/CampaignDirector.js';
+import { gameEvents } from '../campaign/GameEvents.js';
+
+const TOOL_EVENT = { hose: 'tool_hose_used', product: 'tool_product_used', rotary: 'tool_rotary_used', squeegee: 'tool_squeegee_used', vacuum: 'tool_extractor_used' };
 
 export class WorkshopScene extends Phaser.Scene {
   constructor() {
@@ -34,7 +38,7 @@ export class WorkshopScene extends Phaser.Scene {
     const status = document.createElement('p');
     status.className = 'atelier-loading'; status.textContent = 'Preparando o tapete…';
     document.body.append(status);
-    this.initializeWorkshop().then(() => { this.ready = true; status.remove(); window.dispatchEvent(new Event('ruglab:ready')); }).catch(error => {
+    this.initializeWorkshop().then(() => { this.ready = true; status.remove(); window.dispatchEvent(new Event('ruglab:ready')); this.startCampaign(); }).catch(error => {
       status.textContent = 'Não foi possível abrir a oficina. '+error.message;
       window.dispatchEvent(new CustomEvent('ruglab:failed', { detail: 'Erro ao abrir a oficina' }));
       console.error(error);
@@ -50,7 +54,12 @@ export class WorkshopScene extends Phaser.Scene {
     const [design] = await this.designSequence.reserve(this.career.level);
     // ?case=<id> previews a narrative case from src/content/cases (content authoring).
     const previewCase = new URLSearchParams(location.search).get('case');
-    this.job = (previewCase && commissionCase(design, previewCase)) || commissionRug(design, this.career.level, this.career.state.jobs === 0 ? 0 : undefined);
+    // Campaign (Porta v2) unless a preview or ?sandbox asks for a loose rug.
+    const params = new URLSearchParams(location.search);
+    this.director = previewCase || params.has('sandbox') ? null : new CampaignDirector(this);
+    this.job = (previewCase && commissionCase(design, previewCase))
+      || (this.director && await this.director.firstJob(() => Promise.resolve([design])))
+      || commissionRug(design, this.career.level, this.career.state.jobs === 0 ? 0 : undefined);
     // ?wear=0..1 forces the rug's damage level (authoring/preview of holes, tears, burns).
     const previewWear = new URLSearchParams(location.search).get('wear');
     if (previewWear !== null && Number.isFinite(+previewWear)) this.job = { ...this.job, wear: Math.max(0, Math.min(1, +previewWear)) };
@@ -80,7 +89,10 @@ export class WorkshopScene extends Phaser.Scene {
     this.controller = new ToolController(this, this.simulation, () => this.rugBounds, (point, tool, motion) => {
       this.updateHint(tool);
     });
+    this.toolTime = {};
     this.controller.onSample = (tool, point, radius, motion, dt) => {
+      const t = this.toolTime[tool] = (this.toolTime[tool] || 0) + dt;
+      if (t > .6 && t - dt <= .6) gameEvents.emit(TOOL_EVENT[tool] || 'tool_' + tool + '_used');
       this.floorSimulation?.applyFromRugCoordinates(tool, point, radius, motion, dt, this.simulation);
     };
     this.applyEquipment();
@@ -119,6 +131,13 @@ export class WorkshopScene extends Phaser.Scene {
     this.events.once('shutdown', () => this.scale.off('resize', this.layout, this));
   }
 
+  // The campaign starts when both the workshop is ready and the tape is in (title screen gone).
+  startCampaign() {
+    if (!this.ready || !window.__RUG_STARTED__ || this.campaignStarted || !this.director) return;
+    this.campaignStarted = true;
+    this.director.start().catch((error) => console.error(error));
+  }
+
   // Cold water releases blood; hot water lifts soil faster but cooks blood into the fibre.
   toggleWaterTemp() {
     if (!this.controller.enabled) return;
@@ -132,6 +151,7 @@ export class WorkshopScene extends Phaser.Scene {
     if (this.restorationUI?.delivering) return;
     const on = force ?? !this.luminol.active;
     this.luminol.setActive(on);
+    if (on) gameEvents.emit('luminol_used');
     this.restorationUI?.dock.setLuminol(on);
     if (on) tapeSfx.press();
   }
@@ -140,6 +160,7 @@ export class WorkshopScene extends Phaser.Scene {
   startDeadline() {
     const job = this.job;
     this.deadline = job.night && job.deadline ? { total: job.deadline, left: job.deadline } : null;
+    this.deadlineSeen = false;
     window.__RUG_FOOTAGE__?.setNight(this.deadline ? { progress: 0 } : null);
   }
 
@@ -148,6 +169,7 @@ export class WorkshopScene extends Phaser.Scene {
     if (!d || this.restorationUI.complete || this.restorationUI.delivering) return;
     if (this.input.keyboard.enabled) d.left = Math.max(0, d.left - dt);
     window.__RUG_FOOTAGE__?.setNight({ progress: 1 - d.left / d.total });
+    if (!this.deadlineSeen && d.left < d.total * .95) { this.deadlineSeen = true; gameEvents.emit('deadline_checked'); }
     if (d.left <= 0) this.restorationUI.deliver(true);
   }
 
@@ -232,6 +254,13 @@ export class WorkshopScene extends Phaser.Scene {
     this.visuals.update(_time, dt);
     this.luminol.update(dt, _time);
     this.updateDeadline(dt);
+    this.soakClock = (this.soakClock || 0) + dt;
+    if (!this.soakChecked && this.soakClock > .5) {
+      this.soakClock = 0;
+      const s = this.simulation; let wet = 0, n = 0;
+      for (let i = 0; i < s.length; i += 7) if (s.surfaceMask[i]) { n++; if (s.wetness[i] + s.water[i] > .25) wet++; }
+      if (n && wet / n > .45) { this.soakChecked = true; gameEvents.emit('rug_soaked'); }
+    }
     this.guidance.update(dt);
     this.hudElapsed=(this.hudElapsed||0)+delta;
     if(this.hudElapsed>=150){this.hudElapsed=0;this.updateHint(this.controller.activeTool);}
@@ -284,8 +313,11 @@ export class WorkshopScene extends Phaser.Scene {
     }
   }
 
-  resetRug(selectedJob) {
+  resetRug(selectedJob, { campaign = false } = {}) {
+    if(!selectedJob && this.director){this.director.ring();return;}
+    if(this.director && !campaign) this.director.visit = null;
     if(!selectedJob && this.restorationUI){this.restorationUI.contracts.open(true);return;}
+    this.toolTime = {}; this.soakChecked = false; gameEvents.forget('rug_soaked','rug_restored');
     this.controller.stop();
     this.tweens.killTweensOf(this.milestoneText);this.milestoneText.setVisible(false);
     this.visuals.feedback.reset();

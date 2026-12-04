@@ -1,6 +1,7 @@
 import { tapeSfx } from '../audio/TapeSfx.js';
 import { content } from '../content/ContentRegistry.js';
 import { GAME_CONFIG } from '../core/GameConfig.js';
+import { gameEvents } from '../campaign/GameEvents.js';
 import { music } from '../audio/music/MusicEngine.js';
 import { jobProgress, RestorationSectors } from '../rug/JobProgress.js';
 import { WallpaperUI } from './WallpaperUI.js';
@@ -36,7 +37,7 @@ export class RestorationUI {
     this.galleryName = scene.devMode ? 'rug-lab-dev-gallery' : 'rug-lab-gallery';
     this.root = document.createElement('section');
     this.root.className = 'restoration-ui';
-    this.root.innerHTML = '<div class="job-progress" aria-live="polite"><span class="job-status"></span><progress max="100" value="0" aria-label="Restauração do tapete"></progress></div><button class="gallery-open">Galeria</button><div class="job-finish" hidden><strong>100% · Tapete restaurado!</strong><span>Limpo, seco e com as cores de volta.</span><div><button class="save-photo">Salvar foto na galeria</button><button class="next-rug">Próximo tapete</button></div><small class="save-status" role="status"></small></div><dialog class="gallery-dialog"><header><h2>Tapetes restaurados</h2><button class="gallery-close" aria-label="Fechar galeria">Fechar</button></header><p>Fotos salvas apenas neste navegador e dispositivo.</p><div class="gallery-grid"></div></dialog>';
+    this.root.innerHTML = '<div class="job-progress" aria-live="polite"><span class="job-status"></span><progress max="100" value="0" aria-label="Restauração do tapete"></progress></div><button class="gallery-open">Galeria</button><div class="job-finish" hidden><strong>100% · Tapete restaurado!</strong><span>Limpo, seco e com as cores de volta.</span><div><button class="save-photo">Salvar foto na galeria</button><button class="next-rug">Próximo · campainha</button></div><small class="save-status" role="status"></small></div><dialog class="gallery-dialog"><header><h2>Tapetes restaurados</h2><button class="gallery-close" aria-label="Fechar galeria">Fechar</button></header><p>Fotos salvas apenas neste navegador e dispositivo.</p><div class="gallery-grid"></div></dialog>';
     document.body.append(this.root);
     this.xrayButton = document.createElement('button');
     this.xrayButton.className = 'xray-toggle';
@@ -215,6 +216,7 @@ export class RestorationUI {
       music.resolve(.5); // the score cadences home with the cleared sector
     }
     if (p.complete) {
+      gameEvents.emit('rug_restored');
       if (this.scene.job.night) { this.deliver(false); return; }
       this.showFinish(p);
     }
@@ -262,6 +264,20 @@ export class RestorationUI {
       try{this.afterImage=captureRug(this.scene.rugRenderer,true);this.comparisonHost.replaceChildren(createComparison(this.beforeImage,this.afterImage));}
       catch{this.comparisonHost.textContent='Peça restaurada. Salve a foto para sua coleção.';}
       this.scene.tweens.killTweensOf(this.scene.milestoneText);this.scene.milestoneText.setVisible(false);
+      // Campaign: the rug goes to the door; payment waits for the decision there (settle).
+      if (this.scene.director?.visit) {
+        this.pending = { p, delivery };
+        this.root.querySelector('.job-finish strong').textContent = delivery?.forced ? '06:00 · NA PORTA' : 'PEÇA PRONTA';
+        this.finishSubtitle.textContent = 'O cliente espera na porta.';
+        this.finishReceipt.textContent = '';
+        this.scene.director.handOff(this.pending);
+        return;
+      }
+      this.pay(p, delivery);
+  }
+
+  // Payment (sandbox jobs right away; campaign jobs after the door decision).
+  pay(p, delivery) {
       if (delivery) {
         const c = this.scene.career.contract, story = delivery.story;
         const reward = this.scene.career.deliver({ multiplier: delivery.multiplier, verdict: delivery.verdict, caseId: story?.id, sets: story?.sets });
@@ -275,7 +291,25 @@ export class RestorationUI {
         return;
       }
       const reward=this.scene.career.finish(p);
-      if(reward){this.finishReceipt.textContent=`${this.scene.career.contract.client||'RUG LAB'}\n${this.scene.career.contract.name}\n+ ${money(reward.money)} RECEBIDOS\n+ ${reward.xp} XP  /  NV ${reward.level}\n${reward.leveled?'NOVO NÍVEL · '+reward.rank+'\n':''}100% limpo · seco · restaurado`;this.careerUI.complete(reward);}
+      return reward&&(()=>{if(reward){this.finishReceipt.textContent=`${this.scene.career.contract.client||'RUG LAB'}\n${this.scene.career.contract.name}\n+ ${money(reward.money)} RECEBIDOS\n+ ${reward.xp} XP  /  NV ${reward.level}\n${reward.leveled?'NOVO NÍVEL · '+reward.rank+'\n':''}100% limpo · seco · restaurado`;this.careerUI.complete(reward);}return reward;})();
+  }
+
+  settle(pending, result) {
+    this.pay(pending.p, pending.delivery);
+    if (result.text) this.finishSubtitle.textContent = result.text;
+    if (result.suspicion) this.finishReceipt.textContent += `\nSUSPEITA +${result.suspicion}`;
+    this.pending = null;
+  }
+
+  // A door decision without payment (shot, reported, refused).
+  settleWithout(result, stage) {
+    if (stage !== 'delivery') return;
+    const title = { shot_guilty: 'FITA CORTADA', shot_innocent: 'FITA CORTADA', police: 'POLÍCIA NA PORTA', refused: 'DEVOLVIDO' }[result.key] || 'ENCERRADO';
+    this.root.querySelector('.job-finish strong').textContent = title;
+    this.finishSubtitle.textContent = result.text || '';
+    this.finishReceipt.textContent = 'SEM PAGAMENTO' + (result.suspicion ? `\nSUSPEITA +${result.suspicion}` : '');
+    this.careerUI.update(0);
+    this.pending = null;
   }
 
   async savePhoto() {

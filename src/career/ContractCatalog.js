@@ -22,7 +22,7 @@ export function availableCommissions(level=1){
   return [...CLIENTS.filter(c=>c.level<=level).map(client=>({client})),
     ...content.all('cases').filter(c=>c.minLevel<=level).map(c=>({story:c}))];
 }
-function caseCommission(job,c){
+export function caseCommission(job,c){
   const who=content.get('clients',c.client);
   return {...job,wear:rugWear(job,c.wear??.55),night:!!c.night,deadline:c.deadline||0,bloodProfile:c.blood||null,
     commission:{id:c.id,caseId:c.id,client:who?.name||c.client,title:c.title,story:c.claim,soil:c.night?'Diz o cliente: '+c.title.toLowerCase():c.title,night:!!c.night},
@@ -53,6 +53,30 @@ export function commissionRug(job,level=1,index){
   return {...job,wear:rugWear(job,CLIENT_WEAR[client.id]??.5),commission:{id:client.id,client:client.client,title:client.title,story:client.story,soil:client.soil},
     dirtProfile:{...job.dirtProfile,...arrivals[client.id],dry:client.dry,embedded:client.embedded},
     stainProfile:{...job.stainProfile,patches:client.patches,size:client.stainSize}};
+}
+
+// Porta v2: the rug a door visitor brings. Cast clients bring their case; an alias brings
+// returnRug over the original crime's case; passers-by bring an ordinary day rug.
+export function commissionVisit(job,visit,level=1){
+  const v=content.get('visitors',visit.visitor);if(!v)throw new Error('visitante inexistente: '+visit.visitor);
+  let out;
+  if(visit.caseId&&visit.kind!=='return'){
+    out=caseCommission(job,content.get('cases',visit.caseId));
+    if(visit.short)out.deadline=Math.min(out.deadline||300,300);
+  }else if(visit.kind==='return'&&v.returnRug&&v.outcomeCase){
+    const base=content.get('cases',v.outcomeCase),rr=v.returnRug;
+    out=caseCommission(job,{...base,title:rr.title,claim:v.alibi,
+      blood:{...(base.blood||{}),...rr.blood,priorWipe:Math.max(.25,base.blood?.priorWipe||0)},
+      soil:{...base.soil,material:rr.soil}});
+  }else{
+    const days=CLIENTS.filter(c=>c.level<=level),seed=(job.seed>>>0)%Math.max(1,days.length);
+    out=commissionRug(job,level,seed);
+    out={...out,night:false,deadline:0,bloodProfile:null};
+  }
+  out.commission={...out.commission,visitor:v.id,client:v.name,
+    ...(visit.kind==='passage'?{title:'Serviço de balcão',story:v.alibi}:{}),
+    ...(visit.kind==='return'?{title:v.returnRug?.title,story:v.alibi,returnOf:v.returnOf}:{})};
+  return out;
 }
 
 export function quoteContract(job,level=1){

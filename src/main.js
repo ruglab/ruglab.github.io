@@ -6,6 +6,7 @@ import '@fontsource/anton/400.css';
 import './styles.css';
 import './styles-retro.css';
 import './styles-diegetic.css';
+import './styles-door.css';
 import { WorkshopScene } from './scenes/WorkshopScene.js';
 import { keepFullscreen, showTitleScreen } from './ui/AppShell.js';
 import { music } from './audio/music/MusicEngine.js';
@@ -21,6 +22,8 @@ keepFullscreen();
 window.addEventListener('ruglab:ready', () => title.ready(), { once: true });
 window.addEventListener('ruglab:failed', (event) => title.failed(event.detail), { once: true });
 title.started.then(() => {
+  window.__RUG_STARTED__ = true;
+  window.__RUG_LAB__?.scene.getScene('Workshop')?.startCampaign?.();
   music.play('work');
   footage?.setMode('work');
   window.__RUG_LAB__?.scene.getScene('Workshop')?.workshopAudio?.start?.();

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { validateContent, COLLECTIONS } from '../src/content/ContentSchema.js';
+import { validateContent, COLLECTIONS, SOURCE_FOLDERS } from '../src/content/ContentSchema.js';
 
 // Loads every src/content/<collection>/*.json exactly like the game does and validates it.
 // Content authors (people or agents): run `npm test`; every error names the file and field.
@@ -30,7 +30,7 @@ test('content: every object is valid and every reference resolves', () => {
 
 test('content: only known collection folders exist', () => {
   for (const dir of readdirSync(root)) {
-    if (statSync(join(root, dir)).isDirectory()) assert.ok(COLLECTIONS.includes(dir), `pasta desconhecida: ${dir}`);
+    if (statSync(join(root, dir)).isDirectory()) assert.ok(COLLECTIONS.includes(dir) || SOURCE_FOLDERS.includes(dir), `pasta desconhecida: ${dir}`);
   }
 });
 

@@ -5,7 +5,7 @@ import { money } from './CareerUI.js';
 export class ContractUI {
   constructor(scene,root,rail){
     this.scene=scene;this.root=root;
-    const button=document.createElement('button');this.button=button;button.textContent='Ordem de serviço · C';button.onclick=()=>this.open(false);rail.prepend(button);
+    const button=document.createElement('button');this.button=button;button.textContent='Livro de serviços · C';button.onclick=()=>this.open(false);rail.prepend(button);
     this.dialog=document.createElement('dialog');this.dialog.className='contract-dialog';
     this.dialog.innerHTML='<header><div><small>RUG LAB / LIVRO DE SERVIÇOS</small><h2>Ordens de restauração</h2></div><button aria-label="Fechar ordens de serviço">Fechar</button></header><p class="contract-note"></p><div class="contract-orders"></div>';
     root.append(this.dialog);this.dialog.querySelector('header button').onclick=()=>this.dialog.close();

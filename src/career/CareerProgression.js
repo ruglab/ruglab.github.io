@@ -1,5 +1,6 @@
 import { GAME_CONFIG } from '../core/GameConfig.js';
 import { quoteContract } from './ContractCatalog.js';
+import { loadCampaign } from '../campaign/Campaign.js';
 
 export const CAREER_KEY = 'rug-lab-career-v1';
 export const RANKS = ['Aprendiz', 'Restaurador', 'Especialista', 'Mestre artesão', 'Ateliê de referência', 'Patrimônio vivo'];
@@ -37,6 +38,8 @@ export class CareerProgression {
       for(const key of ['flags','cases'])this.state[key]=Array.isArray(saved[key])?saved[key].filter(v=>typeof v==='string').slice(0,500):[];
       for(const u of UPGRADES)this.state.upgrades[u.id]=Math.min(2,integer(saved.upgrades?.[u.id]));
     }
+    // Porta v2 campaign (door, decisions, news). Careers that already worked skip the tutorial.
+    this.state.campaign=loadCampaign(saved?.version===1?saved.campaign:null,!(saved?.version===1&&integer(saved.jobs)>0));
     this.contract=null;
   }
   get level(){return careerLevel(this.state.xp);}

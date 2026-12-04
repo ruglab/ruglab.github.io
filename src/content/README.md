@@ -75,7 +75,13 @@ O motor do jogo lê esses objetos e não precisa mudar para receber conteúdo no
 - **Já em jogo:**
   - `cases` (dia e noite), com o sangue, o prazo e os vereditos;
   - `clients` (nomes).
+- **Porta v2 (em jogo):**
+  - `visitors`, `tells`, `outcomes`, `narrator`: fila da porta, inspeção, decisões e textos;
+  - `labs` e `tools` (família investigação): catálogo por fax;
+  - `messages` e `clippings`: secretária e jornal no fim do turno e no balcão;
+  - `dialogue/*.ink`: cenas `recepcao`/`entrega` por visitante, `tape_tutorial` e `night_2_drawer`. Compilados por `npm run ink` (roda antes de dev, build e test) para `src/generated/ink`. Tags aceitas: `# speaker:`, `# mood:neutral|tense|threat`, `# tell:<id>`, `# wait:<evento>`.
 - **Validados e armazenados, entram nas próximas fases:**
-  - `messages`, `clippings`, `tapes` e `mysteries`, na campanha em noites;
+  - `products` (efeito na simulação, F6);
+  - `tapes` e `mysteries`, na campanha longa;
   - `anomalies` e `ghosts`, na camada VHS;
   - `scenarios`, nos cenários externos.

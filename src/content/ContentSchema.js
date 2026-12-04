@@ -1,7 +1,11 @@
 // Declarative schema for narrative content. The validator runs in `npm test`
 // (tests/content.test.js), so a malformed or dangling object never reaches the game.
 // Field types: 'string' | 'number' | 'boolean' | 'string[]' | 'object' | 'array' | enum array.
-export const COLLECTIONS = ['clients', 'cases', 'messages', 'clippings', 'tapes', 'mysteries', 'anomalies', 'ghosts', 'scenarios'];
+export const COLLECTIONS = ['clients', 'cases', 'messages', 'clippings', 'tapes', 'mysteries', 'anomalies', 'ghosts', 'scenarios',
+  // Porta v2: who knocks, what gives them away, what each decision costs, and what the shop sells.
+  'visitors', 'tells', 'outcomes', 'narrator', 'labs', 'tools', 'products'];
+// Folders under src/content that hold non-JSON sources (Ink scripts, compiled by scripts/compile-ink.mjs).
+export const SOURCE_FOLDERS = ['dialogue'];
 
 export const ENUMS = {
   clientKind: ['day', 'night'],
@@ -11,6 +15,10 @@ export const ENUMS = {
   tone: ['normal', 'ameaça', 'estranho', 'súplica', 'oficial'],
   floor: ['porcelain', 'carpet', 'wood', 'concrete', 'tile'],
   light: ['lamp', 'neon', 'fluorescent', 'candle', 'daylight'],
+  role: ['psychopath', 'innocent', 'accomplice', 'victim_family'],
+  tellCategory: ['body', 'behavior', 'rug', 'document'],
+  queue: ['passage'],
+  toolFamily: ['pressao', 'produto', 'rotativa', 'rodo', 'aspirador', 'investigacao'],
 };
 
 const S = (max, required = true) => ({ type: 'string', max, required });
@@ -55,6 +63,33 @@ export const SCHEMA = {
   },
   anomalies: { cam: S(24), clock: S(8), text: S(40, false), weight: N(.1, 5) },
   ghosts: { text: S(60) },
+  visitors: {
+    client: { type: 'ref', to: 'clients', required: false }, name: S(40),
+    role: { type: 'enum', of: ENUMS.role },
+    look: { type: 'object', fields: { build: S(20), skin: S(20), hair: S(30), clothes: S(40), accessories: { type: 'string[]', required: false } } },
+    tells: { type: 'refs', to: ['tells'] }, alibi: S(320), returns: { type: 'refs', to: ['visitors'] },
+    queue: { type: 'enum', of: ENUMS.queue, required: false },
+    case: { type: 'ref', to: 'cases', required: false },
+    evidence: { type: 'array', required: false, of: { tell: { type: 'ref', to: 'tells' }, source: { type: 'ref', to: ['cases', 'clients', 'clippings', 'messages', 'tapes', 'visitors'] }, observe: S(160) } },
+    returnOf: { type: 'ref', to: 'visitors', required: false }, trigger: TRIGGER,
+    outcomeCase: { type: 'ref', to: 'cases', required: false },
+    returnRug: { type: 'object', required: false, fields: {
+      title: S(60), soil: { type: 'enum', of: ENUMS.soilMaterial }, link: S(200),
+      blood: { type: 'object', fields: { layout: { type: 'enum', of: ENUMS.bloodLayout }, amount: N(0, 1), age: N(0, 1) } },
+    } },
+  },
+  tells: {
+    category: { type: 'enum', of: ENUMS.tellCategory }, inspect: S(140), innocentExplanation: S(200),
+    spriteHint: S(120), minLab: N(0, 4),
+  },
+  outcomes: {
+    case: { type: 'ref', to: 'cases' }, client: { type: 'ref', to: 'clients' },
+    shot_guilty: S(240), shot_innocent: S(240), refused: S(240), police: S(240), released: S(240), accomplice: S(240),
+  },
+  narrator: { lines: { type: 'string[]' } },
+  labs: { level: N(0, 4), name: S(40), price: N(0, 100000), description: S(160), effect: S(120), camera: S(120), risk: S(120) },
+  tools: { name: S(40), family: { type: 'enum', of: ENUMS.toolFamily }, level: N(0, 4), price: N(0, 100000), description: S(160), effect: S(120), risk: S(120) },
+  products: { name: S(40), level: N(0, 4), price: N(0, 100000), description: S(160), effect: S(120), risk: S(120) },
   scenarios: {
     name: S(40), cam: S(24), floor: { type: 'enum', of: ENUMS.floor }, light: { type: 'enum', of: ENUMS.light },
     mood: S(200), minLevel: N(1, 6),
@@ -79,7 +114,7 @@ function check(spec, value, path, errors, refs) {
     case 'string[]':
       if (!Array.isArray(value) || value.some((v) => typeof v !== 'string' || !v)) errors.push(`${path}: lista de textos`);
       break;
-    case 'ref': refs.push({ path, to: [spec.to], id: value }); break;
+    case 'ref': refs.push({ path, to: Array.isArray(spec.to) ? spec.to : [spec.to], id: value }); break;
     case 'refs':
       if (!Array.isArray(value)) { errors.push(`${path}: lista de ids`); break; }
       value.forEach((id, n) => refs.push({ path: `${path}[${n}]`, to: spec.to, id }));
@@ -90,7 +125,7 @@ function check(spec, value, path, errors, refs) {
       for (const key of Object.keys(value)) if (!spec.fields[key]) errors.push(`${path}.${key}: campo desconhecido`);
       break;
     case 'array':
-      if (!Array.isArray(value) || !value.length) { errors.push(`${path}: lista não vazia`); break; }
+      if (!Array.isArray(value) || (!value.length && spec.required !== false)) { errors.push(`${path}: lista não vazia`); break; }
       value.forEach((entry, n) => check({ type: 'object', fields: spec.of }, entry, `${path}[${n}]`, errors, refs));
       break;
     default: errors.push(`${path}: tipo de esquema desconhecido`);
@@ -111,6 +146,7 @@ export function validateContent(items) {
     const spec = SCHEMA[item.collection];
     for (const [field, sub] of Object.entries(spec)) check(sub, item[field], `${where}.${field}`, errors, refs);
     for (const field of Object.keys(item)) if (!spec[field] && !['id', 'collection', '__file', 'notes'].includes(field)) errors.push(`${where}.${field}: campo desconhecido`);
+    if (item.collection === 'narrator' && !item.lines?.length) errors.push(`${where}: narrador precisa de falas`);
     if (item.collection === 'cases') {
       if (item.night && !item.blood) errors.push(`${where}: caso noturno precisa de "blood"`);
       if (item.night && !item.deadline) errors.push(`${where}: caso noturno precisa de "deadline"`);
