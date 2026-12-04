@@ -24,6 +24,8 @@
 
 ## Arte PS1 VHS
 
+- Integrar os recortes da expansão no carregador da campanha e das ferramentas. Fazer os controles da porta alternarem a vista mantendo os eventos do tutorial. [Issue #33](https://github.com/ruglab/ruglab.github.io/issues/33)
+
 - Revisar a [prévia do piloto](../docs/VHS_ART_PILOT.md) em uma rodada inteira da campanha e em celular físico antes de expandir o elenco e os cenários.
 
 Próxima validação de produto: observe sessões completas com equipamento inicial, até a compra da primeira melhoria. Registre duração, legibilidade das manchas e uso da direção da fibra. Meça o desempenho de contratos grandes em celular físico.

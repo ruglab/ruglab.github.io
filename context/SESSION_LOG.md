@@ -1,5 +1,10 @@
 # Session Log
 
+## 2026-12-04 · Expansão da arte PS1 VHS
+
+- Geração de 22 imagens-mestre e preparação de 112 arquivos WebP. Remoção de duas pranchas provisórias e do ícone SVG sem referência.
+- Build aprovada. Chromium carregou a galeria e confirmou a centralização do retrato em 1280×800 e 800×768.
+
 ## 2026-12-04 — Overhaul gráfico/musical, HUD de objetos, dívida
 
 O dono pediu para esquecer o piloto das rodadas e fazer direto um overhaul gráfico e musical, com a arte do GPT e uma progressão completa. No meio da sessão vieram três pedidos: HUD como objetos físicos, não painéis; foco em tablet e PC; limpeza mais fluida, porque estava lenta e difícil ver a sujeira restante.
