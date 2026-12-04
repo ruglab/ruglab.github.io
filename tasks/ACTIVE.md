@@ -2,6 +2,8 @@
 
 ## Coordenação
 
+- Trabalho por rodadas: `docs/FLUXO.md`. Backlog nas issues (`gh issue list -l pronto`).
+
 - Issue #1 (https://github.com/ruglab/ruglab.github.io/issues/1): divisão Claude/Codex, protocolo de PR e marcos. Aguardando aprovação do dono.
 - Rodar `gh auth refresh -h github.com -s workflow` e enviar `.github/workflows` (CI + Pages).
 

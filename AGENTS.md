@@ -11,6 +11,10 @@ RUG LAB é um simulador top-down de limpeza de tapetes em Phaser 3.90, JavaScrip
 - Centralize parâmetros de sensação e balanceamento.
 - Não declare recursos como implementados sem verificar o código.
 
+## Fluxo entre agentes
+
+Claude e Codex trabalham por rodadas e passam o bastão pelo GitHub (issues, PRs e a issue #1). Siga `docs/FLUXO.md`: área de cada agente, rodada, revisão, marcos. Cada agente usa um clone próprio a partir da `main`.
+
 ## Ao retomar
 
 Leia, nesta ordem: `context/CONTEXT_INDEX.md`, `context/PROJECT_STATE.md`, `tasks/ACTIVE.md`, `context/DECISIONS.md`; depois verifique o estado do repositório e rode `npm run build`.
