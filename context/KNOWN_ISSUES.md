@@ -60,3 +60,5 @@ Mitigado custo excessivo de detalhes da espuma e de gestos interpolados. Teste l
 - Layout de celular (abaixo de 720 px) não é suportado pelo HUD de objetos por enquanto. Tablet (1024×768) e PC verificados.
 - Os menus abertos pelo MENU (oficina, serviços, galeria) ainda usam o visual antigo de painel.
 - As trilhas novas são sintetizadas e foram verificadas só no código e na troca de modo. Falta escuta.
+- Modo leve: o piso pode correr em câmera lenta quando o FPS está muito baixo (no máximo 1 passo por quadro). Não foi medido num tablet real, só com a CPU simulada 4× mais lenta.
+- Acima de 2× de zoom o tapete fica pixelado (a textura tem a resolução da grade). Por isso o limite é 2×.

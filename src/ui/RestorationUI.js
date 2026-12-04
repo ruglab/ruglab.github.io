@@ -8,6 +8,7 @@ import { WallpaperUI } from './WallpaperUI.js';
 import { CareerUI, money } from './CareerUI.js';
 import { inspectionSummary } from '../rug/RugInspection.js';
 import { WorkshopHeader } from './WorkshopHeader.js';
+import { StepStamp } from './StepStamp.js';
 import { ContractUI } from './ContractUI.js';
 import { captureRug, createComparison, isRestoredPhoto } from './RestorationPresentation.js';
 import { DevMenu } from './DevMenu.js';
@@ -71,6 +72,8 @@ export class RestorationUI {
     controlButton(this.root.querySelector('.gallery-open'),'gallery','Galeria','G');
     controlButton(this.fullscreen,'fullscreen','Tela cheia','F');
     this.header=new WorkshopHeader(scene,this.root,this.careerUI);
+    this.header.stamp=new StepStamp();
+    scene.events.once('shutdown',()=>this.header.stamp.destroy());
     this.utilityRail.id = 'workshop-commands';
     this.utilityRail.hidden = true;
     const commands = this.header.commands;

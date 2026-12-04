@@ -2,14 +2,16 @@ export const GAME_CONFIG = Object.freeze({
   rugAspect: 1.58,
   gridWidth: 190,
   gridHeight: 120,
-  // Faster, more fluid pass (playtest 2026-12-04: cleaning felt slow): every tool ~35% wider.
+  // Workshop camera: zoom 1 = the whole room; wheel step per pixel of wheel delta.
+  view: { maxZoom: 2, wheelStep: .0016 },
+  // Faster, more fluid pass (playtests 2026-12-04: cleaning felt slow): tools ~55% wider than v1.
   toolRadius: {
-    vacuum: 20,
-    hose: 19,
-    product: 17,
-    brush: 17,
-    squeegee: 24,
-    rotary: 25,
+    vacuum: 23,
+    hose: 22,
+    product: 20,
+    brush: 20,
+    squeegee: 28,
+    rotary: 29,
   },
   // Rendering quality: 'alta' uses the WebGL material shader, 'leve' the 2D canvas path.
   render: {
@@ -55,10 +57,12 @@ export const GAME_CONFIG = Object.freeze({
   guidance: {
     struggleSeconds: 2.2,
     hintSeconds: 7,
-    finderShare: 0.06,
+    finderShare: 0.1,
     finderIdleSeconds: 0.35,
     // Below this remaining share, every leftover patch gets a pulsing marker.
-    residueShare: 0.3,
+    residueShare: 0.5,
+    // Below this remaining share, a patch that disappears under the tool pops (ring + bell).
+    celebrateShare: 0.7,
     minMarkPx: 30,
   },
   hoseNozzle: {
@@ -82,12 +86,12 @@ export const GAME_CONFIG = Object.freeze({
     velocityDrag: 2.4,
     jetImpulse: 32,
     pressureTransport: 38,
-    flowErosionRate: 2.6,
+    flowErosionRate: 3.8,
     flowEmbeddedRate: 0.42,
     maxFluidSpeed: 18,
     brushTransport: 0.26,
     brushDryLoosen: 0.2,
-    brushWetLoosen: 1.6,
+    brushWetLoosen: 2.3,
     chemicalFoamRate: 0.55,
     // Irregular weave permeability (+-) and splash droplets per second (hose jet, rotary rim).
     weaveIrregularity: 0.35,
@@ -108,18 +112,18 @@ export const GAME_CONFIG = Object.freeze({
     floorFlowRate: 12,
     floorDrainRate: 14,
     floorGravity: 1.3,
-    chemicalDwell: 0.75,
+    chemicalDwell: 0.45,
     bubbleDecay: 0.035,
-    dryRemovalPerSecond: 2.6,
-    hoseLiftPerSecond: 8,
+    dryRemovalPerSecond: 3.8,
+    hoseLiftPerSecond: 12,
     rinseFoamCollapse: 9,
-    brushReleasePerSecond: 3.4,
+    brushReleasePerSecond: 5,
     brushFoamPerSecond: 2.4,
     // Rotary shampoo machine: motor spins even when held still; whips product into heavy foam,
     // releases impregnated soil once the product is active, flings slurry to a foam rim.
     rotaryDryLoosen: 0.35,
-    rotaryWetLoosen: 2.2,
-    rotaryRelease: 5.2,
+    rotaryWetLoosen: 3.2,
+    rotaryRelease: 7.6,
     rotaryFoamPerSecond: 7.5,
     rotaryFoamCapacity: 2.6,
     rotaryTrap: 0.75,
@@ -139,8 +143,8 @@ export const GAME_CONFIG = Object.freeze({
     contactParticleBudget: 160,
     audioMasterVolume: 0.22,
     renderIntervalMs: 1000 / 30,
-    extractionRate: 78,
-    fiberExtractionRate: 58,
+    extractionRate: 110,
+    fiberExtractionRate: 82,
     finalDampness: 0.005,
   },
 });

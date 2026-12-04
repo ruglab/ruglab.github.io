@@ -55,6 +55,7 @@ export class WorkshopHeader {
     name.textContent = (PATTERN_NAMES[job.patternType] || 'Peça artesanal')+(profile ? ' · '+profile.label : '');
     name.title='Peça '+this.scene.job.seed.toString(16).toUpperCase()+' · Desenho '+job.designTier+'/6';
     for(const entry of this.items.values()){entry.peak=0;entry.state='';}
+    this.stampedStart=false;
     this.items.get('blood').item.hidden=!job.bloodProfile;
   }
   updateProgress(progress){
@@ -65,7 +66,7 @@ export class WorkshopHeader {
   updateRemaining(summary,complete){
     const {counts,active}=summary;
     const blocking=counts.stain+counts.dirt+(counts.blood||0);
-    let open=0;
+    let open=0,justDone=null,next=null;
     for(const [kind,entry] of this.items){
       const remaining=active?counts[kind]/active:0;
       entry.peak=Math.max(entry.peak,remaining);
@@ -73,10 +74,12 @@ export class WorkshopHeader {
       const done=complete||(counts[kind]===0&&(kind==='dirt'||kind==='stain'||kind==='blood'||blocking===0));
       if(entry.item.hidden)continue;
       const state=done?'done':counts[kind]?'active':'waiting';
-      if(state!=='done')open++;
-      if(entry.state!==state){entry.item.dataset.state=state;entry.state=state;}
+      if(state!=='done'){open++;if(!next)next=kind;}
+      if(entry.state!==state){if(entry.state==='active'&&state==='done')justDone=kind;entry.item.dataset.state=state;entry.state=state;}
       entry.bar.style.width=(done?0:entry.peak?Math.max(6,remaining/entry.peak*100):100)+'%';
     }
+    if(!this.stampedStart&&active&&next){this.stampedStart=true;this.stamp?.start(next);}
+    else if(justDone)this.stamp?.done(justDone,complete?null:next);
     const note=complete?'Pronto!':open===1?'Última etapa':'';
     if(this.note.textContent!==note)this.note.textContent=note;
   }

@@ -3,6 +3,8 @@ import { GAME_CONFIG } from '../core/GameConfig.js';
 import { RugSimulation } from '../rug/RugSimulation.js';
 import { RugRenderer } from '../rug/RugRenderer.js';
 import { ToolController } from '../tools/ToolController.js';
+import { ViewZoom } from '../input/ViewZoom.js';
+import { PerfGovernor } from '../core/PerfGovernor.js';
 import { WorkshopVisuals } from '../fx/WorkshopVisuals.js';
 import { GuidanceMarks } from '../fx/GuidanceMarks.js';
 import { RugSurfaceShader } from '../fx/RugSurfaceShader.js';
@@ -95,6 +97,8 @@ export class WorkshopScene extends Phaser.Scene {
       if (t > .6 && t - dt <= .6) gameEvents.emit(TOOL_EVENT[tool] || 'tool_' + tool + '_used');
       this.floorSimulation?.applyFromRugCoordinates(tool, point, radius, motion, dt, this.simulation);
     };
+    this.view = new ViewZoom(this);
+    this.perf = new PerfGovernor();
     this.applyEquipment();
     this.controller.setTool('hose');
     this.workshopAudio = new WorkshopAudio(this);
@@ -239,7 +243,13 @@ export class WorkshopScene extends Phaser.Scene {
     };
     this.drawDrain();
     this.configureFloor(width, height);
+    this.view?.clamp();
   }
+
+  worldPoint(pointer) { return this.view ? this.view.worldPoint(pointer) : pointer; }
+
+  // Camera OSD shows the zoom like a 1997 camcorder: "ZOOM 1.6x" while zoomed in.
+  onViewChanged(zoom) { window.__RUG_FOOTAGE__?.setZoom?.(zoom); }
 
   update(_time, delta) {
     if (!this.ready) return;
@@ -248,9 +258,10 @@ export class WorkshopScene extends Phaser.Scene {
     this.markWork(dt);
     // Heavy work is staggered across frames: a physics step, the texture redraw and the HUD scan
     // never land on the same frame (frame-time spikes, not averages, are what players feel).
-    const stepped = this.restorationUI.complete ? 0 : this.simulation.update(dt);
+    this.perf.update(delta);
+    const stepped = this.restorationUI.complete ? 0 : this.simulation.update(dt, this.perf.maxSteps, this.perf.rugStep);
     for (const runoffEvent of this.simulation.consumeRunoffEvents()) this.floorSimulation.receiveRugRunoff(runoffEvent, this.simulation);
-    this.floorSimulation.update(dt);
+    this.floorSimulation.update(dt, this.perf.lite ? 1 : 3); // lite: floor puddles may run in slow motion
     this.visuals.update(_time, dt);
     this.luminol.update(dt, _time);
     this.updateDeadline(dt);
@@ -262,14 +273,17 @@ export class WorkshopScene extends Phaser.Scene {
       if (n && wet / n > .45) { this.soakChecked = true; gameEvents.emit('rug_soaked'); }
     }
     this.guidance.update(dt);
+    const ptr = this.controller.pointer;
+    if (ptr) this.director?.tape?.shade(ptr.x, ptr.y, this.controller.down || !ptr.wasTouch);
     this.hudElapsed=(this.hudElapsed||0)+delta;
     if(this.hudElapsed>=150){this.hudElapsed=0;this.updateHint(this.controller.activeTool);}
     this.workshopAudio.update(this.controller, this.visuals.feedback.material, this.visuals.feedback.speed, this.floorSimulation.drainFlow);
     this.updateMusic(dt);
     if (this.vhs) {
       // Lamp pool follows the rug; glitches decay back to clean tape.
-      const b = this.rugBounds, w = this.scale.width || 1, h = this.scale.height || 1;
-      this.vhs.lamp.x = b.centerX / w; this.vhs.lamp.y = 1 - b.centerY / h;
+      const b = this.rugBounds, w = this.scale.width || 1, h = this.scale.height || 1, cam = this.cameras.main;
+      const lx = (b.centerX - cam.scrollX - w / 2) * cam.zoom + w / 2, ly = (b.centerY - cam.scrollY - h / 2) * cam.zoom + h / 2;
+      this.vhs.lamp.x = lx / w; this.vhs.lamp.y = 1 - ly / h;
       this.vhs.glitch = Math.max(0, this.vhs.glitch - dt * 1.6);
     }
     this.renderElapsed += delta;

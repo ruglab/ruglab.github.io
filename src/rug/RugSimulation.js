@@ -545,15 +545,16 @@ export class RugSimulation {
     this.transfer(i, fx + 1, fy + 1, fraction * ax * ay);
   }
 
-  update(seconds) {
+  update(seconds, maxSteps = 3, step = GAME_CONFIG.tuning.fixedStep) {
     this.accumulator += Math.min(seconds, 0.1);
-    const step = GAME_CONFIG.tuning.fixedStep;
     let steps = 0;
-    while (this.accumulator >= step) {
+    while (this.accumulator >= step && steps < maxSteps) {
       this.step(step);
       this.accumulator -= step;
       steps++;
     }
+    // A slow device runs the water a little slower instead of spiralling into catch-up frames.
+    if (this.accumulator >= step) this.accumulator %= step;
     return steps;
   }
 

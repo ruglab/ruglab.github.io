@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-04 — Tablet, zoom, fita no CRT, limpeza satisfatória e leitura
+
+- **Fita do tio num monitor CRT** no chão, à esquerda. Não captura mais toque nem clique (só o botão Pular), fica transparente quando a ferramenta passa por baixo, e o texto é datilografado na tela. Corrigido o glifo quebrado do "fi" na fonte VHS.
+- **Zoom e pan** da oficina, de 1× a 2×, sempre dentro da sala:
+  - PC: roda do mouse; arrastar com o botão direito, o do meio ou Espaço; teclas + - 0.
+  - Tablet: pinça com dois dedos.
+  - O zoom aparece no OSD da câmera ("ZOOM 1.6×").
+- **Modo leve para tablet** (`PerfGovernor`): liga em tela de toque ou quando o FPS cai. Reduz texturas a 20 Hz, a água do tapete a 22 Hz, o piso a no máximo 1 passo por quadro e o grão/blend do VHS em CSS. Com a CPU simulada 4× mais lenta, esfregar foi de 12 para 24 fps. Os marcadores de resíduo usam só traço (sem earcut), e a ferramenta escolhida não balança mais dentro de um pai com filtro.
+- **Limpeza mais rápida e satisfatória:**
+  - ferramentas cerca de 15% maiores;
+  - remoção, rotativa, produto e aspirador de 40 a 50% mais rápidos;
+  - critério de limpo e seco mais tolerante;
+  - marcadores de resíduo desde 50% restante;
+  - cada mancha que some sob a ferramenta estoura em brilho, com um "plim" que sobe de nota em sequência.
+- **Fluxo e leitura:** um carimbo de fita-crepe a cada etapa ("SUJEIRA ✓ / Agora: Manchas · 2 PRODUTO → 3 ROTATIVA") e no começo do serviço. Textos maiores e mais escuros no bilhete, no post-it, nos diálogos e no CRT.
+
 ## 2026-12-04 — Overhaul: HUD de objetos, trilha por cena, dívida e limpeza mais fluida
 
 - **HUD como objetos físicos**, sem faixas nem painéis:

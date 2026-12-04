@@ -17,7 +17,8 @@ export class ToolController {
     this.direction = { x: 0, y: 1 };
     scene.input.on('pointerdown', (pointer, currentlyOver = []) => {
       // Only UI controls intercept a gesture; the rug boundary is not an input boundary.
-      if (!this.enabled || this.down || currentlyOver.length) return;
+      if (!this.enabled || this.suspended || this.down || currentlyOver.length) return;
+      if (scene.view?.isPanGesture(pointer)) return;
       if (!pointer.wasTouch && ((pointer.button ?? 0) !== 0 || pointer.primaryDown === false)) return;
       this.gesturePointer = pointer;
       this.down = true;
@@ -82,10 +83,10 @@ export class ToolController {
   }
 
   toGrid(pointer) {
-    const b = this.rugBounds();
+    const b = this.rugBounds(), p = this.scene.worldPoint ? this.scene.worldPoint(pointer) : pointer;
     return {
-      x: ((pointer.x - b.x) / b.width) * this.simulation.width,
-      y: ((pointer.y - b.y) / b.height) * this.simulation.height,
+      x: ((p.x - b.x) / b.width) * this.simulation.width,
+      y: ((p.y - b.y) / b.height) * this.simulation.height,
     };
   }
 
