@@ -1,32 +1,32 @@
 -> recepcao
 
 === recepcao ===
-Martin Cairn. Preciso da ficha no meu nome. # speaker:martin_cairn # mood:neutral
-O banco de madeira marcou a passadeira. # speaker:martin_cairn # mood:neutral
-A ficha cabe no vão do balcão. # speaker:narrador # mood:neutral
-* [Perguntar sobre a mancha]
-    O verniz do banco caiu na esteira. # speaker:martin_cairn # mood:neutral
+Boa noite. Martin Cairn. A ficha vai no meu nome, por favor. Só no meu. # speaker:martin_cairn # mood:neutral
+Um banco de madeira tombou em cima da passadeira do coro e deixou essa marca. # speaker:martin_cairn # mood:neutral
+Ele passa a ficha pela fresta. A chave de latão pende do dedo, com a boca virada pra baixo. # speaker:narrador # mood:neutral
+* [Perguntar da mancha]
+    Verniz do banco. Escorreu pela esteira enquanto ninguém olhava. # speaker:martin_cairn # mood:neutral
     -> bancada
-* [Pedir documento]
-    A ficha desse turno vai no nome que eu dei. Pode olhar a via. # speaker:martin_cairn # mood:neutral
-    O fecho do punho tem um risco em V, igual ao da botoeira da torre. # speaker:narrador # mood:neutral # tell:risco_botoeira
-    A planta do último reparo traz a botoeira fora da parede descrita na ficha. # speaker:narrador # mood:neutral # tell:planta_torre
+* [Pedir comprovante]
+    A ficha desse turno vai no nome que eu dei. A via tá aí, pode olhar à vontade. # speaker:martin_cairn # mood:neutral
+    O botão do punho dele tem um risco em V, igual ao que ficou no painel do sino da torre. # speaker:narrador # mood:neutral # tell:risco_botoeira
+    Na planta do último reparo, o painel do sino fica no patamar. Não na parede que a ficha indica. # speaker:narrador # mood:neutral # tell:planta_torre
     -> bancada
-* [Comentar o recorte]
-    O sino tocou depois do ensaio. Escuta a sirene na fita. # speaker:martin_cairn # mood:neutral
+* [Falar do jornal]
+    O sino tocou depois do ensaio. Se duvida, escuta a sirene na fita. # speaker:martin_cairn # mood:neutral
     -> bancada
-* [Ficar em silêncio]
-    No vidro aparece um detalhe diferente: cachecol bordô. # speaker:narrador # mood:neutral
+* [Ficar calado]
+    No vidro, um detalhe novo: um cachecol bordô. O resto do rosto você já viu antes. # speaker:narrador # mood:neutral
     -> bancada
 
 === bancada ===
-A ordem segue aberta para a bancada. # speaker:narrador # mood:neutral
+A passadeira vai pra bancada. A mancha escura no meio não tem cheiro de verniz. # speaker:narrador # mood:neutral
 -> END
 
 === entrega ===
-A porta volta ao quadro no horário da entrega. # speaker:narrador # mood:neutral
-O banco não chegou a encostar nela. Tava dobrada no patamar. # speaker:martin_cairn # mood:tense
-Ele diz que o sino tocou depois do ensaio. A sirene da rua marca a ordem inversa. # speaker:narrador # mood:neutral # tell:hora_do_sino
-As duas vias ficam lado a lado no balcão. # speaker:narrador # mood:neutral
-O som da campainha some do áudio. # speaker:narrador # mood:neutral
+Às seis, Martin aparece no vidro. O cachecol bordô cobre metade do queixo. # speaker:narrador # mood:neutral
+O banco nem encostou nela. A passadeira tava dobrada no patamar, longe de tudo. # speaker:martin_cairn # mood:tense
+Ele insiste que o sino tocou depois do ensaio. No áudio da rua, o sino vem antes da sirene final. # speaker:narrador # mood:neutral # tell:hora_do_sino
+Ele assina a ficha devagar, como quem treinou o nome em casa. # speaker:narrador # mood:neutral
+A campainha toca de novo. No vídeo, nenhum som. # speaker:narrador # mood:neutral
 -> END

@@ -2,8 +2,8 @@
   "id": "risco_botoeira",
   "collection": "tells",
   "category": "body",
-  "inspect": "O fecho do punho tem um risco em V, igual ao da botoeira da torre.",
-  "innocentExplanation": "O casaco serviu de proteção na manutenção. A ordem de serviço identifica quem subiu.",
-  "spriteHint": "V claro de três pixels sobre botão preto.",
+  "inspect": "O botão do punho dele tem um risco em V. O painel do sino, lá na torre, tem um risco igual.",
+  "innocentExplanation": "Ele pode ter usado o casaco na manutenção da torre. A ordem de serviço diz quem subiu.",
+  "spriteHint": "V claro riscado sobre um botão preto.",
   "minLab": 0
 }

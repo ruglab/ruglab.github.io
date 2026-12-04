@@ -1,29 +1,29 @@
 -> recepcao
 
 === recepcao ===
-Jude Larch. Vim pela ordem do balcão. # speaker:jude_larch # mood:neutral
-As botas da equipe trouxeram barro pra sala do turno. # speaker:jude_larch # mood:neutral
-A ficha cabe no vão do balcão. # speaker:narrador # mood:neutral
-* [Perguntar sobre a mancha]
-    O mapa de circulação registra a equipe e as botas da firma. # speaker:jude_larch # mood:neutral
+Boa noite. Jude Larch, da manutenção. Me mandaram deixar esse tapete e voltar com recibo. # speaker:jude_larch # mood:neutral
+A equipe entrou de bota na sala do turno e deixou barro pra todo lado. # speaker:jude_larch # mood:neutral
+Jude apoia a ficha em cima do tapete enrolado e espera, com a lanterna presa no bolso. # speaker:narrador # mood:neutral
+* [Perguntar da mancha]
+    É barro das botas da firma. Tá no mapa de circulação: quem entrou, a que horas e de bota. # speaker:jude_larch # mood:neutral
     -> bancada
-* [Pedir documento]
-    O mapa de circulação registra a equipe e as botas da firma. # speaker:jude_larch # mood:neutral
+* [Pedir comprovante]
+    Tá aqui o mapa de circulação, assinado pelo encarregado. E já quero meu recibo, por favor. # speaker:jude_larch # mood:neutral
     -> bancada
-* [Comentar o recorte]
-    Pode enrolar justo. Cabe no mesmo armário da lanterna. # speaker:jude_larch # mood:neutral
+* [Falar do jornal]
+    Não leio jornal no turno. Só enrola o tapete bem justo, que ele tem que caber no armário. # speaker:jude_larch # mood:neutral
     -> bancada
-* [Ficar em silêncio]
-    Jude espera com a ficha por cima da peça. # speaker:narrador # mood:neutral
+* [Ficar calado]
+    Jude não diz nada. Só bate a ponta da lanterna no balcão, devagar, contando o tempo. # speaker:narrador # mood:neutral
     -> bancada
 
 === bancada ===
-A ordem segue aberta para a bancada. # speaker:narrador # mood:neutral
+O tapete vai pra bancada. O barro seco solta em placas quando você desenrola. # speaker:narrador # mood:neutral
 -> END
 
 === entrega ===
-A porta volta ao quadro no horário da entrega. # speaker:narrador # mood:neutral
-Pode enrolar justo. Cabe no mesmo armário da lanterna. # speaker:jude_larch # mood:neutral
-As duas vias ficam lado a lado no balcão. # speaker:narrador # mood:neutral
-O som da campainha some do áudio. # speaker:narrador # mood:neutral
+Na hora marcada, Jude aparece de novo no vidro, já com a mão estendida. # speaker:narrador # mood:neutral
+Enrola bem justo, tá? Tem que caber no armário junto com as lanternas. E o recibo? # speaker:jude_larch # mood:neutral
+Você põe o recibo ao lado da ficha. Jude confere os dois e guarda no bolso do macacão. # speaker:narrador # mood:neutral
+A campainha toca mais uma vez. No vídeo, silêncio. # speaker:narrador # mood:neutral
 -> END

@@ -1,29 +1,29 @@
 -> recepcao
 
 === recepcao ===
-Lew Copse. Vim pela ordem do balcão. # speaker:lew_copse # mood:neutral
-O vazamento da calha caiu dentro do armário de mantas. # speaker:lew_copse # mood:neutral
-A ficha cabe no vão do balcão. # speaker:narrador # mood:neutral
-* [Perguntar sobre a mancha]
-    O orçamento do telhado delimita o trecho da calha. # speaker:lew_copse # mood:neutral
+Lew Copse. Trouxe o tapete do armário de mantas e vou precisar de recibo, tá? # speaker:lew_copse # mood:neutral
+A calha vazou bem em cima do armário. Choveu lá dentro a noite toda. # speaker:lew_copse # mood:neutral
+Lew passa a ficha pela fresta e deixa a régua de madeira atravessada em cima dela. # speaker:narrador # mood:neutral
+* [Perguntar da mancha]
+    Água de calha, com ferrugem. O orçamento do telhado marca o trecho exato que furou. # speaker:lew_copse # mood:neutral
     -> bancada
-* [Pedir documento]
-    O orçamento do telhado delimita o trecho da calha. # speaker:lew_copse # mood:neutral
+* [Pedir comprovante]
+    Aqui o orçamento do telhado, com o pedaço da calha circulado. Bate com a mancha, pode medir. # speaker:lew_copse # mood:neutral
     -> bancada
-* [Comentar o recorte]
-    Medi o vão de novo. Vai caber quando fechar o armário. # speaker:lew_copse # mood:neutral
+* [Falar do jornal]
+    Jornal não é comigo. Medi o vão do armário duas vezes: o tapete tem que caber dobrado. # speaker:lew_copse # mood:neutral
     -> bancada
-* [Ficar em silêncio]
-    Lew espera com a ficha por cima da peça. # speaker:narrador # mood:neutral
+* [Ficar calado]
+    Lew mede a largura do balcão com a régua, só pra ter o que fazer com as mãos. # speaker:narrador # mood:neutral
     -> bancada
 
 === bancada ===
-A ordem segue aberta para a bancada. # speaker:narrador # mood:neutral
+O tapete vai pra bancada. A borda tem um anel marrom de ferrugem. # speaker:narrador # mood:neutral
 -> END
 
 === entrega ===
-A porta volta ao quadro no horário da entrega. # speaker:narrador # mood:neutral
-Medi o vão de novo. Vai caber quando fechar o armário. # speaker:lew_copse # mood:neutral
-As duas vias ficam lado a lado no balcão. # speaker:narrador # mood:neutral
-O som da campainha some do áudio. # speaker:narrador # mood:neutral
+Na hora marcada, Lew reaparece no vidro, com a régua debaixo do braço. # speaker:narrador # mood:neutral
+Medi o vão de novo. Dobrado em quatro, ele cabe e o armário fecha. E o recibo? # speaker:lew_copse # mood:neutral
+A ficha e o recibo ficam lado a lado no balcão. Lew mede os dois com a régua, por hábito. # speaker:narrador # mood:neutral
+A campainha toca mais uma vez. O vídeo não pega o som. # speaker:narrador # mood:neutral
 -> END

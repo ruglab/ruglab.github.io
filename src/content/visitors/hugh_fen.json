@@ -19,7 +19,7 @@
     "numero_pratt",
     "troca_liquido"
   ],
-  "alibi": "Uma prateleira pingou verniz durante a mudança.",
+  "alibi": "Uma prateleira pingou verniz na passadeira durante a mudança. Pago bem se sair antes das seis.",
   "returns": [],
   "returnOf": "ventura",
   "trigger": {
@@ -34,23 +34,23 @@
       "age": 0.58
     },
     "soil": "dust",
-    "link": "O fio do forro pertence ao lote que o contador recebeu antes da segunda reunião."
+    "link": "O fio do forro é do mesmo lote que o contador recebeu antes da segunda reunião."
   },
   "evidence": [
     {
       "tell": "arraste_peso",
       "source": "ventura_escritorio",
-      "observe": "O luminol mostra a linha de arraste até a borda que ficava no elevador."
+      "observe": "No luminol, a marca de arraste vai até a borda do tapete que ficava dentro do elevador."
     },
     {
       "tell": "numero_pratt",
       "source": "porta_indice_pratt",
-      "observe": "A foto pública da ficha 41 bate com a etiqueta bordada no avesso."
+      "observe": "A foto do jornal mostra a ficha 41 de Oscar Pratt. É o mesmo número bordado no avesso do tapete."
     },
     {
       "tell": "troca_liquido",
       "source": "ventura",
-      "observe": "Na recepção, a garrafa caiu na reunião. Na entrega, a marca começou no elevador."
+      "observe": "Ao trazer o tapete, ele disse que a garrafa caiu na reunião. Na entrega, diz que a mancha começou no elevador."
     }
   ]
 }

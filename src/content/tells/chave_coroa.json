@@ -2,8 +2,8 @@
   "id": "chave_coroa",
   "collection": "tells",
   "category": "body",
-  "inspect": "O chaveiro traz o desenho de uma coroa com um dente quebrado.",
-  "innocentExplanation": "A funerária distribui cópias desse chaveiro ao plantão. O armário tem um exemplar igual.",
-  "spriteHint": "Coroa amarela de cinco pixels.",
+  "inspect": "O chaveiro dele tem o desenho de uma coroa com uma ponta quebrada.",
+  "innocentExplanation": "A funerária dá esse chaveiro para todo mundo do plantão. Tem um igualzinho pendurado no armário de lá.",
+  "spriteHint": "Chaveiro amarelo em forma de coroa, com uma ponta faltando.",
   "minLab": 1
 }

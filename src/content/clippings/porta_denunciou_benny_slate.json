@@ -3,8 +3,8 @@
   "id": "porta_denunciou_benny_slate",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Plantonistas recolhem guias de carga",
-  "body": "O elevador foi isolado durante a entrega de três baixas. A identificação da caixa faz parte da ocorrência.",
+  "headline": "Polícia isola elevador de carga e leva papéis de Benny Slate",
+  "body": "Depois de uma denúncia, policiais isolaram o elevador de carga do prédio onde Benny Slate cobrava suas dívidas. Eles levaram três recibos de quitação e uma caixa com o nome de Gordon Nash, que está desaparecido. Benny não foi encontrado para comentar.",
   "trigger": {
     "flag": "denunciou_benny_slate"
   }

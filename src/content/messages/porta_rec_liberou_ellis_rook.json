@@ -2,7 +2,7 @@
   "collection": "messages",
   "id": "porta_rec_liberou_ellis_rook",
   "from": "Rook Salvage",
-  "text": "O monitor tá coberto. O portão ainda aparece fechado antes da hora quando liga o aparelho.",
+  "text": "Aqui é da Rook Salvage. A gente cobriu o monitor com um pano. Mesmo assim, quando liga o aparelho, a imagem mostra o portão fechado antes da hora em que ele fecha de verdade. O Ellis pediu pra avisar o senhor. Tchau.",
   "tone": "estranho",
   "trigger": {
     "flag": "liberou_ellis_rook"

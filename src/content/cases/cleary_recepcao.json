@@ -3,8 +3,8 @@
   "id": "cleary_recepcao",
   "client": "ruth_cleary",
   "title": "Tapete da troca de turno",
-  "claim": "O toner vazou em cima do carrinho das chaves. Dá pra devolver antes de o rapaz do primeiro turno bater o cartão?",
-  "truth": "Darcy tentou arrancar a segunda placa 7 e cortou a palma. Ficou na recepção até ver o hóspede ausente pegar a chave pelo lado de dentro do quadro.",
+  "claim": "O toner da impressora vazou em cima do carrinho das chaves. Dá pra devolver antes do rapaz do primeiro turno bater o cartão? Ele faz pergunta demais.",
+  "truth": "Darcy tentou arrancar da parede a segunda placa 7 e cortou a palma da mão. Ficou sangrando na recepção até ver o hóspede desaparecido pegar a chave por dentro do quadro.",
   "night": true,
   "minLevel": 4,
   "weight": 1,
@@ -27,9 +27,9 @@
     "vhs_quadro"
   ],
   "verdicts": {
-    "clean": "Ruth libera o caixa e deixa no balcão o canhoto da chave que Darcy viu sair.",
-    "traces": "Ela conta meia diária, arranca o canhoto e devolve só a capa do livro.",
-    "visible": "Ruth fecha o caixa sem pagar. O quadro de chaves sai da recepção naquela manhã."
+    "clean": "Ruth paga e deixa no balcão o canhoto da chave que Darcy viu sumir do quadro.",
+    "traces": "Ruth conta meia diária, arranca o canhoto da chave e devolve só a capa do livro.",
+    "visible": "Ruth fecha o caixa sem pagar. Naquela manhã, o quadro de chaves some da recepção."
   },
   "deadline": 415,
   "blood": {

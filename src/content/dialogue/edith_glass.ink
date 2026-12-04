@@ -1,29 +1,29 @@
 -> recepcao
 
 === recepcao ===
-Anote serviço urgente com letra de forma. # speaker:edith_glass # mood:neutral
-Café virou quando a fita da máquina acabou. # speaker:edith_glass # mood:neutral
-A ficha cabe no vão do balcão. # speaker:narrador # mood:neutral
-* [Perguntar sobre a mancha]
-    Uma xícara, dois açúcares. A mancha tem os dois. # speaker:edith_glass # mood:neutral
+Serviço urgente. Anote em letra de forma, por favor. U, erre, gê, é, ene, tê, é. # speaker:edith_glass # mood:neutral
+Café com açúcar. A xícara virou quando a fita da máquina acabou. E não mexa na dobra. # speaker:edith_glass # mood:neutral
+Ela entra arrastando o pé esquerdo, com uma pasta branca apertada debaixo do braço. # speaker:narrador # mood:neutral
+* [Perguntar da mancha]
+    Uma xícara, dois açúcares. A mancha tem os dois. Pode cheirar, se duvida. # speaker:edith_glass # mood:neutral
     -> bancada
-* [Pedir documento]
-    A segunda via vale. A terceira é borrão de carbono. # speaker:edith_glass # mood:neutral
+* [Pedir comprovante]
+    A segunda via do pedido vale, vírgula. A terceira é só borrão de carbono, ponto. # speaker:edith_glass # mood:neutral
     -> bancada
-* [Comentar o recorte]
-    A data do recorte pede uma correção, vírgula, urgente. # speaker:edith_glass # mood:neutral
+* [Falar do jornal]
+    A data desse recorte está errada. Exijo correção, vírgula, urgente, ponto. # speaker:edith_glass # mood:neutral
     -> bancada
-* [Ficar em silêncio]
-    Ela puxa a ficha para alinhar com a borda do balcão. # speaker:narrador # mood:neutral
+* [Ficar calado]
+    Ela puxa a ficha até deixá-la alinhada com a borda do balcão, milímetro por milímetro. # speaker:narrador # mood:neutral
     -> bancada
 
 === bancada ===
-A ordem segue aberta para a bancada. # speaker:narrador # mood:neutral
+O tapete vai pra bancada, dobrado do jeito que ela mandou. O relógio começa a correr. # speaker:narrador # mood:neutral
 -> END
 
 === entrega ===
-A porta volta ao quadro no horário da entrega. # speaker:narrador # mood:neutral
-Recebido. Vírgula. Em condições. Ponto. # speaker:edith_glass # mood:neutral
-As duas vias ficam lado a lado no balcão. # speaker:narrador # mood:neutral
-O som da campainha some do áudio. # speaker:narrador # mood:neutral
+Na hora marcada, a blusa mostarda de Edith aparece no monitor da porta. # speaker:narrador # mood:neutral
+Recebido, vírgula, em condições, ponto. A dobra continua no lugar? Espero que sim. # speaker:edith_glass # mood:neutral
+O recibo dela e a cópia amarela ficam lado a lado no balcão. # speaker:narrador # mood:neutral
+A campainha toca quando ela sai, mas no vídeo não sai som nenhum. # speaker:narrador # mood:neutral
 -> END

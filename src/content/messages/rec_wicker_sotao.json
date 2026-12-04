@@ -3,7 +3,7 @@
   "id": "rec_wicker_sotao",
   "from": "Joan Wicker",
   "tone": "normal",
-  "text": "Reabri o salão. A fechadura de cima enrosca na terceira volta. Se vier entregar catálogo, larga na mesa do térreo.",
+  "text": "Joan Wicker falando. Reabri o salão, e as cortinas agradeceram. A fechadura de cima enrosca na terceira volta. Não force, ela é mais velha que eu. Se vier entregar catálogo, deixe na mesa do térreo. Não suba.",
   "trigger": {
     "after": "wicker_sotao"
   }

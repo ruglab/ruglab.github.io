@@ -2,7 +2,7 @@
   "collection": "mysteries",
   "id": "mist_paroquia",
   "title": "O sino sem badalo",
-  "summary": "O jornal fala de uma viagem. O livro da paróquia fala de um aterro. Silas sabe qual porta o sacristão tentou abrir na noite em que o sino ficou mudo.",
+  "summary": "O jornal diz que o sacristão Amos viajou. O livro da paróquia fala de uma saleta aterrada. Silas Bell sabe que porta Amos tentou abrir na noite em que o sino parou de tocar.",
   "steps": [
     "celeste_passadeira",
     "clip_sacristao",
@@ -12,5 +12,5 @@
     "recorte_aterro",
     "vhs_pagina"
   ],
-  "ending": "Silas rabisca a baixa do badalo no livro. Na gravação, o sino toca uma vez às seis. A câmera enquadra o patamar vazio onde Amos deveria subir."
+  "ending": "Silas risca do livro a anotação sobre o badalo. Na gravação, o sino toca uma vez às seis. A câmera mostra o patamar vazio, no ponto onde Amos deveria estar subindo."
 }

@@ -2,8 +2,8 @@
   "id": "fibra_endurecida",
   "collection": "tells",
   "category": "rug",
-  "inspect": "Esse canto ficou rígido. O teste da oficina aponta vestígio fixado pela temperatura.",
-  "innocentExplanation": "A lavanderia anterior usou o programa errado. A ordem de devolução indica o ciclo.",
-  "spriteHint": "Três fios retos mais claros na borda.",
+  "inspect": "Esse canto está duro como papelão. O teste da oficina diz que alguma coisa foi fixada ali com calor.",
+  "innocentExplanation": "Outra lavanderia lavou na temperatura errada. A nota de devolução diz qual programa usaram.",
+  "spriteHint": "Canto do tapete com três fios retos e mais claros.",
   "minLab": 2
 }

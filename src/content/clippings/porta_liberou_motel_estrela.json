@@ -3,8 +3,8 @@
   "id": "porta_liberou_motel_estrela",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Bagagem muda de armário no Starlight",
-  "body": "A gerência manteve a guarda de uma mala sem ficha de retirada. A chave permanece no balcão.",
+  "headline": "Mala esquecida no Starlight Motel muda de armário",
+  "body": "A gerência do Starlight passou para outro armário a mala que ninguém veio buscar. Não há registro de quem a deixou nem de quem deveria retirá-la. A chave do quarto 7 continua pendurada atrás do balcão.",
   "trigger": {
     "flag": "liberou_motel_estrela"
   }

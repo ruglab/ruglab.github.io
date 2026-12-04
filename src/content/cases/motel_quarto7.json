@@ -3,8 +3,8 @@
   "id": "motel_quarto7",
   "client": "motel_estrela",
   "title": "Quarto 7",
-  "claim": "Hóspede passou mal, vomitou, sei lá. Carpete do quarto 7. Antes do turno da manhã.",
-  "truth": "O hóspede do quarto 7 nunca fez check-out. Darcy também não sabe para onde ele foi.",
+  "claim": "Hóspede passou mal, vomitou, sei lá... É o carpete do quarto 7. Precisa voltar antes do turno da manhã, tá? Antes mesmo.",
+  "truth": "O hóspede do quarto 7 nunca fez check-out. Ninguém viu ele sair, e nem Darcy sabe pra onde ele foi. Sobrou o carpete, e o que ficou nele.",
   "night": true,
   "minLevel": 2,
   "weight": 1,
@@ -28,9 +28,9 @@
     "priorWipe": 0.3
   },
   "verdicts": {
-    "clean": "Darcy respirou aliviado e te deu uma chave do quarto 7. \"Caso precise.\"",
-    "traces": "A lanterna do Darcy pegou azul no rodapé. Ele pagou metade, suando.",
-    "visible": "Darcy gritou. Um hóspede abriu a porta do 8. Vocês saíram sem receber."
+    "clean": "Darcy respira aliviado e te entrega uma chave do quarto 7. \"Caso precise.\"",
+    "traces": "A lanterna de Darcy acende azul no rodapé. Ele paga metade, suando.",
+    "visible": "Darcy grita. Um hóspede abre a porta do 8. Você vai embora sem receber."
   },
   "unlocks": [
     "msg_motel_silencio"

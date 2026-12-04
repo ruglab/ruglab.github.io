@@ -3,8 +3,8 @@
   "id": "frost_antena",
   "client": "mabel_frost",
   "title": "Sujeira da marquise",
-  "claim": "O tapete segurou o isopor da antena lá fora. Quando eu vi, tinha uma lista preta bem no meio. Orça o estrago pra mim.",
-  "truth": "Uma antena usada veio sobre um estrado fuliginoso. A cinta do estrado deixou uma faixa escura na trama.",
+  "claim": "Deixei o tapete lá fora, segurando o isopor da antena que eu tava montando. Quando vi, tinha uma faixa preta bem no meio. Orça pra mim quanto sai.",
+  "truth": "Mabel apoiou uma antena usada sobre um estrado sujo de fuligem, em cima do tapete. A cinta que prendia a antena ao estrado deixou uma faixa escura na trama.",
   "night": false,
   "minLevel": 4,
   "weight": 1,
@@ -21,8 +21,8 @@
     "stainSize": 1.14
   },
   "verdicts": {
-    "clean": "Ela solta a cinta da caixa e usa o tapete como fundo da vitrine nova.",
-    "traces": "Mabel marca a faixa restante no verso do orçamento e pede papel para embrulhar.",
-    "visible": "A vitrine fica só com o televisor. Mabel leva o tapete no estrado."
+    "clean": "Mabel solta a cinta da caixa e estende o tapete como fundo da vitrine nova.",
+    "traces": "Mabel marca a faixa que sobrou no verso do orçamento e pede papel pra embrulhar.",
+    "visible": "Na vitrine fica só o televisor. Mabel leva o tapete embora em cima do estrado."
   }
 }

@@ -3,8 +3,8 @@
   "id": "pike_transferencia",
   "client": "nora_pike",
   "title": "Forro das caixas de arranjo",
-  "claim": "Mudaram os vasos pra outra sala. O assoalho estava encerado, aí puxaram tudo por cima do forro. Vê se salva o avesso.",
-  "truth": "A maca saiu da Pike Funeral Home com o mesmo número de entrada de uma segunda maca. O freio puxou a passadeira pelo corredor. Nenhuma das duas fichas tem destinatário.",
+  "claim": "Mudaram os vasos de sala. O assoalho estava encerado, então arrastaram tudo por cima do forro. Vê se salva o avesso, que a frente eu já dei por perdida.",
+  "truth": "Uma maca saiu da Pike Funeral Home com o mesmo número de entrada de outra maca. O freio travado arrastou a passadeira pelo corredor. Nenhuma das duas fichas diz para onde o corpo foi.",
   "night": true,
   "minLevel": 4,
   "weight": 1,
@@ -28,9 +28,9 @@
     "vhs_talonario"
   ],
   "verdicts": {
-    "clean": "Nora paga e entrega um talão com duas perfurações no mesmo número.",
-    "traces": "Ela assina por metade, desgrampeia o talão e leva as fichas de volta.",
-    "visible": "Nora interrompe a retirada, põe o tapete no carrinho e volta sem abrir o caixa."
+    "clean": "Nora paga e entrega um talão com dois furos no mesmo número.",
+    "traces": "Nora assina por metade, tira o grampo do talão e leva as fichas de volta.",
+    "visible": "Nora para a retirada no meio, põe o tapete no carrinho e vai embora sem abrir o caixa."
   },
   "deadline": 455,
   "blood": {

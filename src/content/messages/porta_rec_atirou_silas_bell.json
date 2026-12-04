@@ -2,7 +2,7 @@
   "collection": "messages",
   "id": "porta_rec_atirou_silas_bell",
   "from": "Secretaria da paróquia",
-  "text": "A chave da torre voltou no envelope. O substituto ficou no salão baixo a manhã inteira.",
+  "text": "Paz e bem, secretaria da paróquia. A chave da torre voltou num envelope, sem remetente. O rapaz que substitui o Amos passou a manhã inteira no salão de baixo, esperando ordem pra subir. Ninguém deu. O sino continua quieto.",
   "tone": "estranho",
   "trigger": {
     "flag": "atirou_silas_bell"

@@ -3,7 +3,7 @@
   "id": "rec_wicker_cha",
   "from": "Joan Wicker",
   "tone": "estranho",
-  "text": "Voltei o bule pro armário. Na lista de visitas, a cadeira vazia consta como quem serviu.",
+  "text": "Aqui é a Joan Wicker. Guardei o bule de volta no armário de nogueira, coitado, tão maltratado. Uma coisa curiosa: na lista de visitas do chá, a cadeira vazia aparece como quem serviu. Eu servi sozinha. Acho.",
   "trigger": {
     "after": "wicker_cha"
   }

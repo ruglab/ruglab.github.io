@@ -3,7 +3,7 @@
   "id": "rec_march_elevador",
   "from": "Ivy March",
   "tone": "oficial",
-  "text": "Aviso aos moradores. Elevador em manutenção. Se sua ficha estiver duplicada, deixa uma na portaria. Não grampeia as duas.",
+  "text": "Atenção, moradores da March Court. Elevador em manutenção. Quem tiver a ficha de morador em duas cópias, deixe uma na portaria. Por favor, não grampeie as duas juntas. ...Desculpa, é a Ivy. Saiu no tom errado. Me liga.",
   "trigger": {
     "after": "march_elevador"
   }

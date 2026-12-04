@@ -19,7 +19,7 @@
     "conhece_rubrica",
     "poca_fixa"
   ],
-  "alibi": "Os pedestais voltaram da garagem molhados.",
+  "alibi": "Os pedestais das coroas voltaram molhados da garagem e pingaram no forro do carro. Ferrugem, só isso.",
   "returns": [],
   "returnOf": "nora_pike",
   "trigger": {
@@ -34,23 +34,23 @@
       "age": 0.42
     },
     "soil": "earth",
-    "link": "O intervalo das rodas coincide com a peça de empréstimo do plantão que procurou Elaine."
+    "link": "O espaço entre as marcas de roda é o mesmo da maca emprestada pelo plantão no dia em que Elaine sumiu."
   },
   "evidence": [
     {
       "tell": "poca_fixa",
       "source": "pike_espera",
-      "observe": "O círculo sob o suporte de coroas acompanha a distância entre as rodas anotada na ficha de Elaine."
+      "observe": "A mancha redonda sob o suporte das coroas tem a mesma distância entre rodas anotada na ficha de Elaine."
     },
     {
       "tell": "guia_sem_destino",
       "source": "porta_indice_mercer",
-      "observe": "O anúncio mostra a saída assinada por Nora antes da entrada e sem destino registrado."
+      "observe": "O anúncio no jornal mostra a saída assinada por Nora antes da chegada, e sem destino nenhum."
     },
     {
       "tell": "conhece_rubrica",
       "source": "nora_pike",
-      "observe": "Ela antecipa a rubrica na segunda linha de um canhoto em branco. Só o talão recolhido pelo motorista tinha essa dobra."
+      "observe": "Ela aponta onde vai a assinatura num canhoto em branco. Só o talão que o motorista recolheu tinha essa dobra."
     }
   ]
 }

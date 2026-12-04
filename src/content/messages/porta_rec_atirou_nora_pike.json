@@ -2,7 +2,7 @@
   "collection": "messages",
   "id": "porta_rec_atirou_nora_pike",
   "from": "Pike Funeral Home",
-  "text": "Dessa vez o motorista mostrou a ficha pra família antes de sair. A outra maca ficou no plantão.",
+  "text": "Pike Funeral Home, plantão. Desta vez o motorista mostrou a guia de transferência pra família antes de sair com o carro. A outra maca, a que estava separada, ficou aqui no plantão. Ninguém veio buscar. Obrigada... eu acho.",
   "tone": "estranho",
   "trigger": {
     "flag": "atirou_nora_pike"

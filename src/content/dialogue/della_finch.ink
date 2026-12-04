@@ -1,29 +1,29 @@
 -> recepcao
 
 === recepcao ===
-Della Finch. Vim pela ordem do balcão. # speaker:della_finch # mood:neutral
-A faxina do salão esqueceu o tapete fora na chuva. # speaker:della_finch # mood:neutral
-A ficha cabe no vão do balcão. # speaker:narrador # mood:neutral
-* [Perguntar sobre a mancha]
-    A foto da fachada mostra a peça na calçada após a faxina. # speaker:della_finch # mood:neutral
+Oi! Della Finch, do salão de beleza. Preciso desse tapete limpo e de um recibo, por favor. # speaker:della_finch # mood:neutral
+A moça da faxina esqueceu o tapete na calçada e veio aquela chuva. Virou um barro só. # speaker:della_finch # mood:neutral
+Ela ajeita uma bobina de papel debaixo do braço e olha o céu pela vitrine. # speaker:narrador # mood:neutral
+* [Perguntar da mancha]
+    Barro de chuva. Tirei foto da fachada, dá pra ver o tapete largado na calçada. # speaker:della_finch # mood:neutral
     -> bancada
-* [Pedir documento]
-    A foto da fachada mostra a peça na calçada após a faxina. # speaker:della_finch # mood:neutral
+* [Pedir comprovante]
+    Tenho a foto da fachada, com o tapete lá fora depois da faxina. Serve pro recibo? # speaker:della_finch # mood:neutral
     -> bancada
-* [Comentar o recorte]
-    O rádio deu sol firme. Dá pra descontar o rádio na conta? # speaker:della_finch # mood:neutral
+* [Falar do jornal]
+    O rádio jurou que ia fazer sol firme. Dá pra descontar o rádio na conta? # speaker:della_finch # mood:neutral
     -> bancada
-* [Ficar em silêncio]
-    Della espera com a ficha por cima da peça. # speaker:narrador # mood:neutral
+* [Ficar calado]
+    Della espera, batendo a bobina de papel na palma da mão. # speaker:narrador # mood:neutral
     -> bancada
 
 === bancada ===
-A ordem segue aberta para a bancada. # speaker:narrador # mood:neutral
+O tapete vai pra bancada. O relógio começa a correr. # speaker:narrador # mood:neutral
 -> END
 
 === entrega ===
-A porta volta ao quadro no horário da entrega. # speaker:narrador # mood:neutral
-O rádio deu sol firme. Dá pra descontar o rádio na conta? # speaker:della_finch # mood:neutral
-As duas vias ficam lado a lado no balcão. # speaker:narrador # mood:neutral
-O som da campainha some do áudio. # speaker:narrador # mood:neutral
+Na hora combinada, a jaqueta lilás de Della aparece de novo no monitor da porta. # speaker:narrador # mood:neutral
+Voltei! O rádio jura sol firme de novo. Dessa vez o tapete dorme dentro do salão. # speaker:della_finch # mood:neutral
+O recibo dela e a cópia amarela ficam lado a lado no balcão. # speaker:narrador # mood:neutral
+A campainha toca quando ela sai, mas no vídeo não sai som nenhum. # speaker:narrador # mood:neutral
 -> END

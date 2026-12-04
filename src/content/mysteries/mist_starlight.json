@@ -2,7 +2,7 @@
   "collection": "mysteries",
   "id": "mist_starlight",
   "title": "Duas chaves para o sete",
-  "summary": "O último hóspede do quarto 7 consta na entrada, na contabilidade e na gravação da retirada da chave. Nenhum desses registros aponta para a mesma porta.",
+  "summary": "O último hóspede do quarto 7 aparece no livro de entrada, na contabilidade e no vídeo em que pega a chave. Mas cada um desses registros aponta para uma porta diferente.",
   "steps": [
     "motel_quarto7",
     "recorte_hospede",
@@ -12,5 +12,5 @@
     "cleary_recepcao",
     "vhs_quadro"
   ],
-  "ending": "Ruth sobrepõe as vias e encontra um número de hóspede no papel amarelo. O sobrenome é o do tio. A assinatura é de alguém que ainda está no balcão."
+  "ending": "Ruth põe os recibos um sobre o outro e acha o número do hóspede na cópia amarela. O sobrenome é o do tio. A assinatura é de alguém que ainda trabalha no balcão."
 }

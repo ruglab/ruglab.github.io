@@ -3,8 +3,8 @@
   "id": "porta_denunciou_silas_bell",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Perícia solicita cópia da planta da torre",
-  "body": "A administração pediu acesso ao livro do aterro e ao horário do toque. O ensaio continua transferido para a sala baixa.",
+  "headline": "Perícia pede a planta da torre do sino da paróquia",
+  "body": "A perícia pediu à paróquia a planta da torre, o livro que registra o aterro da saleta em 1984 e os horários em que o sino tocou. Enquanto isso, o coro continua ensaiando no salão de baixo.",
   "trigger": {
     "flag": "denunciou_silas_bell"
   }

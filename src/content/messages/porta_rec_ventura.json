@@ -3,7 +3,7 @@
   "id": "porta_rec_ventura",
   "from": "Portaria do escritório",
   "tone": "oficial",
-  "text": "Aqui é da portaria. Tem uma folha com o número do Pratt. Anota o horário antes que venham buscar o livro.",
+  "text": "Aqui é da portaria do escritório. Achei uma folha da agenda com o número do Pratt, o sócio que sumiu. Anota o horário que tá escrito nela antes que venham buscar o livro de visitas. Eu não falei nada pra ninguém.",
   "trigger": {
     "flag": "denunciou_ventura"
   }

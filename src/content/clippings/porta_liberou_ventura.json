@@ -3,8 +3,8 @@
   "id": "porta_liberou_ventura",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Um segundo funcionário falta ao escritório",
-  "body": "Familiares pedem notícia do contador adulto convocado para prestar contas. O nome na ficha de entrada difere do que ele usava no trabalho.",
+  "headline": "Contador some depois de ser chamado ao escritório de Victor Vance",
+  "body": "A família de um contador chamado para prestar contas no escritório de Victor Vance pede notícias dele. É o segundo funcionário que some desde o caso de Oscar Pratt, em março. No livro da portaria, ele entrou com um nome diferente do que usava no trabalho.",
   "trigger": {
     "flag": "liberou_ventura"
   }

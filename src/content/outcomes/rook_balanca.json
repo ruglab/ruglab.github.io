@@ -3,10 +3,10 @@
   "collection": "outcomes",
   "case": "rook_balanca",
   "client": "ellis_rook",
-  "shot_guilty": "A fita corta no estampido. Fica a ficha patrimonial no balcão. A seguradora buscaria a etiqueta. A câmera continua sem número na foto de vistoria.",
-  "shot_innocent": "O áudio corta. A campainha toca de novo com a porta aberta. A polícia leva a ficha patrimonial e lacra o balcão.",
-  "refused": "A via de serviço fica em branco. De manhã, alguém telefona de pátio de sucata para perguntar se a ordem ainda vale.",
-  "police": "A porta fica aberta para o agente fotografar a ficha patrimonial. O relatório cita a cabine de balança.",
-  "released": "Ellis fecha a cabine e entrega a ficha ao segurador. O cabeçalho traz a hora da próxima pane.",
-  "accomplice": "A entrega é paga. A ficha patrimonial fica com o cliente. No livro da oficina consta uma encomenda concluída."
+  "shot_guilty": "O tiro corta a fita. A ficha de inventário da CAM 04 fica no balcão. A seguradora ia buscar a etiqueta. Na foto da vistoria, a câmera continua sem número.",
+  "shot_innocent": "O som da fita corta. A campainha toca de novo, com a porta já aberta. A polícia leva a ficha da CAM 04 e lacra o balcão.",
+  "refused": "A ficha de serviço fica em branco. De manhã, alguém liga da sucata para perguntar se o serviço ainda está de pé.",
+  "police": "Você deixa a porta aberta para o policial fotografar a ficha da CAM 04. O relatório fala da cabine da balança.",
+  "released": "Ellis fecha a cabine e entrega a ficha da CAM 04 ao seguro. No cabeçalho, já está escrita a hora da próxima pane.",
+  "accomplice": "Ellis paga e leva a peça limpa, com a ficha da CAM 04. No livro da oficina, fica só mais um serviço concluído."
 }

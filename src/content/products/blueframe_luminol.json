@@ -4,7 +4,7 @@
   "name": "Blueframe Luminol",
   "level": 0,
   "price": 42,
-  "description": "BLUEFRAME. Veja a faixa inteira. Guarde junto à lanterna da oficina.",
-  "effect": "Revela vestígios para registro na ficha.",
-  "risk": "A leitura expira. Fotografar toma tempo de prazo."
+  "description": "BLUEFRAME LUMINOL. Borrife no escuro e veja o rastro inteiro brilhar em azul. Guarde junto da lanterna.",
+  "effect": "Revela vestígios de sangue, até os já limpos, para anotar como pista.",
+  "risk": "O brilho some rápido. Fotografar gasta tempo do prazo."
 }

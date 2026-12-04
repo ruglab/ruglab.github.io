@@ -3,8 +3,8 @@
   "id": "porta_atirou_silas_bell",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Torre permanece fechada ao público",
-  "body": "O substituto do sacristão foi dispensado do ensaio. O livro de manutenção seguiu em envelope lacrado.",
+  "headline": "Morre Silas Bell, que cuidava do sino, e a torre segue fechada",
+  "body": "Silas Bell, responsável pelo sino da Paróquia São Judas, morreu na madrugada. O homem que substituía o sacristão Amos foi dispensado do ensaio e não precisou subir à torre. O livro de manutenção do sino seguiu para a delegacia num envelope lacrado.",
   "trigger": {
     "flag": "atirou_silas_bell"
   }

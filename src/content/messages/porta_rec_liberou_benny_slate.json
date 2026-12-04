@@ -2,7 +2,7 @@
   "collection": "messages",
   "id": "porta_rec_liberou_benny_slate",
   "from": "Portaria do prédio",
-  "text": "Meu colega da guarita não voltou. Aqui apareceu um Bruce querendo pegar a pasta dele.",
+  "text": "Alô, guarita do prédio. Meu colega do turno da noite não voltou pra casa. Hoje cedo apareceu um tal de Bruce querendo pegar a pasta dele. Tinha um jeito conhecido de segurar a pasta. Eu não entreguei. Ainda.",
   "tone": "estranho",
   "trigger": {
     "flag": "liberou_benny_slate"

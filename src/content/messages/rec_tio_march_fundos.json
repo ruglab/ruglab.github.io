@@ -3,7 +3,7 @@
   "id": "rec_tio_march_fundos",
   "from": "Tio",
   "tone": "estranho",
-  "text": "O livro da Ivy tem as folhas finas. Vê o dia que vem por baixo. A oficina só atende até seis.",
+  "text": "É o tio. O livro da Ivy tem folha fina: dá pra ver o dia que vem por baixo da página de hoje. Olha contra a luz. E fecha a oficina às seis, ouviu? Às seis. Não fica até depois.",
   "trigger": {
     "flag": "feito_march_fundos"
   }

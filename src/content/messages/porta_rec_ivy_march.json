@@ -3,7 +3,7 @@
   "id": "porta_rec_ivy_march",
   "from": "Portaria da March Court",
   "tone": "oficial",
-  "text": "Portaria. Levaram a cópia da ficha. O livro ainda tá aberto na página do andar de fundos.",
+  "text": "Portaria da March Court. A polícia levou uma cópia da ficha de moradores. O livro de ocorrências ficou aberto na página do apartamento de fundos, aquele que está vazio. Ninguém fechou. Eu também não vou fechar.",
   "trigger": {
     "flag": "denunciou_ivy_march"
   }

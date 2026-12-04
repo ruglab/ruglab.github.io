@@ -3,8 +3,8 @@
   "id": "porta_denunciou_ellis_rook",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Ocorrência inclui etiqueta sem câmera",
-  "body": "O agente listou a ficha patrimonial entre os documentos recebidos. O equipamento será conferido no pátio.",
+  "headline": "Polícia leva etiqueta de câmera achada na sucata da Rook",
+  "body": "Após uma denúncia, um policial recolheu na Rook Salvage a etiqueta de inventário de uma câmera de vigilância. A câmera em si não estava lá. O resto do equipamento, comprado de segunda mão, será examinado no pátio. Na etiqueta está escrito CAM 04.",
   "trigger": {
     "flag": "denunciou_ellis_rook"
   }

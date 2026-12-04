@@ -3,8 +3,8 @@
   "id": "porta_atirou_ivy_march",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "March Court cancela vistoria nos fundos",
-  "body": "Ivy March morreu. A administração adiou a entrega das chaves. A polícia pediu o original do livro da portaria.",
+  "headline": "Morre Ivy March, e a vistoria nos fundos da March Court é cancelada",
+  "body": "Ivy March, moradora da March Court, morreu na madrugada. Vizinhos contam que ela procurava uma irmã desaparecida. A administração adiou a entrega das chaves do apartamento de fundos, e a polícia pediu o livro original da portaria.",
   "trigger": {
     "flag": "atirou_ivy_march"
   }

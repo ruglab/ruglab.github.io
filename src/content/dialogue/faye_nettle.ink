@@ -1,29 +1,29 @@
 -> recepcao
 
 === recepcao ===
-Faye Nettle. Vim pela ordem do balcão. # speaker:faye_nettle # mood:neutral
-A térmica abriu no ensaio da banda. # speaker:faye_nettle # mood:neutral
-A ficha cabe no vão do balcão. # speaker:narrador # mood:neutral
-* [Perguntar sobre a mancha]
-    A folha de reserva do salão registra o café e o ensaio. # speaker:faye_nettle # mood:neutral
+Oi, Faye Nettle. Trouxe o tapete do salão onde a banda ensaia. Preciso de recibo pra prestar conta. # speaker:faye_nettle # mood:neutral
+A garrafa térmica abriu no meio do ensaio. Café pra todo lado, bem em cima do tapete. # speaker:faye_nettle # mood:neutral
+Ela segura uma carta dobrada e cantarola baixinho uma música que você não conhece. # speaker:narrador # mood:neutral
+* [Perguntar da mancha]
+    Café preto. A folha de reserva do salão anota o ensaio, o café e o estrago. # speaker:faye_nettle # mood:neutral
     -> bancada
-* [Pedir documento]
-    A folha de reserva do salão registra o café e o ensaio. # speaker:faye_nettle # mood:neutral
+* [Pedir comprovante]
+    Tenho a folha de reserva do salão. O zelador anotou o ensaio e o café derramado. # speaker:faye_nettle # mood:neutral
     -> bancada
-* [Comentar o recorte]
-    O baterista acabou pagando a térmica. O tapete é comigo. # speaker:faye_nettle # mood:neutral
+* [Falar do jornal]
+    O baterista acabou pagando a térmica. O tapete ficou na minha conta. # speaker:faye_nettle # mood:neutral
     -> bancada
-* [Ficar em silêncio]
-    Faye espera com a ficha por cima da peça. # speaker:narrador # mood:neutral
+* [Ficar calado]
+    Faye espera, batucando na carta dobrada o ritmo de alguma música. # speaker:narrador # mood:neutral
     -> bancada
 
 === bancada ===
-A ordem segue aberta para a bancada. # speaker:narrador # mood:neutral
+O tapete vai pra bancada. O relógio começa a correr. # speaker:narrador # mood:neutral
 -> END
 
 === entrega ===
-A porta volta ao quadro no horário da entrega. # speaker:narrador # mood:neutral
-O baterista acabou pagando a térmica. O tapete é comigo. # speaker:faye_nettle # mood:neutral
-As duas vias ficam lado a lado no balcão. # speaker:narrador # mood:neutral
-O som da campainha some do áudio. # speaker:narrador # mood:neutral
+Na hora combinada, a blusa verde de Faye aparece de novo no monitor da porta. # speaker:narrador # mood:neutral
+Vim buscar! O baterista pagou a térmica, então o tapete é comigo. Recibo, por favor. # speaker:faye_nettle # mood:neutral
+O recibo dela e a cópia amarela ficam lado a lado no balcão. # speaker:narrador # mood:neutral
+A campainha toca quando ela sai, mas no vídeo não sai som nenhum. # speaker:narrador # mood:neutral
 -> END

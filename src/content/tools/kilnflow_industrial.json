@@ -5,7 +5,7 @@
   "family": "pressao",
   "level": 3,
   "price": 1900,
-  "description": "Reserve a tomada do fundo. Controle de temperatura no painel.",
-  "effect": "Pressão mais forte e temperatura variável no jogo.",
-  "risk": "O modo quente pode fixar sangue no simulador."
+  "description": "KILNFLOW INDUSTRIAL. Jato forte com controle de temperatura no painel. Reserve a tomada do fundo!",
+  "effect": "Pressão mais forte e água quente ou fria, à sua escolha.",
+  "risk": "No modo quente, o sangue pode se fixar no tapete."
 }

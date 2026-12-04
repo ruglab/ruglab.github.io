@@ -2,7 +2,7 @@
   "collection": "messages",
   "id": "porta_rec_liberou_irma_celeste",
   "from": "Secretaria da paróquia",
-  "text": "A passadeira voltou pro armário. A secretaria continua dizendo que Amos viajou.",
+  "text": "Paz e bem, secretaria da paróquia. A passadeira voltou limpinha pro armário da sacristia, obrigada. Pra quem pergunta, a secretaria continua dizendo que o Amos viajou. Se perguntarem ao senhor, diga o mesmo. Fique com Deus.",
   "tone": "estranho",
   "trigger": {
     "flag": "liberou_irma_celeste"

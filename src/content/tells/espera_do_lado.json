@@ -2,8 +2,8 @@
   "id": "espera_do_lado",
   "collection": "tells",
   "category": "behavior",
-  "inspect": "Ele confere o vidro toda vez que o telefone toca.",
-  "innocentExplanation": "Espera a chamada da firma. O bipe mostra o ramal de retorno da recepção.",
-  "spriteHint": "Cabeça dá um passo curto para a borda.",
+  "inspect": "Toda vez que o telefone toca, ele olha para o vidro, como se esperasse alguém lá fora.",
+  "innocentExplanation": "Ele espera uma ligação do trabalho. O bipe mostra o número da recepção para ele retornar.",
+  "spriteHint": "Cabeça virada para a borda do vidro.",
   "minLab": 0
 }

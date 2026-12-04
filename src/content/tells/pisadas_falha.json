@@ -2,8 +2,8 @@
   "id": "pisadas_falha",
   "collection": "tells",
   "category": "rug",
-  "inspect": "As pisadas repetem uma falha triangular no mesmo calcanhar.",
-  "innocentExplanation": "A sola lascada repetiu o desenho num acidente de trabalho. A bota ainda está disponível para comparar.",
-  "spriteHint": "Três pegadas com canto ausente.",
+  "inspect": "Todas as pegadas têm o mesmo pedaço faltando no calcanhar, em forma de triângulo.",
+  "innocentExplanation": "A bota lascou num acidente de trabalho e deixa esse desenho. Dá para comparar com a própria bota.",
+  "spriteHint": "Três pegadas com um triângulo faltando no calcanhar.",
   "minLab": 1
 }

@@ -3,8 +3,8 @@
   "id": "recorte_baixa",
   "date": "09/04/1997",
   "paper": "Northbank Ledger",
-  "headline": "Malote devolvido contém via quitada",
-  "body": "A ficha da oficina voltou ao balcão com uma baixa manuscrita. A data é posterior à do sepultamento do antigo proprietário. O portador da ficha preferiu aguardar a outra via.",
+  "headline": "Recibo da oficina de tapetes aparece pago com data posterior ao enterro do dono",
+  "body": "Um malote de documentos devolvido trouxe um recibo da oficina de tapetes da avenida, com uma parcela marcada à mão como paga. A anotação tem data de depois do enterro do antigo dono, morto em fevereiro. Quem trouxe o papel não quis deixá-lo e disse que vai esperar pela outra cópia.",
   "trigger": {
     "after": "slate_escritorio"
   }

@@ -3,7 +3,7 @@
   "id": "rec_glass_carbono",
   "from": "Edith Glass",
   "tone": "normal",
-  "text": "Retificação. O recibo saiu com meu endereço duas vezes. Corta o segundo. Fim da retificação, ponto.",
+  "text": "Alô. Edith Glass falando, vírgula, datilógrafa. O recibo que o senhor me deu saiu com o meu endereço duas vezes, ponto. Risque o segundo, ponto. Não o primeiro: o segundo, ponto final. Obrigada.",
   "trigger": {
     "after": "glass_carbono"
   }

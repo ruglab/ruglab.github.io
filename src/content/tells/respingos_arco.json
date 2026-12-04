@@ -2,8 +2,8 @@
   "id": "respingos_arco",
   "collection": "tells",
   "category": "rug",
-  "inspect": "Os pingos formam um arco acima da linha mais escura.",
-  "innocentExplanation": "Uma quebra de vidro feriu a pessoa que estava ao lado. A ficha de plantão registra o horário.",
-  "spriteHint": "Pontos em arco, com tamanhos diferentes.",
+  "inspect": "Os pingos formam um arco em cima da mancha mais escura, como se alguma coisa tivesse estourado.",
+  "innocentExplanation": "Uma tela de vidro estourou e feriu quem estava do lado. A ficha da clínica registra o horário.",
+  "spriteHint": "Pingos em arco, de tamanhos diferentes.",
   "minLab": 1
 }

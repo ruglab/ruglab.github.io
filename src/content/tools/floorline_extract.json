@@ -5,7 +5,7 @@
   "family": "rodo",
   "level": 3,
   "price": 1210,
-  "description": "Rodo com extração de apoio. Sai com guia de borracha dupla.",
-  "effect": "Reduz água livre que volta para a peça.",
-  "risk": "Diminui a velocidade de manobra."
+  "description": "FLOORLINE EXTRACT. Rodo com sucção embutida e borracha dupla.",
+  "effect": "Recolhe a água solta antes que ela volte para o tapete.",
+  "risk": "É mais pesado: você manobra mais devagar."
 }

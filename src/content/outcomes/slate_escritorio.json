@@ -3,10 +3,10 @@
   "collection": "outcomes",
   "case": "slate_escritorio",
   "client": "benny_slate",
-  "shot_guilty": "A imagem para antes do som. Na manhã seguinte, a via amarela aparece na CAM 04. O cobrador do outro bairro devolve os carnês. Gordon Nash era o último nome riscado no maço.",
-  "shot_innocent": "A fita perde um quadro. A via amarela fica na soleira. A polícia fecha a oficina para preservar a gravação.",
-  "refused": "Você cancela a ordem. Pela câmera, a pessoa espera o portão fechar e sai levando a via amarela.",
-  "police": "O agente anota a gaveta de metal e recolhe a via amarela. A segunda viatura passa sem parar.",
-  "released": "Gordon já sumiu. Agora o porteiro que carimbava suas vias deixa de aparecer no primeiro turno.",
-  "accomplice": "O dinheiro vem inteiro e em dinheiro vivo. A próxima ficha chega de caixa de cobrança já com o nome da oficina."
+  "shot_guilty": "A imagem congela antes do som. De manhã, a cópia amarela do recibo aparece na CAM 04. O cobrador do outro bairro devolve os carnês. Gordon Nash era o último nome riscado no maço.",
+  "shot_innocent": "A fita pula um quadro. A cópia amarela do recibo fica caído na soleira. A polícia fecha a oficina para guardar a gravação.",
+  "refused": "Você cancela o serviço. Pela câmera, ele espera o portão fechar e vai embora com a cópia amarela. Sexta ele volta para cobrar.",
+  "police": "O policial anota a gaveta de metal e leva a cópia amarela do recibo. Uma segunda viatura passa devagar e não para.",
+  "released": "Gordon já tinha sumido. Agora o porteiro que carimbava os recibos dele também para de aparecer no primeiro turno.",
+  "accomplice": "Benny paga tudo, em dinheiro vivo. A próxima ficha da cobrança já chega com o nome da oficina datilografado."
 }

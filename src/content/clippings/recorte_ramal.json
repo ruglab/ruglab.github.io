@@ -3,8 +3,8 @@
   "id": "recorte_ramal",
   "date": "18/04/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Técnico encontra ramal desligado na March Court",
-  "body": "A placa do elevador aponta o número que chamou a portaria. O instalador diz que aquele ramal serviu ao apartamento de fundos até a retirada do interfone.",
+  "headline": "Técnico diz que o interfone que chamou a portaria está desligado",
+  "body": "O número que chamou a portaria da March Court aparece na placa do elevador. Segundo o técnico, esse interfone era do apartamento de fundos e foi arrancado da parede quando a unidade ficou vazia. Desde então, não há fio ligado a ele.",
   "trigger": {
     "after": "march_elevador"
   }

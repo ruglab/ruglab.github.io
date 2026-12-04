@@ -3,8 +3,8 @@
   "id": "porta_liberou_silas_bell",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Cartaz pede notícias de voluntário adulto",
-  "body": "O responsável pela segunda leitura não assinou a saída. O relógio de ponto marca a entrada no patamar.",
+  "headline": "Paróquia procura voluntário que subiu à torre e não desceu",
+  "body": "Um cartaz na porta da Paróquia São Judas pede notícias do voluntário que fazia a segunda leitura da missa. O relógio de ponto registra que ele entrou no patamar da torre. Não há registro de saída.",
   "trigger": {
     "flag": "liberou_silas_bell"
   }

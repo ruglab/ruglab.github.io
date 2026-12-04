@@ -3,7 +3,7 @@
   "id": "rec_engano_21",
   "from": "Linha sem identificação",
   "tone": "estranho",
-  "text": "Perdeu-se uma gata rajada. Desculpa. Toda vez que eu leio esse anúncio em voz alta alguém gira a chave aqui dentro.",
+  "text": "Alô, é do jornal? Quero pôr um anúncio: perdeu-se uma gata rajada. ...Desculpa. É que toda vez que eu leio esse anúncio em voz alta, alguém gira a chave aqui dentro de casa. E eu moro sozinha.",
   "trigger": {
     "day": 21
   }

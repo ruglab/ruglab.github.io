@@ -3,6 +3,6 @@
   "id": "nora_pike",
   "name": "Nora Pike",
   "kind": "night",
-  "bio": "Faz o plantão da Pike Funeral Home. Desconta do próprio salário as flores que ninguém vem buscar. Tem dois carimbos de entrada para um balcão só.",
-  "voice": "Fala baixo e usa nomes de objetos onde esperam nomes de gente."
+  "bio": "Faz o plantão noturno da Pike Funeral Home. Paga do próprio salário as flores que ninguém vem buscar. No balcão dela há dois carimbos de entrada, quando deveria haver um só.",
+  "voice": "Fala baixo, com cortesia de velório. Chama as pessoas pelo objeto: \"o da maca três\", \"a senhora do veludo\"."
 }

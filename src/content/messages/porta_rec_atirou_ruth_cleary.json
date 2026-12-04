@@ -2,7 +2,7 @@
   "collection": "messages",
   "id": "porta_rec_atirou_ruth_cleary",
   "from": "Starlight Motel",
-  "text": "Ninguém assinou pela Ruth no próximo turno. Lacraram as duas pastas e deixaram a luz acesa.",
+  "text": "Aqui é do caixa do Starlight. No turno seguinte, ninguém assinou no lugar da Ruth. Lacraram as duas pastas da contabilidade dela e deixaram a luz do escritório acesa. A gente não sabe se pode apagar.",
   "tone": "estranho",
   "trigger": {
     "flag": "atirou_ruth_cleary"

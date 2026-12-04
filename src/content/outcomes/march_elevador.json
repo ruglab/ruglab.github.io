@@ -3,10 +3,10 @@
   "collection": "outcomes",
   "case": "march_elevador",
   "client": "ivy_march",
-  "shot_guilty": "A fita corta no estampido. Fica a segunda ficha do chamado no balcão. O livro seria enviado à perícia. A ficha ainda indica um apartamento sem linha ativa.",
-  "shot_innocent": "A fita perde um quadro. A segunda ficha do chamado fica na soleira. A polícia fecha a oficina para preservar a gravação.",
-  "refused": "Você cancela a ordem. Pela câmera, a pessoa espera o portão fechar e sai levando a segunda ficha do chamado.",
-  "police": "O agente anota a porta da cabine e recolhe a segunda ficha do chamado. A segunda viatura passa sem parar.",
-  "released": "Ivy entrega a via ao conselho do prédio. A resposta vem rubricada no dia anterior ao chamado.",
-  "accomplice": "A entrega é paga. A segunda ficha do chamado fica com o cliente. No livro da oficina consta uma encomenda concluída."
+  "shot_guilty": "O tiro corta a fita. A segunda ficha do chamado fica no balcão. O livro do prédio ia para a perícia. A ficha ainda aponta um apartamento sem telefone ligado.",
+  "shot_innocent": "A fita pula um quadro. A segunda ficha do chamado fica caído na soleira. A polícia fecha a oficina para guardar a gravação. Elaine continua sumida.",
+  "refused": "Você cancela o serviço. Pela câmera, Ivy espera o portão fechar e vai embora com a segunda ficha do chamado. Ela vai procurar a irmã sozinha.",
+  "police": "O policial anota a porta do elevador e leva a segunda ficha do chamado. Uma segunda viatura passa devagar e não para.",
+  "released": "Ivy leva a ficha ao conselho do prédio. A resposta chega assinada com a data do dia anterior ao chamado.",
+  "accomplice": "Ivy paga e leva a peça limpa, com a segunda ficha do chamado. No livro da oficina, fica só mais um serviço concluído."
 }

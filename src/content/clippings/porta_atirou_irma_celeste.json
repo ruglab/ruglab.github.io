@@ -3,8 +3,8 @@
   "id": "porta_atirou_irma_celeste",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Paróquia suspende a primeira missa",
-  "body": "Celeste Moore morreu. A secretaria recolheu os avisos já afixados. A ocorrência da oficina ficou a cargo do plantão.",
+  "headline": "Morre Celeste Moore, e a paróquia suspende a missa das seis",
+  "body": "Celeste Moore, que segurava a rotina da paróquia desde que o sacristão Amos viajou, morreu na madrugada. A secretaria tirou da porta da igreja os avisos que ela tinha pregado. A polícia registrou o caso como uma ocorrência na oficina de tapetes da avenida.",
   "trigger": {
     "flag": "atirou_irma_celeste"
   }

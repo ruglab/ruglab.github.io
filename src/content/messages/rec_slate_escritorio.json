@@ -3,7 +3,7 @@
   "id": "rec_slate_escritorio",
   "from": "Benny Slate",
   "tone": "ameaça",
-  "text": "Fecha a conta do teu lado. No carbono, olha só a data. A assinatura a gente discute com o livro aberto.",
+  "text": "Benny. Fecha a conta do teu lado, sobrinho. Na cópia amarela, olha só a data, mais nada. A assinatura a gente discute pessoalmente, com o livro aberto em cima da mesa. Até lá, bico calado.",
   "trigger": {
     "after": "slate_escritorio"
   }

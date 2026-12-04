@@ -7,19 +7,19 @@
   "lines": [
     {
       "t": "00:08",
-      "text": "(A câmera enquadra uma bancada com um círculo claro na poeira.)"
+      "text": "(A imagem mostra uma bancada do porão. Na poeira, um círculo limpo marca onde ficava uma câmera.)"
     },
     {
       "t": "00:26",
-      "text": "TIO: O Ellis vendeu o monitor. A etiqueta da câmera veio junto por engano."
+      "text": "TIO: O Ellis vendeu o monitor. A etiqueta desta câmera foi junto no lote, por engano."
     },
     {
       "t": "00:52",
-      "text": "(A imagem corta para a balança da sucata. O som da lâmpada continua.)"
+      "text": "(A imagem pula para a balança da sucata, do outro lado do bairro. O zumbido da lâmpada do porão continua.)"
     },
     {
       "t": "01:21",
-      "text": "TIO: A ficha diz que tiraram o cabo. O cabo tá no meu bolso desde terça."
+      "text": "TIO: A lista de patrimônio diz que tiraram o cabo. O cabo tá no meu bolso desde terça. Então quem tá gravando isto?"
     }
   ],
   "trigger": {

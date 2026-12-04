@@ -3,7 +3,7 @@
   "id": "rec_rook_portao",
   "from": "Ellis Rook",
   "tone": "estranho",
-  "text": "Na aula do estojo falaram pra ficar atrás da faixa amarela. No vídeo da cabine, a faixa atravessa o portão pelo lado de fora.",
+  "text": "Ellis de novo. No curso de segurança mandaram a gente ficar atrás da faixa amarela. Pois no vídeo da cabine a faixa continua depois do portão, do lado de fora, onde nunca teve tinta. Fui lá olhar. Não tem.",
   "trigger": {
     "after": "rook_portao"
   }

@@ -3,10 +3,10 @@
   "collection": "outcomes",
   "case": "celeste_passadeira",
   "client": "irma_celeste",
-  "shot_guilty": "A fita corta no estampido. Fica o santinho preso à via no balcão. A fita da torre seria recolhida. O livro de missa fica sobre o banco vazio.",
-  "shot_innocent": "A fita perde um quadro. O santinho preso à via fica na soleira. A polícia fecha a oficina para preservar a gravação.",
-  "refused": "Você cancela a ordem. Pela câmera, a pessoa espera o portão fechar e sai levando o santinho preso à via.",
-  "police": "O agente anota o acesso à torre e recolhe o santinho preso à via. A segunda viatura passa sem parar.",
-  "released": "Celeste leva a passadeira. Na missa seguinte, pede notícia de Amos como se ainda esperasse a volta.",
-  "accomplice": "A entrega é paga. O santinho preso à via fica com o cliente. No livro da oficina consta uma encomenda concluída."
+  "shot_guilty": "O tiro corta a fita. Sobra no balcão o santinho grampeado no recibo. Na igreja, o livro de missa fica aberto sobre um banco vazio.",
+  "shot_innocent": "A fita pula um quadro. O santinho grampeado no recibo fica caído na soleira. A polícia fecha a oficina para guardar a gravação.",
+  "refused": "Você cancela o serviço. Pela câmera, Celeste espera o portão fechar e vai embora com o santinho na mão. A passadeira manchada volta para o altar.",
+  "police": "O policial anota o acesso à torre do sino e leva o santinho. Uma segunda viatura passa devagar e não para. Ninguém pergunta por Amos.",
+  "released": "Celeste leva a passadeira. Na missa seguinte, pergunta por Amos em voz alta, como quem ainda espera ele voltar de viagem.",
+  "accomplice": "Celeste paga e leva a passadeira limpa, com o santinho. No livro da oficina, fica só mais um serviço concluído. Amos continua viajando."
 }

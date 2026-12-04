@@ -2,8 +2,8 @@
   "id": "via_checkout",
   "collection": "tells",
   "category": "document",
-  "inspect": "A coluna da baixa está vazia. A etiqueta da mala continua grampeada na entrada.",
-  "innocentExplanation": "A caixa fechou antes da retirada. O turno seguinte pode apresentar a autorização.",
-  "spriteHint": "Grampo cinza sobre margem vazia.",
+  "inspect": "No livro do motel, a saída do hóspede do sete está em branco. A etiqueta da mala continua grampeada na entrada.",
+  "innocentExplanation": "O caixa fechou antes de o hóspede sair. O turno seguinte pode ter a autorização de saída.",
+  "spriteHint": "Grampo cinza sobre uma coluna vazia.",
   "minLab": 0
 }

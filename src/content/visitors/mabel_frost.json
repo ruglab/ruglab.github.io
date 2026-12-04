@@ -16,14 +16,14 @@
   "tells": [
     "giz_orelha"
   ],
-  "alibi": "O estojo e a bancada da vitrine têm o mesmo giz de montagem.",
+  "alibi": "O giz é de montar vitrine. O estojo dela e a bancada da vitrine têm o mesmo pó de giz.",
   "case": "frost_demonstracao",
   "returns": [],
   "evidence": [
     {
       "tell": "giz_orelha",
       "source": "frost_demonstracao",
-      "observe": "O narrador compara o giz da haste com o pó acumulado no estojo e no filtro desmontado."
+      "observe": "O giz na haste é o mesmo pó que enche o estojo dela e o filtro desmontado da vitrine."
     }
   ]
 }

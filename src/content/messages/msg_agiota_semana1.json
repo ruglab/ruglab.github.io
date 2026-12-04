@@ -3,7 +3,7 @@
   "id": "msg_agiota_semana1",
   "from": "Benny (agiota)",
   "tone": "ameaça",
-  "text": "Fala, sobrinho. Primeira parcela vence sexta. Seu tio sempre pagou em dia. Sempre. Não me faz ir aí.",
+  "text": "Alô, sobrinho? Aqui é o Benny, amigo do seu tio. Meus pêsames. Só pra lembrar: a primeira parcela, seiscentos, vence dia três. Seu tio pagou em dia por seis anos e nunca me fez subir essa escada. Não vai ser você que vai fazer, né? Um abraço.",
   "trigger": {
     "day": 1
   }

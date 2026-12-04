@@ -4,8 +4,8 @@
   "level": 0,
   "name": "Garagem do porão",
   "price": 0,
-  "description": "Piso bruto, lâmpada nua e um balde. Para pegar o primeiro serviço, assine a via do balcão.",
-  "effect": "Concreto; 1 bancada; ralo irregular; lâmpada nua.",
-  "camera": "Contorno do rosto, mãos e manchas grandes. Ficha e hora continuam legíveis.",
-  "risk": "Goteira e falhas na imagem dificultam pistas de cor."
+  "description": "O porão do tio: chão de concreto, lâmpada pendurada e um balde. É de graça e é o que tem. Assine o recibo do balcão e pegue o primeiro serviço.",
+  "effect": "Chão de concreto, 1 bancada, ralo que entope e lâmpada sem cúpula.",
+  "camera": "Mostra o contorno do rosto, as mãos e as manchas grandes. Papel e relógio ainda dá pra ler.",
+  "risk": "Goteira e chuvisco na imagem escondem as pistas de cor."
 }

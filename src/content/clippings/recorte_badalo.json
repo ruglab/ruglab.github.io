@@ -3,8 +3,8 @@
   "id": "recorte_badalo",
   "date": "05/04/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Paróquia suspende ensaio do sino",
-  "body": "A equipe dispensou o ensaio após a retirada de uma peça do badalo. Silas Bell assinou a ordem de manutenção. A secretaria deixou em branco a linha sobre atendimento médico.",
+  "headline": "Paróquia cancela ensaio do sino depois de conserto no badalo",
+  "body": "O ensaio do sino foi cancelado depois que uma peça do badalo foi retirada para conserto. Quem assinou o pedido de manutenção foi Silas Bell, que cuida da torre. No formulário, a secretaria deixou em branco a linha que pergunta se alguém se machucou.",
   "trigger": {
     "after": "bell_coro"
   }

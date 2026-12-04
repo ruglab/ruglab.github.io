@@ -3,7 +3,7 @@
   "id": "rec_march_fundos",
   "from": "Ivy March",
   "tone": "súplica",
-  "text": "No livro tá o número do meu sapato. Hoje, no mesmo espaço, apareceu o teu número de telefone. Eu tapei a folha com a circular do gás.",
+  "text": "É a Ivy, da March Court. No livro de ocorrências, na linha do apartamento de fundos, sempre esteve anotado o número do sapato da minha irmã. Hoje, no mesmo espaço, apareceu o seu telefone. Eu cobri a folha com o aviso do gás. Me liga, por favor.",
   "trigger": {
     "after": "march_fundos"
   }

@@ -5,7 +5,7 @@
   "family": "aspirador",
   "level": 1,
   "price": 680,
-  "description": "Extratora com visor no reservatório.",
-  "effect": "Aumenta a extração no sentido da fibra.",
-  "risk": "O bocal é mais estreito."
+  "description": "DRAWLINE. Extratora com visor no tanque: você vê a água suja saindo!",
+  "effect": "Suga mais água quando você passa no sentido da fibra.",
+  "risk": "O bocal é mais estreito, então cada passada pega menos área."
 }

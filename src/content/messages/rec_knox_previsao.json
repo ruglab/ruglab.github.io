@@ -3,7 +3,7 @@
   "id": "rec_knox_previsao",
   "from": "Lester Knox",
   "tone": "normal",
-  "text": "A previsão saiu atrasada. Hoje anunciaram a chuva de ontem. Vendeu tudo. Amanhã eu peço o dobro.",
+  "text": "Lester da banca, notícia quente! Previsão do tempo sai atrasada: o jornal de hoje anuncia a chuva de ontem. Resultado: vendeu tudo, até o encalhe. Amanhã eu cobro o dobro. Passa pra pegar o teu antes que acabe.",
   "trigger": {
     "after": "knox_previsao"
   }

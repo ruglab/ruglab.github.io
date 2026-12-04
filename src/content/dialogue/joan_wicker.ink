@@ -1,29 +1,29 @@
 -> recepcao
 
 === recepcao ===
-A cadeira da ponta ficou posta. # speaker:joan_wicker # mood:neutral
-O bule abriu uma trinca na sala de visitas. # speaker:joan_wicker # mood:neutral
-A ficha cabe no vão do balcão. # speaker:narrador # mood:neutral
-* [Perguntar sobre a mancha]
-    O café caiu por baixo da beirada, onde o pano tava dobrado. # speaker:joan_wicker # mood:neutral
+Fizemos café pra seis e vieram cinco. Mesmo assim, alguém serviu a cadeira vazia da ponta. # speaker:joan_wicker # mood:neutral
+O bule trincou e pingou no tapete da sala de visitas. Coitado, ele é mais velho que meus sobrinhos. # speaker:joan_wicker # mood:neutral
+Joan empurra a ficha pela fresta, com uma amostra de tecido costurada no canto. # speaker:narrador # mood:neutral
+* [Perguntar da mancha]
+    O café escorreu por baixo da beirada, onde o tapete ficava dobrado. Trata a franja com carinho. # speaker:joan_wicker # mood:neutral
     -> bancada
-* [Pedir documento]
-    A amostra tá costurada. A etiqueta da visita fica do lado. # speaker:joan_wicker # mood:neutral
+* [Pedir comprovante]
+    A amostra do tapete tá costurada no meu caderno. Do lado, a etiqueta da visita, com data e tudo. # speaker:joan_wicker # mood:neutral
     -> bancada
-* [Comentar o recorte]
-    Essa foto é da sala de baixo. Repara no tamanho da janela. # speaker:joan_wicker # mood:neutral
+* [Falar do jornal]
+    Essa foto é da sala de baixo, não da de visitas. Repara no tamanho da janela. # speaker:joan_wicker # mood:neutral
     -> bancada
-* [Ficar em silêncio]
-    Joan conta as cadeiras pelo caderno, com o indicador. # speaker:narrador # mood:neutral
+* [Ficar calado]
+    Joan conta as cadeiras no caderno, uma por uma, com o indicador. Dá seis. # speaker:narrador # mood:neutral
     -> bancada
 
 === bancada ===
-A ordem segue aberta para a bancada. # speaker:narrador # mood:neutral
+O tapete vai pra bancada. Tem cheiro de café velho e de armário fechado. # speaker:narrador # mood:neutral
 -> END
 
 === entrega ===
-A porta volta ao quadro no horário da entrega. # speaker:narrador # mood:neutral
-Na sala de cima a borda fica paralela à janela. Eu risquei como pôr. # speaker:joan_wicker # mood:neutral
-As duas vias ficam lado a lado no balcão. # speaker:narrador # mood:neutral
-O som da campainha some do áudio. # speaker:narrador # mood:neutral
+Na hora marcada, Joan aparece no vidro com o caderno de tecido debaixo do braço. # speaker:narrador # mood:neutral
+Na sala de cima, a borda fica paralela à janela. Deixei desenhado como pôr, pra ninguém errar. # speaker:joan_wicker # mood:neutral
+Ela abre o caderno no balcão. O nome do seu tio aparece em duas páginas, com datas diferentes. # speaker:narrador # mood:neutral
+A campainha toca de novo. Na fita, o som não sai. # speaker:narrador # mood:neutral
 -> END

@@ -3,7 +3,7 @@
   "id": "rec_engano_8",
   "from": "Linha sem identificação",
   "tone": "estranho",
-  "text": "Queria cancelar um despertador pro sete. O aparelho tocou aqui no corredor. Devolve a ficha pro balcão, por favor.",
+  "text": "Bom dia, é da recepção? Eu queria cancelar o despertador do quarto sete. Não, eu não tô hospedado aí. É que o aparelho tocou aqui no meu corredor. Por favor, devolve a chave do sete pro balcão.",
   "trigger": {
     "day": 8
   }

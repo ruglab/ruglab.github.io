@@ -2,8 +2,8 @@
   "id": "guia_sem_destino",
   "collection": "tells",
   "category": "document",
-  "inspect": "A via da maca traz um horário de saída. O campo de destino continua vazio.",
-  "innocentExplanation": "O destino foi acrescentado no canhoto da garagem. A transportadora guarda a via rubricada.",
-  "spriteHint": "Linha vazia entre duas rubricas pretas.",
+  "inspect": "O papel da maca tem hora de saída, mas o espaço do destino está vazio. Para onde levaram a pessoa?",
+  "innocentExplanation": "O destino pode ter sido anotado no canhoto da garagem. A transportadora guarda essa cópia assinada.",
+  "spriteHint": "Papel com uma linha vazia entre duas assinaturas pretas.",
   "minLab": 0
 }

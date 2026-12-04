@@ -3,8 +3,8 @@
   "id": "porta_denunciou_ventura",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Ligação sobre o livro da sobreloja",
-  "body": "O porteiro registrou a entrega de uma via e entregou o livro ao plantão. A coluna das visitas permanece aberta.",
+  "headline": "Porteiro entrega à polícia o livro de visitas do escritório de Vance",
+  "body": "Depois de um telefonema anônimo, o porteiro do prédio da sobreloja entregou à polícia o livro de visitas do escritório de Victor Vance. Antes, anotou que tinha recebido a cópia de um documento. A última visita a Vance ainda não tem horário de saída.",
   "trigger": {
     "flag": "denunciou_ventura"
   }

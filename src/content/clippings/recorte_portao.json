@@ -3,8 +3,8 @@
   "id": "recorte_portao",
   "date": "27/08/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Cabine da balança guarda imagens de outro piso",
-  "body": "A Rook Salvage informou que uma gravação do portão mostra ladrilho em área de concreto. A empresa cancelou a venda do aparelho até localizar o manual.",
+  "headline": "Gravação da Rook Salvage mostra chão de ladrilho onde só há concreto",
+  "body": "A Rook Salvage diz que uma gravação do portão, feita pelo aparelho da cabine da balança, mostra um chão de ladrilho. O pátio é todo de concreto. A empresa suspendeu a venda do aparelho até achar o manual.",
   "trigger": {
     "after": "rook_portao"
   }

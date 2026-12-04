@@ -3,8 +3,8 @@
   "id": "quill_galao",
   "client": "otto_quill",
   "title": "O letreiro da garagem",
-  "claim": "Apoiei a placa no tapete e medi duas vezes. Na terceira tinha barro embaixo de cada pé. Ô serviço bem medido.",
-  "truth": "Otto montou a placa depois que as caixas de letras chegaram molhadas de argila. A montagem prensou o barro na trama.",
+  "claim": "Apoiei a placa no tapete e medi duas vezes. Na terceira, tinha barro embaixo de cada pé do cavalete. Serviço bem medido, viu? Só esqueci de medir o barro.",
+  "truth": "As caixas de letras chegaram molhadas de argila. Otto montou a placa por cima do tapete mesmo, e o peso prensou o barro na trama.",
   "night": false,
   "minLevel": 6,
   "weight": 0.7,
@@ -21,8 +21,8 @@
     "stainSize": 1.43
   },
   "verdicts": {
-    "clean": "Otto dobra o recibo em quatro e recoloca a passadeira sob a placa nova.",
-    "traces": "Ele carimba a ficha com RETOQUE e vira o lado marcado para o fundo.",
-    "visible": "Otto pede o carrinho de chapa e carrega a peça de volta sem estender."
+    "clean": "Otto dobra o recibo em quatro e põe a passadeira de volta sob a placa nova.",
+    "traces": "Otto carimba RETOQUE no recibo e vira o lado manchado pra parede.",
+    "visible": "Otto pede o carrinho de chapa e leva o tapete enrolado, sem nem abrir."
   }
 }

@@ -3,8 +3,8 @@
   "id": "porta_denunciou_ruth_cleary",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Polícia recebe duas fichas do quarto sete",
-  "body": "As fichas foram copiadas no balcão. O plantão pediu que o quadro de chaves ficasse onde estava.",
+  "headline": "Polícia recebe dois registros diferentes do quarto 7 do Starlight",
+  "body": "Ruth Cleary, caixa do motel, entregou à polícia dois registros de hóspede para o mesmo quarto 7. Os papéis foram copiados ali mesmo, na recepção. Os agentes pediram que ninguém mexesse no quadro de chaves.",
   "trigger": {
     "flag": "denunciou_ruth_cleary"
   }

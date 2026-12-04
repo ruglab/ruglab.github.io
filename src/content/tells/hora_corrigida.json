@@ -2,8 +2,8 @@
   "id": "hora_corrigida",
   "collection": "tells",
   "category": "behavior",
-  "inspect": "Ele corrige a hora que eu falei antes de olhar o relógio.",
-  "innocentExplanation": "Tinha acabado de bater o cartão. A via de ponto mostra a hora.",
-  "spriteHint": "Rosto vira um pixel na direção do relógio.",
+  "inspect": "Eu digo que horas são e ele me corrige sem olhar o relógio. Por que ele sabe tão bem?",
+  "innocentExplanation": "Ele acabou de bater o ponto. O cartão marca a hora exata.",
+  "spriteHint": "Rosto virando de leve na direção do relógio.",
   "minLab": 0
 }

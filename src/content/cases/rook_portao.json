@@ -3,8 +3,8 @@
   "id": "rook_portao",
   "client": "ellis_rook",
   "title": "Passo de óleo no portão",
-  "claim": "O óleo do portão escorreu na hora de tirar o tapete. Quem varreu já tinha fechado a caixa das ferramentas. É o que sobrou.",
-  "truth": "Ellis feriu o calcanhar na grade da prensa. A imagem do monitor registrava pegadas iguais minutos antes, em outro piso. Ele tentou enxugar a marca visível e chamou a oficina.",
+  "claim": "O óleo do portão escorreu na hora de tirar o tapete. Quem varreu já tinha guardado a caixa de ferramenta. Isso aí é o que sobrou, juro.",
+  "truth": "Ellis cortou o calcanhar na grade da prensa. Minutos antes, o monitor já mostrava pegadas iguais, em outro piso. Ele tentou enxugar a marca que dava pra ver e chamou a oficina.",
   "night": true,
   "minLevel": 6,
   "weight": 0.7,
@@ -28,9 +28,9 @@
     "vhs_portao"
   ],
   "verdicts": {
-    "clean": "Ellis paga e deixa a fita da cabine no estojo de uma aula gravada.",
-    "traces": "Ele dá meia quantia, ejeta a fita e leva o carretel dentro do casaco.",
-    "visible": "Ellis recolhe a peça, fecha as duas folhas do portão e cancela a venda do monitor."
+    "clean": "Ellis paga e deixa a fita da cabine dentro do estojo de uma fita de aula.",
+    "traces": "Ellis paga metade, tira a fita do gravador e sai com o carretel dentro do casaco.",
+    "visible": "Ellis leva a peça, fecha as duas folhas do portão e desiste de vender o monitor."
   },
   "deadline": 330,
   "blood": {

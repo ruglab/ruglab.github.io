@@ -5,7 +5,7 @@
   "family": "rotativa",
   "level": 1,
   "price": 560,
-  "description": "O disco de oficina. O ruído cabe atrás da porta.",
-  "effect": "Produz espuma mais uniforme em área maior.",
-  "risk": "A operação demora a mudar de direção."
+  "description": "LOWSPIN 175. A enceradeira de oficina. Faz tão pouco barulho que nem passa da porta.",
+  "effect": "Faz espuma por igual numa área maior.",
+  "risk": "Demora para mudar de direção."
 }

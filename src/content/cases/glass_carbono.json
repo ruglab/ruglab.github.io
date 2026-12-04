@@ -3,8 +3,8 @@
   "id": "glass_carbono",
   "client": "edith_glass",
   "title": "Segunda via",
-  "claim": "Café com açúcar. A xícara tombou quando a fita da máquina acabou. O relógio de ponto fica em cima desse tapete, não mude a dobra.",
-  "truth": "Edith empilhou os pedidos urgentes sobre o tapete. A xícara caiu em cima de uma folha de papel-carbono.",
+  "claim": "Café com açúcar, vírgula, derramado. A fita da máquina acabou e a xícara tombou. O relógio de ponto fica em cima desse tapete, então não me mude a dobra, ponto final.",
+  "truth": "Edith empilhou os pedidos urgentes sobre o tapete. A xícara caiu em cima de uma folha de papel-carbono, e o café levou a tinta azul pra trama.",
   "night": false,
   "minLevel": 2,
   "weight": 1.2,
@@ -24,8 +24,8 @@
     "rec_glass_carbono"
   ],
   "verdicts": {
-    "clean": "Edith recoloca a etiqueta SEGUNDA VIA e deixa o recibo datilografado.",
-    "traces": "Ela registra a marca remanescente entre parênteses e pede uma cópia do recibo.",
-    "visible": "Edith cancela a retirada com um X de lápis no canhoto."
+    "clean": "Edith cola de novo a etiqueta SEGUNDA VIA no tapete e deixa um recibo datilografado.",
+    "traces": "Edith anota entre parênteses a mancha que sobrou e pede uma cópia do recibo.",
+    "visible": "Edith cancela a retirada com um X a lápis no canhoto."
   }
 }

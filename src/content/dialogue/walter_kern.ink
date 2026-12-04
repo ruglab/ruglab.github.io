@@ -1,32 +1,32 @@
 -> recepcao
 
 === recepcao ===
-Walter Kern. Preciso da ficha no meu nome. # speaker:walter_kern # mood:neutral
-Um barril de mostruário manchou a entrada. # speaker:walter_kern # mood:neutral
-A ficha cabe no vão do balcão. # speaker:narrador # mood:neutral
-* [Perguntar sobre a mancha]
-    A marca é da garrafa da sala de reunião. # speaker:walter_kern # mood:neutral
+Walter Kern. A ficha vai no meu nome. Escreve com calma, por favor. # speaker:walter_kern # mood:neutral
+Um barril do mostruário vazou na entrada e manchou o forro inteiro. # speaker:walter_kern # mood:neutral
+Ele passa a ficha pela fresta. Unhas limpas demais, e uma pasta marrom que você já viu. # speaker:narrador # mood:neutral
+* [Perguntar da mancha]
+    É da garrafa. A da sala de reunião. # speaker:walter_kern # mood:neutral
     -> bancada
-* [Pedir documento]
-    A ficha desse turno vai no nome que eu dei. Pode olhar a via. # speaker:walter_kern # mood:neutral
-    A ficha de Oscar Pratt tem o mesmo número bordado que aparece no avesso. # speaker:narrador # mood:neutral # tell:numero_pratt
+* [Pedir comprovante]
+    A ficha desse turno vai no nome que eu dei. A via tá aí, pode conferir. # speaker:walter_kern # mood:neutral
+    No jornal, a ficha de Oscar Pratt tem o número 41. O mesmo número está bordado no avesso do forro. # speaker:narrador # mood:neutral # tell:numero_pratt
     -> bancada
-* [Comentar o recorte]
-    A foto do Pratt é antiga. # speaker:walter_kern # mood:neutral
+* [Falar do jornal]
+    A foto do Pratt é antiga. Não quer dizer nada. # speaker:walter_kern # mood:neutral
     -> bancada
-* [Ficar em silêncio]
-    No vidro aparece um detalhe diferente: óculos cinza. # speaker:narrador # mood:neutral
+* [Ficar calado]
+    No vidro, um detalhe novo: óculos de armação cinza. O terno e a risca no cabelo são os mesmos. # speaker:narrador # mood:neutral
     -> bancada
 
 === bancada ===
-A ordem segue aberta para a bancada. # speaker:narrador # mood:neutral
+O forro vai pra bancada. Por baixo do barro, tem uma faixa escura que a água não tira. # speaker:narrador # mood:neutral
 -> END
 
 === entrega ===
-A porta volta ao quadro no horário da entrega. # speaker:narrador # mood:neutral
-O barril tava vazio. A peça veio da sala de conferência. # speaker:walter_kern # mood:tense
-A faixa de luminol parte de um volume largo e termina num risco fino. # speaker:narrador # mood:neutral # tell:arraste_peso
-Na ida era vinho. Agora ele descreve uma falha no elevador. # speaker:narrador # mood:neutral # tell:troca_liquido
-As duas vias ficam lado a lado no balcão. # speaker:narrador # mood:neutral
-O som da campainha some do áudio. # speaker:narrador # mood:neutral
+Às seis, Walter está no vidro. Tira os óculos cinza e limpa as lentes devagar. # speaker:narrador # mood:neutral
+O barril tava vazio. O forro veio da sala de conferência, não da entrada. # speaker:walter_kern # mood:tense
+Sob o luminol, a faixa começa larga, como um volume pesado, e afina num risco até a borda. # speaker:narrador # mood:neutral # tell:arraste_peso
+Na chegada, era um barril vazado na entrada. Agora o mesmo forro veio da sala de conferência. # speaker:narrador # mood:neutral # tell:troca_liquido
+Ele paga em dinheiro, nota por nota. O campo do telefone fica em branco de novo. # speaker:narrador # mood:neutral
+A campainha toca outra vez. No vídeo, nenhum som. # speaker:narrador # mood:neutral
 -> END

@@ -3,8 +3,8 @@
   "id": "porta_liberou_benny_slate",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Turno começa com guarita vazia",
-  "body": "O porteiro adulto do prédio não voltou para buscar o paletó. O substituto encontrou uma pasta de cobrança aberta no nome dele.",
+  "headline": "Porteiro some no meio do turno e deixa o paletó na guarita",
+  "body": "O porteiro de um prédio comercial da avenida saiu da guarita na madrugada e não voltou nem para buscar o paletó. O colega que assumiu o turno achou na gaveta uma pasta de cobrança aberta no nome dele. A família diz que ele devia dinheiro a um agiota do bairro.",
   "trigger": {
     "flag": "liberou_benny_slate"
   }

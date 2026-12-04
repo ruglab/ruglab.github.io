@@ -4,7 +4,7 @@
   "name": "Threadrest Enzyme",
   "level": 1,
   "price": 64,
-  "description": "THREADREST. O avesso também tem história. Linha de restauro.",
-  "effect": "Recupera desempenho contra sangue fixado na regra ficcional da oficina.",
-  "risk": "Atua devagar no prazo curto."
+  "description": "THREADREST. Enzima de restauro. O avesso também tem história.",
+  "effect": "Tira o sangue seco e fixado que os outros produtos não soltam.",
+  "risk": "Age devagar. Ruim para prazo curto."
 }

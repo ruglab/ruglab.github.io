@@ -3,7 +3,7 @@
   "id": "rec_rook_balanca",
   "from": "Ellis Rook",
   "tone": "normal",
-  "text": "Aqui é da sucata. Se te oferecerem a peça da ficha, nem pergunta o preço. Anota quem trouxe e em que dia.",
+  "text": "Aqui é o Ellis, da sucata. Se alguém te oferecer a câmera daquela ficha de patrimônio, a lista do equipamento do teu tio, nem pergunta o preço. Anota quem trouxe e em que dia, e me liga. É sério.",
   "trigger": {
     "after": "rook_balanca"
   }

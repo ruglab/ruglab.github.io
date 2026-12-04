@@ -2,7 +2,7 @@
   "collection": "messages",
   "id": "porta_rec_atirou_ivy_march",
   "from": "Portaria da March Court",
-  "text": "Adiaram a vistoria. O síndico guardou a chave da Ivy na gaveta do livro.",
+  "text": "Portaria da March Court. A vistoria do prédio foi adiada. O síndico guardou a chave mestra da Ivy na gaveta, junto com o livro de ocorrências dela, e trancou tudo. Ela procurava a irmã, sabia? A Elaine. Agora não sobrou ninguém pra procurar.",
   "tone": "estranho",
   "trigger": {
     "flag": "atirou_ivy_march"

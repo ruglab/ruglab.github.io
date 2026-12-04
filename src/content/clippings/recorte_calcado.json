@@ -3,8 +3,8 @@
   "id": "recorte_calcado",
   "date": "06/07/1997",
   "paper": "Northbank Ledger",
-  "headline": "Portaria troca formulário após vistoria",
-  "body": "A zeladoria substituiu a ficha de inspeção por uma via sem campo de calçado. O livro antigo foi devolvido sem uma folha, mas com a numeração das páginas intacta.",
+  "headline": "March Court tira a linha do calçado do formulário de vistoria",
+  "body": "Depois da última vistoria, a zeladoria da March Court trocou o formulário de inspeção por um novo, sem a linha onde se anotava o calçado de quem entrava. O livro antigo da portaria voltou com uma folha a menos. Mesmo assim, a numeração das páginas continua completa.",
   "trigger": {
     "after": "march_fundos"
   }

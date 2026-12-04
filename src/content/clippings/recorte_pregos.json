@@ -3,8 +3,8 @@
   "id": "recorte_pregos",
   "date": "19/06/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Coluna de balcão registra prego sem chave",
-  "body": "Funcionários do turno da manhã receberam as chaves em bandeja. No local do quadro retirado ficaram quatro furos na parede e uma etiqueta virada de costas.",
+  "headline": "Sem quadro de chaves, Starlight entrega as chaves numa bandeja",
+  "body": "Os funcionários da manhã do Starlight Motel agora recebem as chaves numa bandeja. Onde ficava o quadro, sobraram quatro furos na parede e uma etiqueta virada de costas. Ninguém quis desvirá-la para ler o número.",
   "trigger": {
     "after": "cleary_recepcao"
   }

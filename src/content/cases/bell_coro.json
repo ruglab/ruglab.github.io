@@ -3,8 +3,8 @@
   "id": "bell_coro",
   "client": "silas_bell",
   "title": "A esteira do coro",
-  "claim": "O verniz do banco desceu em pingo. O pessoal vai ensaiar cedo, com o banco coberto. A esteira precisa estar no lugar.",
-  "truth": "No ensaio do sino, um badalo solto feriu Silas no ombro. Ele recolheu a esteira do mesmo vão em que o sacristão havia caído.",
+  "claim": "Pingou verniz do banco do coro na esteira. O pessoal ensaia cedo e o banco vai estar coberto, mas a esteira tem que estar no lugar antes da primeira missa.",
+  "truth": "No ensaio do sino, um badalo solto acertou o ombro de Silas e o sangue pingou na esteira. Ele a recolheu do mesmo vão da torre onde o sacristão Amos tinha caído meses antes.",
   "night": true,
   "minLevel": 2,
   "weight": 1.2,
@@ -28,9 +28,9 @@
     "vhs_saleta"
   ],
   "verdicts": {
-    "clean": "Silas acerta a conta. Deixa a ordem de retirada do badalo no nicho dos recibos.",
-    "traces": "Ele entrega meio envelope e dobra a ordem até esconder o nome do sacristão.",
-    "visible": "Silas retira a esteira com o cesto do coro e tranca a escada antes da missa."
+    "clean": "Silas paga a conta certa. Antes de sair, deixa no nicho dos recibos a ordem de retirada do badalo.",
+    "traces": "Silas entrega metade do envelope e dobra a ordem de retirada até sumir o nome do sacristão.",
+    "visible": "Silas enfia a esteira no cesto do coro sem pagar. Antes da missa, a escada da torre já está trancada."
   },
   "deadline": 550,
   "blood": {

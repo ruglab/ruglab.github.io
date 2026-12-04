@@ -3,8 +3,8 @@
   "id": "motel_estrela",
   "name": "Starlight Motel",
   "kind": "night",
-  "bio": "O gerente, Darcy, liga às 4h. \"Hóspede passou mal.\" É sempre o quarto 7.",
-  "voice": "Nervoso, fala rápido, ri fora de hora.",
+  "bio": "O cliente é o Starlight Motel, mas quem liga é o gerente da noite, Darcy, sempre lá pelas quatro da manhã: \"Hóspede passou mal.\" É sempre o quarto 7, e ele nunca explica o resto.",
+  "voice": "Nervoso, fala rápido e emenda uma frase na outra. Ri fora de hora quando a conversa chega perto do quarto 7.",
   "tags": [
     "motel"
   ]

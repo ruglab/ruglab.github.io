@@ -16,14 +16,14 @@
   "tells": [
     "respingos_arco"
   ],
-  "alibi": "Um monitor quebrou e feriu Ellis. O plantão da clínica e a seguradora confirmam hora e lado do ferimento.",
+  "alibi": "Um monitor estourou durante um teste e um caco feriu Ellis no rosto. A clínica e a seguradora confirmam a hora e o lado do ferimento.",
   "case": "rook_balanca",
   "returns": [],
   "evidence": [
     {
       "tell": "respingos_arco",
       "source": "recorte_patrimonio",
-      "observe": "A ordem da seguradora localiza a falha no monitor. A ficha da clínica dá o mesmo lado do ferimento."
+      "observe": "A seguradora confirma que o monitor estourou. A ficha da clínica registra o ferimento do mesmo lado dos respingos."
     }
   ]
 }

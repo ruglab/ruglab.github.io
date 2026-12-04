@@ -3,7 +3,7 @@
   "id": "porta_rec_motel_estrela",
   "from": "Starlight Motel",
   "tone": "oficial",
-  "text": "Recepção. Se pedirem a via do sete, confere no livro azul. Tem um campo sem data.",
+  "text": "Recepção do Starlight. Se a polícia pedir a cópia do registro do quarto sete, confere no livro azul. Tem uma linha de entrada sem data. Ninguém lembra quem deixou em branco. Obrigado.",
   "trigger": {
     "flag": "denunciou_motel_estrela"
   }

@@ -3,8 +3,8 @@
   "id": "slate_catraca",
   "client": "benny_slate",
   "title": "O forro do carro",
-  "claim": "Tombou um engradado no porta-malas. Eu forrei com esse tapete, e o motorista já quer o carro pra primeira corrida.",
-  "truth": "Benny cortou o antebraço na catraca do elevador de serviço. Arrastou a passadeira ao puxar a caixa de recibos de Vance, que continha três baixas para a mesma parcela.",
+  "claim": "Tombou um engradado no porta-malas, sobrinho, e eu tinha forrado com esse tapete. O motorista já quer o carro pra primeira corrida. Você resolve pra mim, né?",
+  "truth": "Benny cortou o antebraço na catraca do elevador de serviço e arrastou a passadeira ao puxar a caixa de recibos de Vance. Lá dentro havia três quitações diferentes para a mesma parcela.",
   "night": true,
   "minLevel": 6,
   "weight": 0.7,
@@ -27,9 +27,9 @@
     "vhs_baixa"
   ],
   "verdicts": {
-    "clean": "Benny paga e deixa duas vias divergentes da mesma baixa sobre a bancada.",
-    "traces": "Ele solta metade das notas e carimba o recibo A CONFERIR antes de recolher as vias.",
-    "visible": "Benny leva a caixa e o tapete no carro. Deixa o canhoto em branco, sem dinheiro."
+    "clean": "Benny paga e deixa na bancada duas cópias da mesma quitação que não batem entre si.",
+    "traces": "Benny solta metade das notas e carimba A CONFERIR no recibo antes de recolher as cópias.",
+    "visible": "Benny põe a caixa e o tapete no carro. Deixa o canhoto em branco e nenhum dinheiro."
   },
   "deadline": 300,
   "blood": {

@@ -18,7 +18,7 @@
     "conhece_rubrica",
     "poca_fixa"
   ],
-  "alibi": "A poça estava sob a roda da maca de Elaine Mercer. O talão de saída assinado por Nora antecede a chegada; a rubrica prevista era a de uma autorização que só Nora havia recolhido. Nora escolhe adultos sozinhos entre as transferências. A duplicação da matrícula permanece real.",
+  "alibi": "Nora escolhe adultos sozinhos entre as transferências. A poça ficou sob a roda da maca de Elaine Mercer. Nora assinou a saída antes da chegada e sabia onde ficava uma assinatura que só ela tinha recolhido. As fichas duplicadas existem de verdade.",
   "case": "pike_espera",
   "returns": [
     "clara_voss"
@@ -27,17 +27,17 @@
     {
       "tell": "poca_fixa",
       "source": "pike_espera",
-      "observe": "O círculo sob o suporte de coroas acompanha a distância entre as rodas anotada na ficha de Elaine."
+      "observe": "A mancha redonda sob o suporte das coroas tem a mesma distância entre rodas anotada na ficha de Elaine."
     },
     {
       "tell": "guia_sem_destino",
       "source": "porta_indice_mercer",
-      "observe": "O anúncio mostra a saída assinada por Nora antes da entrada e sem destino registrado."
+      "observe": "O anúncio no jornal mostra a saída assinada por Nora antes da chegada, e sem destino nenhum."
     },
     {
       "tell": "conhece_rubrica",
       "source": "nora_pike",
-      "observe": "Ela antecipa a rubrica na segunda linha de um canhoto em branco. Só o talão recolhido pelo motorista tinha essa dobra."
+      "observe": "Ela aponta onde vai a assinatura num canhoto em branco. Só o talão que o motorista recolheu tinha essa dobra."
     }
   ]
 }

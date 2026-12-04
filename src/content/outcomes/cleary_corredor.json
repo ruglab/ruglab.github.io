@@ -3,10 +3,10 @@
   "collection": "outcomes",
   "case": "cleary_corredor",
   "client": "ruth_cleary",
-  "shot_guilty": "A fita corta no estampido. Fica a ficha da soleira no balcão. A ficha teria ido para o arquivo morto. O extrato do turno aparece na capa dela.",
-  "shot_innocent": "Um estampido. A via cai da mão de Ruth. Horas depois, a polícia recolhe o papel e a fita.",
-  "refused": "A ficha volta pelo vão. A encomenda segue para contabilidade do Starlight. A ficha da soleira sai junto com a peça.",
-  "police": "A viatura pede a ficha da soleira. Na fita, um agente dita o endereço de contabilidade do Starlight ao rádio.",
-  "released": "Ruth fecha a conta sob o número antigo. A família do hóspede recebe a resposta de sempre.",
-  "accomplice": "A entrega é paga. A ficha da soleira fica com o cliente. No livro da oficina consta uma encomenda concluída."
+  "shot_guilty": "O tiro corta a fita. A ficha da soleira partida fica no balcão. Ela ia para o arquivo morto do motel. Agora o relatório do turno da noite vai ter que aparecer.",
+  "shot_innocent": "Um estampido. O papel cai da mão de Ruth e escorrega pela soleira. Horas depois, a polícia leva o papel e a fita da porta.",
+  "refused": "Você devolve a ficha pela fresta. O tapete volta para a contabilidade do Starlight, junto com a ficha da soleira partida.",
+  "police": "A viatura pede a ficha da soleira. Na fita, um policial lê no rádio o endereço da contabilidade do Starlight.",
+  "released": "Ruth fecha a conta do quarto com o número antigo. A família do hóspede liga e ouve a resposta de sempre: ele já fez check-out.",
+  "accomplice": "Ruth paga e leva a peça limpa, com a ficha da soleira. No livro da oficina, fica só mais um serviço concluído."
 }

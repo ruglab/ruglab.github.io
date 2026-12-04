@@ -3,8 +3,8 @@
   "id": "porta_denunciou_motel_estrela",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Plantão confere o livro de quartos do Starlight",
-  "body": "A apuração iniciou pelo horário de entrada. A coluna de saída do sete ainda está vazia.",
+  "headline": "Polícia examina o livro de hóspedes do Starlight Motel",
+  "body": "Policiais passaram a manhã no Starlight conferindo a que horas cada hóspede entrou. No quarto 7, o livro tem nome e horário de entrada, mas nada na coluna de saída. Ninguém na recepção sabe dizer quando o hóspede foi embora.",
   "trigger": {
     "flag": "denunciou_motel_estrela"
   }

@@ -3,7 +3,7 @@
   "id": "rec_tio_pike_transferencia",
   "from": "Tio",
   "tone": "estranho",
-  "text": "A Nora tem um talão furado no meio errado. Um furo é dela. O outro eu vi aparecer na fita, com a sala vazia.",
+  "text": "Garoto, presta atenção. A Nora tem um talão furado no lugar errado. Um furo é dela, eu vi ela carimbar. O outro eu vi abrir sozinho, na fita, com a sala vazia. Não me pergunta como. Só não assina nada dela.",
   "trigger": {
     "flag": "feito_pike_transferencia"
   }

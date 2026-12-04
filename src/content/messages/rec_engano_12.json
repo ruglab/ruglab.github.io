@@ -3,7 +3,7 @@
   "id": "rec_engano_12",
   "from": "Linha sem identificação",
   "tone": "estranho",
-  "text": "Recebeu o fax da mudança? Aqui saiu uma folha preta com dois furos. O formulário nem era contínuo.",
+  "text": "Alô? Vocês receberam o fax da mudança? Aqui saiu só uma folha preta, com dois furos na margem. E o nosso papel nem é de formulário contínuo. Quem mandou isso? ...Alô?",
   "trigger": {
     "day": 12
   }

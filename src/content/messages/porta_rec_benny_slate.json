@@ -3,7 +3,7 @@
   "id": "porta_rec_benny_slate",
   "from": "Portaria do prédio",
   "tone": "oficial",
-  "text": "É da guarita. Deram baixa na tua via. A outra pasta veio sem capa e tem nome escrito à mão.",
+  "text": "Aqui é da guarita do prédio do Benny. A polícia conferiu a sua cópia do recibo e deu a sua conta por encerrada. Mas a outra pasta que eles levaram veio sem capa, e tem um nome escrito à mão na primeira folha. Não é o seu. Passar bem.",
   "trigger": {
     "flag": "denunciou_benny_slate"
   }

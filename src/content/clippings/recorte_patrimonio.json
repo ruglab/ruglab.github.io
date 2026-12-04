@@ -3,8 +3,8 @@
   "id": "recorte_patrimonio",
   "date": "24/04/1997",
   "paper": "Northbank Ledger",
-  "headline": "Ferro-velho retira monitor do balcão",
-  "body": "O lote da Rook Salvage inclui uma ficha patrimonial sem equipamento correspondente. Um aparelho foi recolhido depois de falhar durante a demonstração ao comprador.",
+  "headline": "Sucata tira monitor da venda depois de falha na demonstração",
+  "body": "A Rook Salvage tirou do balcão um monitor de vigilância que falhou na frente de um comprador. O lote de onde ele veio tem a etiqueta de inventário de uma câmera, mas a câmera não está em lugar nenhum. A etiqueta diz CAM 04.",
   "trigger": {
     "after": "rook_balanca"
   }

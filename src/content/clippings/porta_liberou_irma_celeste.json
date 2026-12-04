@@ -3,8 +3,8 @@
   "id": "porta_liberou_irma_celeste",
   "date": "22/09/1997",
   "paper": "Northbank Evening Post",
-  "headline": "Sacristia mantém passadeira guardada",
-  "body": "A peça voltou enrolada. A mesma circular de domingo voltou a mencionar a viagem de Amos.",
+  "headline": "Passadeira volta limpa à sacristia, e a paróquia repete aviso sobre Amos",
+  "body": "A passadeira da Paróquia São Judas voltou da lavagem enrolada e foi guardada na sacristia. No domingo, o folheto da missa repetiu, palavra por palavra, que o sacristão Amos está viajando. Ninguém na paróquia diz quando ele volta.",
   "trigger": {
     "flag": "liberou_irma_celeste"
   }

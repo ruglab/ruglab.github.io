@@ -2,8 +2,8 @@
   "id": "planta_torre",
   "collection": "tells",
   "category": "document",
-  "inspect": "A planta do último reparo traz a botoeira fora da parede descrita na ficha.",
-  "innocentExplanation": "Uma planta antiga foi usada no balcão. A cópia atual tem carimbo e data da troca.",
-  "spriteHint": "Planta bege com ponto vermelho na margem.",
+  "inspect": "A planta do último conserto põe o botão do sino na parede onde Silas estava, e não onde ele disse.",
+  "innocentExplanation": "Pode ser uma planta antiga esquecida no balcão. A cópia nova tem carimbo e a data da troca.",
+  "spriteHint": "Planta bege com um ponto vermelho na margem.",
   "minLab": 0
 }

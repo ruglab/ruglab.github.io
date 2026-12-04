@@ -4,8 +4,8 @@
   "level": 3,
   "name": "Ateliê de restauro",
   "price": 5700,
-  "description": "Mesa de luz, piso de madeira e luz difusa. Vista o avesso sem procurar outra tomada.",
-  "effect": "Madeira; mesa de luz; iluminação difusa.",
-  "camera": "Câmera colorida separa tons próximos de etiquetas, fios e peças de forro.",
-  "risk": "O arquivo de fotos ocupa tempo entre entregas."
+  "description": "ATELIÊ DE RESTAURO. Mesa de luz, piso de madeira e luz difusa. Veja o avesso do tapete sem caçar tomada.",
+  "effect": "Piso de madeira, mesa de luz e iluminação difusa.",
+  "camera": "Câmera colorida: separa tons parecidos em etiquetas, fios e forros.",
+  "risk": "Fotografar e arquivar tudo come tempo entre uma entrega e outra."
 }

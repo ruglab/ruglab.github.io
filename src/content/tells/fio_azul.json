@@ -2,8 +2,8 @@
   "id": "fio_azul",
   "collection": "tells",
   "category": "body",
-  "inspect": "Um fio azul atravessa a costura da manga. A ponta tem três nós.",
-  "innocentExplanation": "Um conserto de bainha usou a mesma linha. A ordem da costureira traz a amostra.",
-  "spriteHint": "Três pontos azuis no punho escuro.",
+  "inspect": "Uma linha azul atravessa a costura da manga e termina em três nós.",
+  "innocentExplanation": "Uma costureira fez a barra com essa linha. A nota dela vem com um pedaço da mesma linha.",
+  "spriteHint": "Três pontinhos azuis no punho escuro.",
   "minLab": 0
 }
