@@ -96,6 +96,10 @@ export class CampaignDirector {
   freeze(on) {
     const s = this.scene; s.controller.stop(); s.controller.enabled = !on; s.input.keyboard.enabled = !on;
     s.restorationUI.dock.element.inert = on; s.deadlinePaused = on;
+    // The door / shift-end screens cover the whole canvas: the workshop sleeps (no physics, no
+    // drawing) so a tablet spends every frame on the door instead of fighting the rug underneath.
+    if (on && !this.sleeping) { this.sleeping = true; s.scene.pause(); s.sys.setVisible(false); }
+    if (!on && this.sleeping) { this.sleeping = false; s.sys.setVisible(true); s.scene.resume(); if (s.perf) s.perf.warmup = 1.5; }
   }
 
   // Score follows the place: the door (CAM 01), the bench by day or by night.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-04 — Porta leve no tablet
+
+- Com a porta ou o fim de turno abertos, a oficina dorme: a cena do Phaser fica pausada e invisível. Antes ela continuava simulando e desenhando por baixo da tela da porta e travava o tablet.
+- O glifo quebrado do "fi" sumiu de vez nos diálogos: os atalhos `font:` religavam as ligaduras.
+
 ## 2026-12-04 — Textos reescritos e segundo nível de desempenho
 
 - **Todo o texto narrativo foi reescrito** em português natural e claro, seguindo o novo `docs/content/ESTILO_TEXTO.md`. São cerca de 450 arquivos: diálogos, fita do tio, narrador, recados, fitas VHS, recortes, casos, clientes, visitantes, sinais, desfechos, mistérios, catálogo e anomalias. Ids, tags, gatilhos e fatos da bíblia não mudaram. Os rótulos das escolhas da porta foram unificados: Perguntar da mancha, Pedir comprovante, Falar do jornal e Ficar calado.
